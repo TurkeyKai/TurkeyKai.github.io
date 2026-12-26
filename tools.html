@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title
+        data-en="UofT Actuarial Toolkit | Kai Teng"
+        data-cn="UofT 精算日常工具箱 | 滕凯"
+        data-fr="Boîte à Outils UofT | Kai Teng">
+        UofT Actuarial Toolkit | Kai Teng
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 26px;
+            max-width: 1180px;
+            margin: 0 auto;
+        }
+        .tool-card {
+            background: var(--surface);
+            border: 1px solid var(--border-soft);
+            border-radius: 22px;
+            padding: 28px;
+            box-shadow: 0 10px 28px rgba(124, 45, 18, 0.055);
+            text-align: left;
+        }
+        .tool-card.full-span { grid-column: 1 / -1; }
+        .tool-card h2 {
+            color: var(--accent-dark);
+            font-size: 1.32rem;
+            margin-bottom: 6px;
+        }
+        .tool-desc {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 18px;
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        .field label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 4px;
+        }
+        .field input, .field select {
+            width: 100%;
+            padding: 8px 10px;
+            border-radius: 10px;
+            border: 1px solid rgba(180, 83, 9, 0.22);
+            background: rgba(255, 255, 255, 0.92);
+            color: var(--text-primary);
+            font-size: 0.92rem;
+        }
+        .kpi-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 10px;
+            margin-top: 12px;
+        }
+        .kpi-box {
+            background: rgba(254, 215, 170, 0.32);
+            border: 1px solid rgba(194, 65, 12, 0.16);
+            border-radius: 14px;
+            padding: 12px;
+            text-align: center;
+        }
+        .kpi-box span { display: block; font-size: 0.76rem; color: var(--text-muted); }
+        .kpi-box strong { font-size: 1.2rem; color: var(--accent-dark); }
+        .mini-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.88rem; }
+        .mini-table th, .mini-table td {
+            padding: 8px 10px;
+            border-bottom: 1px solid rgba(180, 83, 9, 0.12);
+            text-align: left;
+        }
+        .mini-table th { color: var(--text-muted); font-weight: 600; }
+        .mini-btn {
+            border: none;
+            cursor: pointer;
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #f97316, #c2410c);
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.84rem;
+        }
+        .mini-btn.sec {
+            background: rgba(255, 255, 255, 0.85);
+            color: var(--accent-dark);
+            border: 1px solid rgba(194, 65, 12, 0.28);
+        }
+        .del-btn {
+            background: none;
+            border: none;
+            color: #b91c1c;
+            cursor: pointer;
+            font-weight: 700;
+        }
+        .timer-display {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: var(--accent-dark);
+            text-align: center;
+            margin: 10px 0 16px;
+            font-variant-numeric: tabular-nums;
+        }
+        .task-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 9px 12px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.72);
+            border: 1px solid var(--border-soft);
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        .task-item.done { opacity: 0.58; text-decoration: line-through; }
+        @media (max-width: 900px) {
+            .tool-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Kai Teng</a>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html" data-en="Home" data-cn="首页" data-fr="Accueil">Home</a></li>
+            <li><a href="projects.html" data-en="Projects" data-cn="项目" data-fr="Projets">Projects</a></li>
+            <li><a href="tools.html" class="active" data-en="Toolkit" data-cn="学习工具箱" data-fr="Outils">Toolkit</a></li>
+            <li><a href="resume.html" data-en="Resume" data-cn="简历" data-fr="CV">Resume</a></li>
+            <li><a href="contact.html" data-en="Contact" data-cn="联系" data-fr="Contact">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="language-switch">
+        <button onclick="changeLanguage('en')">English</button>
+        <button onclick="changeLanguage('cn')">中文</button>
+        <button onclick="changeLanguage('fr')">Français</button>
+    </div>
+</header>
+
+<section class="hero reveal active" style="min-height: 30vh; padding-top: 76px; padding-bottom: 20px;">
+    <div class="hero-content">
+        <span class="hero-badge"
+            data-en="Personal Daily Workbench · Auto-Saved Locally"
+            data-cn="个人日常学习工作台 · 浏览器自动本地保存"
+            data-fr="Espace de Travail Quotidien · Sauvegarde Locale">
+            Personal Daily Workbench · Auto-Saved Locally
+        </span>
+        <h1 class="hero-title"
+            data-en="UofT Actuarial Student Toolkit"
+            data-cn="多伦多大学精算生日常必备工具箱"
+            data-fr="Boîte à Outils Étudiant Actuariat UofT">
+            UofT Actuarial Student Toolkit
+        </h1>
+        <p class="hero-description"
+           data-en="Five everyday tools built for University of Toronto Actuarial Science life: Official UofT 4.0 GPA & Final Exam Needed Calculator, BA II Plus TVM Solver, SOA Exam FM/P Study Tracker, Course Deadline Board, and Robarts Pomodoro Timer."
+           data-cn="专为多伦多大学精算专业日常打造的 5 合 1 实用工具：UofT 官方 4.0 GPA 与期末保分计算器、BA II Plus 精算 TVM 快捷计算器、SOA Exam FM/P 倒计时打卡、课程 DDL 看板与图书馆番茄钟。"
+           data-fr="Cinq outils quotidiens pour l'actuariat à l'UofT : calculateur GPA 4.0 officiel, solveur TVM BA II Plus, suivi SOA FM/P, gestionnaire d'échéances et minuteur Pomodoro.">
+           Five everyday tools built for University of Toronto Actuarial Science life: Official UofT 4.0 GPA & Final Exam Needed Calculator, BA II Plus TVM Solver, SOA Exam FM/P Study Tracker, Course Deadline Board, and Robarts Pomodoro Timer.
+        </p>
+    </div>
+</section>
+
+<section style="padding-top: 20px;">
+    <div class="tool-grid">
+
+        <!-- 1. Official UofT 4.0 GPA & Degree Progress Calculator -->
+        <div class="tool-card full-span">
+            <h2 data-en="1. Official UofT 4.0 GPA &amp; FCE Credit Tracker" data-cn="1. 多伦多大学官方 4.0 GPA 与 FCE 学分追踪器" data-fr="1. Calculateur GPA 4.0 Officiel UofT &amp; Crédits FCE">1. Official UofT 4.0 GPA &amp; FCE Credit Tracker</h2>
+            <p class="tool-desc" data-en="Uses exact UofT Faculty of Arts &amp; Science scale (85+ = 4.0, 80–84 = 3.7, 77–79 = 3.3, 73–76 = 3.0...). Saved automatically in your browser." data-cn="严格采用多伦多大学文理学院官方绩点换算表（85+ = 4.0，80-84 = 3.7，77-79 = 3.3...），所有课程自动本地保存。" data-fr="Utilise l'échelle officielle de l'UofT (85+ = 4.0, 80–84 = 3.7...). Sauvegardé localement.">Uses exact UofT Faculty of Arts &amp; Science scale (85+ = 4.0, 80–84 = 3.7, 77–79 = 3.3, 73–76 = 3.0...). Saved automatically in your browser.</p>
+
+            <div class="form-grid">
+                <div class="field"><label>Course Code</label><input id="cCode" placeholder="e.g. ACT240H1" /></div>
+                <div class="field"><label>Grade (%)</label><input id="cPct" type="number" min="0" max="100" value="85" /></div>
+                <div class="field"><label>FCE Weight</label>
+                    <select id="cFce"><option value="0.5">0.5 FCE (H1)</option><option value="1.0">1.0 FCE (Y1)</option></select>
+                </div>
+                <div class="field" style="display:flex;align-items:flex-end;">
+                    <button class="mini-btn" onclick="addCourse()" data-en="+ Add Course" data-cn="+ 添加课程" data-fr="+ Ajouter">+ Add Course</button>
+                </div>
+            </div>
+
+            <div class="kpi-row">
+                <div class="kpi-box"><span data-en="Cumulative GPA" data-cn="总绩点 (cGPA)" data-fr="GPA Cumulatif">Cumulative GPA</span><strong id="gpaVal">0.00</strong></div>
+                <div class="kpi-box"><span data-en="Weighted Avg %" data-cn="加权平均分" data-fr="Moyenne %">Weighted Avg %</span><strong id="avgPct">0.0%</strong></div>
+                <div class="kpi-box"><span data-en="Completed FCE / 20.0" data-cn="已修 FCE / 20.0" data-fr="FCE Complétés">Completed FCE / 20.0</span><strong id="fceSum">0.0</strong></div>
+            </div>
+
+            <table class="mini-table">
+                <thead><tr><th>Course</th><th>%</th><th>Letter</th><th>GP (4.0)</th><th>FCE</th><th></th></tr></thead>
+                <tbody id="courseBody"></tbody>
+            </table>
+        </div>
+
+        <!-- 2. Final Exam Grade Needed Calculator -->
+        <div class="tool-card">
+            <h2 data-en="2. Final Exam Grade Needed Calculator" data-cn="2. 期末考试保分目标计算器" data-fr="2. Note Requise à l'Examen Final">2. Final Exam Grade Needed Calculator</h2>
+            <p class="tool-desc" data-en="Find out what score you need on the final exam to hit 85% (4.0) or 80% (3.7)." data-cn="输入当前平时成绩和期末占比，秒算想拿 4.0（85分）或 3.7（80分）期末需要考多少分。" data-fr="Calculez la note finale nécessaire pour atteindre votre objectif (85% = 4.0).">Find out what score you need on the final exam to hit 85% (4.0) or 80% (3.7).</p>
+            <div class="form-grid">
+                <div class="field"><label>Current Term Avg (%)</label><input id="curAvg" type="number" value="84" oninput="calcFinal()" /></div>
+                <div class="field"><label>Final Exam Weight (%)</label><input id="finWt" type="number" value="40" oninput="calcFinal()" /></div>
+                <div class="field"><label>Target Course Grade (%)</label><input id="tgtGrd" type="number" value="85" oninput="calcFinal()" /></div>
+            </div>
+            <div class="kpi-row">
+                <div class="kpi-box"><span data-en="Required Final Score" data-cn="期末至少需考" data-fr="Note Finale Requise">Required Final Score</span><strong id="reqFinal">86.5%</strong></div>
+                <div class="kpi-box"><span data-en="Target UofT GPA" data-cn="对应 UofT 绩点" data-fr="GPA Cible">Target UofT GPA</span><strong id="tgtGpa">4.0 (A)</strong></div>
+            </div>
+        </div>
+
+        <!-- 3. BA II Plus / Actuarial TVM Quick Calculator -->
+        <div class="tool-card">
+            <h2 data-en="3. Actuarial TVM &amp; Interest Quick Solver" data-cn="3. 精算 BA II Plus 快捷 TVM 计算器" data-fr="3. Calculateur TVM &amp; Taux Actuariels">3. Actuarial TVM &amp; Interest Quick Solver</h2>
+            <p class="tool-desc" data-en="Instant ACT240 / Exam FM rate equivalence &amp; level annuity solver." data-cn="ACT240 与 Exam FM 课堂/刷题随手算：利率换算与水平年金现值/终值。" data-fr="Équivalence de taux et annuités instantanées pour ACT240 / Examen FM.">Instant ACT240 / Exam FM rate equivalence &amp; level annuity solver.</p>
+            <div class="form-grid">
+                <div class="field"><label>Annual Rate i (%)</label><input id="tvmI" type="number" step="0.1" value="6.0" oninput="calcTvm()" /></div>
+                <div class="field"><label>Periods N</label><input id="tvmN" type="number" step="1" value="10" oninput="calcTvm()" /></div>
+                <div class="field"><label>Payment PMT ($)</label><input id="tvmPmt" type="number" step="100" value="1000" oninput="calcTvm()" /></div>
+            </div>
+            <div class="kpi-row" id="tvmOut"></div>
+        </div>
+
+        <!-- 4. SOA Exam FM / P Countdown & Practice Tracker -->
+        <div class="tool-card">
+            <h2 data-en="4. SOA Exam FM / P Study Tracker" data-cn="4. SOA Exam FM / P 备考倒计时与刷题打卡" data-fr="4. Suivi &amp; Compte à Rebours SOA FM / P">4. SOA Exam FM / P Study Tracker</h2>
+            <p class="tool-desc" data-en="Track your days remaining, practice questions solved, and Earned Level." data-cn="记录距离下次 SOA 机考的天数、累计刷题量与 Coaching Actuaries 模拟等级。" data-fr="Suivez les jours restants, exercices résolus et votre niveau de préparation.">Track your days remaining, practice questions solved, and Earned Level.</p>
+            <div class="form-grid">
+                <div class="field"><label>Next SOA Exam</label>
+                    <select id="soaExam" onchange="saveSoa()"><option value="Exam FM">SOA Exam FM</option><option value="Exam P">SOA Exam P</option><option value="Exam FAM">SOA Exam FAM</option></select>
+                </div>
+                <div class="field"><label>Exam Date</label><input id="soaDate" type="date" value="2027-02-15" onchange="saveSoa()" /></div>
+                <div class="field"><label>Questions Solved</label><input id="soaQs" type="number" value="120" oninput="saveSoa()" /></div>
+            </div>
+            <div class="kpi-row">
+                <div class="kpi-box"><span data-en="Days Remaining" data-cn="距考试还剩" data-fr="Jours Restants">Days Remaining</span><strong id="soaDays">--</strong></div>
+                <div class="kpi-box"><span data-en="Progress / 500 Qs" data-cn="刷题进度 / 500题" data-fr="Progression">Progress / 500 Qs</span><strong id="soaPct">24%</strong></div>
+            </div>
+            <div style="margin-top:12px;display:flex;gap:8px;">
+                <button class="mini-btn" onclick="bumpQs(10)">+10 Qs</button>
+                <button class="mini-btn sec" onclick="bumpQs(25)">+25 Qs</button>
+            </div>
+        </div>
+
+        <!-- 5. Robarts Pomodoro Deep-Focus Timer -->
+        <div class="tool-card">
+            <h2 data-en="5. Robarts Deep-Focus Study Timer" data-cn="5. 图书馆番茄钟专注计时器" data-fr="5. Minuteur Pomodoro (Concentration)">5. Robarts Deep-Focus Study Timer</h2>
+            <p class="tool-desc" data-en="25-min Sprint or 50-min Deep Problem Set mode for Robarts / Bahen study sessions." data-cn="支持 25 分钟冲刺或 50 分钟深度刷题模式，专为 Robarts / Bahen 自习打造。" data-fr="Modes 25 min ou 50 min pour vos sessions d'étude à Robarts / Bahen.">25-min Sprint or 50-min Deep Problem Set mode for Robarts / Bahen study sessions.</p>
+            <div class="timer-display" id="timerDisp">25:00</div>
+            <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
+                <button class="mini-btn" onclick="startTimer()" data-en="Start" data-cn="开始" data-fr="Démarrer">Start</button>
+                <button class="mini-btn sec" onclick="pauseTimer()" data-en="Pause" data-cn="暂停" data-fr="Pause">Pause</button>
+                <button class="mini-btn sec" onclick="setTimer(25)">25m</button>
+                <button class="mini-btn sec" onclick="setTimer(50)">50m</button>
+                <button class="mini-btn sec" onclick="setTimer(5)">5m Break</button>
+            </div>
+        </div>
+
+        <!-- 6. UofT Course Assignment & Deadline Board -->
+        <div class="tool-card full-span">
+            <h2 data-en="6. UofT Course Deadline &amp; Quiz Board" data-cn="6. UofT 课程作业 / Quiz / Midterm 截止日看板" data-fr="6. Tableau des Devoirs &amp; Examens UofT">6. UofT Course Deadline &amp; Quiz Board</h2>
+            <p class="tool-desc" data-en="Keep track of problem sets, quizzes, and midterms across your actuarial &amp; stats courses." data-cn="集中记录精算与统计课的 Problem Set、Quiz 与 Midterm 截止日期，点击即可勾选完成。" data-fr="Suivez vos devoirs, quiz et examens mi-session en actuariat et statistiques.">Keep track of problem sets, quizzes, and midterms across your actuarial &amp; stats courses.</p>
+            <div class="form-grid">
+                <div class="field"><label>Course</label><input id="tCourse" placeholder="ACT247" /></div>
+                <div class="field"><label>Task / Exam</label><input id="tTitle" placeholder="Problem Set 3 / Quiz 2" /></div>
+                <div class="field"><label>Due Date</label><input id="tDue" type="date" /></div>
+                <div class="field" style="display:flex;align-items:flex-end;">
+                    <button class="mini-btn" onclick="addTask()" data-en="+ Add Task" data-cn="+ 添加任务" data-fr="+ Ajouter">+ Add Task</button>
+                </div>
+            </div>
+            <div id="taskList" style="margin-top:12px;"></div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Kai Teng. All Rights Reserved.</p>
+    <p data-en="Mathematics · Actuarial Science · Statistics · Quantitative Research"
+       data-cn="数学 · 精算科学 · 统计 · 量化研究"
+       data-fr="Mathématiques · Actuariat · Statistiques · Recherche Quantitative">
+        Mathematics · Actuarial Science · Statistics · Quantitative Research
+    </p>
+</footer>
+
+<script src="js/language.js"></script>
+<script src="js/reveal.js"></script>
+<script src="js/effects.js"></script>
+<script>
+// === 1. UofT Official 4.0 GPA Scale ===
+function uoftScale(pct) {
+    if (pct >= 90) return ["A+", 4.0];
+    if (pct >= 85) return ["A", 4.0];
+    if (pct >= 80) return ["A-", 3.7];
+    if (pct >= 77) return ["B+", 3.3];
+    if (pct >= 73) return ["B", 3.0];
+    if (pct >= 70) return ["B-", 2.7];
+    if (pct >= 67) return ["C+", 2.3];
+    if (pct >= 63) return ["C", 2.0];
+    if (pct >= 60) return ["C-", 1.7];
+    if (pct >= 57) return ["D+", 1.3];
+    if (pct >= 53) return ["D", 1.0];
+    if (pct >= 50) return ["D-", 0.7];
+    return ["FZ", 0.0];
+}
+
+let courses = JSON.parse(localStorage.getItem("uoftCourses") || "null") || [
+    { code: "ACT240H1", pct: 88, fce: 0.5 },
+    { code: "ACT247H1", pct: 85, fce: 0.5 },
+    { code: "STA257H1", pct: 84, fce: 0.5 },
+    { code: "MAT237Y1", pct: 82, fce: 1.0 }
+];
+
+function renderCourses() {
+    localStorage.setItem("uoftCourses", JSON.stringify(courses));
+    let totalFce = 0, gpSum = 0, pctSum = 0;
+    const body = document.getElementById("courseBody");
+    body.innerHTML = courses.map((c, idx) => {
+        const [letter, gp] = uoftScale(c.pct);
+        totalFce += c.fce; gpSum += gp * c.fce; pctSum += c.pct * c.fce;
+        return `<tr><td><strong>${c.code}</strong></td><td>${c.pct}%</td><td>${letter}</td><td>${gp.toFixed(1)}</td><td>${c.fce.toFixed(1)}</td><td><button class="del-btn" onclick="delCourse(${idx})">×</button></td></tr>`;
+    }).join("");
+    document.getElementById("gpaVal").textContent = totalFce ? (gpSum / totalFce).toFixed(2) : "0.00";
+    document.getElementById("avgPct").textContent = totalFce ? (pctSum / totalFce).toFixed(1) + "%" : "0.0%";
+    document.getElementById("fceSum").textContent = totalFce.toFixed(1);
+}
+function addCourse() {
+    const code = (document.getElementById("cCode").value || "").trim().toUpperCase();
+    const pct = parseFloat(document.getElementById("cPct").value);
+    const fce = parseFloat(document.getElementById("cFce").value);
+    if (!code || isNaN(pct)) return;
+    courses.push({ code, pct: Math.max(0, Math.min(100, pct)), fce });
+    document.getElementById("cCode").value = "";
+    renderCourses();
+}
+function delCourse(i) { courses.splice(i, 1); renderCourses(); }
+
+// === 2. Final Exam Grade Needed ===
+function calcFinal() {
+    const cur = parseFloat(document.getElementById("curAvg").value) || 0;
+    const w = (parseFloat(document.getElementById("finWt").value) || 1) / 100;
+    const tgt = parseFloat(document.getElementById("tgtGrd").value) || 85;
+    const req = (tgt - cur * (1 - w)) / w;
+    const [letter, gp] = uoftScale(tgt);
+    document.getElementById("reqFinal").textContent = req.toFixed(1) + "%";
+    document.getElementById("tgtGpa").textContent = `${gp.toFixed(1)} (${letter})`;
+}
+
+// === 3. Actuarial TVM Quick Solver ===
+function calcTvm() {
+    const i = (parseFloat(document.getElementById("tvmI").value) || 0.01) / 100;
+    const n = parseInt(document.getElementById("tvmN").value, 10) || 1;
+    const pmt = parseFloat(document.getElementById("tvmPmt").value) || 0;
+    const v = 1 / (1 + i);
+    const delta = Math.log(1 + i);
+    const a_n = (1 - Math.pow(v, n)) / i;
+    const pv = pmt * a_n;
+    const fv = pv * Math.pow(1 + i, n);
+    document.getElementById("tvmOut").innerHTML = [
+        ["PV (Immediate)", "$" + pv.toLocaleString(undefined, {maximumFractionDigits: 2})],
+        ["FV (Accumulated)", "$" + fv.toLocaleString(undefined, {maximumFractionDigits: 2})],
+        ["Force δ", (delta * 100).toFixed(4) + "%"],
+        ["Discount d", ((i * v) * 100).toFixed(4) + "%"],
+    ].map(([k, val]) => `<div class="kpi-box"><span>${k}</span><strong>${val}</strong></div>`).join("");
+}
+
+// === 4. SOA Exam Tracker ===
+function loadSoa() {
+    const saved = JSON.parse(localStorage.getItem("soaTracker") || "null");
+    if (saved) {
+        document.getElementById("soaExam").value = saved.exam || "Exam FM";
+        document.getElementById("soaDate").value = saved.date || "2027-02-15";
+        document.getElementById("soaQs").value = saved.qs ?? 120;
+    }
+    saveSoa();
+}
+function saveSoa() {
+    const exam = document.getElementById("soaExam").value;
+    const date = document.getElementById("soaDate").value;
+    const qs = parseInt(document.getElementById("soaQs").value, 10) || 0;
+    localStorage.setItem("soaTracker", JSON.stringify({ exam, date, qs }));
+    const diff = Math.ceil((new Date(date) - new Date()) / 86400000);
+    document.getElementById("soaDays").textContent = isNaN(diff) ? "--" : (diff >= 0 ? diff + "d" : "Done");
+    document.getElementById("soaPct").textContent = Math.min(100, Math.round((qs / 500) * 100)) + "%";
+}
+function bumpQs(delta) {
+    const el = document.getElementById("soaQs");
+    el.value = (parseInt(el.value, 10) || 0) + delta;
+    saveSoa();
+}
+
+// === 5. Pomodoro Timer ===
+let secs = 25 * 60, timerId = null;
+function renderTimer() {
+    const m = String(Math.floor(secs / 60)).padStart(2, "0");
+    const s = String(secs % 60).padStart(2, "0");
+    document.getElementById("timerDisp").textContent = `${m}:${s}`;
+}
+function setTimer(mins) { pauseTimer(); secs = mins * 60; renderTimer(); }
+function startTimer() {
+    if (timerId) return;
+    timerId = setInterval(() => {
+        if (secs > 0) { secs--; renderTimer(); }
+        else { pauseTimer(); }
+    }, 1000);
+}
+function pauseTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+
+// === 6. Course Deadlines ===
+let tasks = JSON.parse(localStorage.getItem("uoftTasks") || "null") || [
+    { course: "ACT240", title: "Bond Amortization Problem Set", due: "2027-01-20", done: false },
+    { course: "ACT247", title: "Thiele Reserve Recursion Tutorial", due: "2027-01-25", done: false },
+    { course: "SOA FM", title: "25 Timed Practice Questions", due: "2027-01-28", done: false }
+];
+function renderTasks() {
+    localStorage.setItem("uoftTasks", JSON.stringify(tasks));
+    document.getElementById("taskList").innerHTML = tasks.map((t, i) => `
+        <div class="task-item ${t.done ? "done" : ""}">
+            <div onclick="toggleTask(${i})" style="cursor:pointer;">
+                <input type="checkbox" ${t.done ? "checked" : ""} style="margin-right:8px;" />
+                <strong>[${t.course}]</strong> ${t.title}
+                <span style="color:var(--text-muted);font-size:0.82rem;margin-left:8px;">${t.due || ""}</span>
+            </div>
+            <button class="del-btn" onclick="delTask(${i})">×</button>
+        </div>
+    `).join("");
+}
+function addTask() {
+    const course = (document.getElementById("tCourse").value || "UOFT").trim().toUpperCase();
+    const title = (document.getElementById("tTitle").value || "").trim();
+    const due = document.getElementById("tDue").value;
+    if (!title) return;
+    tasks.push({ course, title, due, done: false });
+    document.getElementById("tTitle").value = "";
+    renderTasks();
+}
+function toggleTask(i) { tasks[i].done = !tasks[i].done; renderTasks(); }
+function delTask(i) { tasks.splice(i, 1); renderTasks(); }
+
+renderCourses(); calcFinal(); calcTvm(); loadSoa(); renderTimer(); renderTasks();
+</script>
+</body>
+</html>
