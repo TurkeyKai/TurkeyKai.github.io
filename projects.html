@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title
-        data-cn="项目展示 | 滕凯"
         data-en="Projects | Kai Teng"
+        data-cn="项目展示 | 滕凯"
         data-fr="Projets | Kai Teng">
         Projects | Kai Teng
     </title>
@@ -20,20 +20,18 @@
      Navigation
 =========================== -->
 <header class="navbar">
-    <div class="logo">Kai Teng</div>
-
+    <a href="index.html" class="logo">Kai Teng</a>
     <nav>
         <ul class="nav-links">
-            <li><a href="index.html" data-cn="首页" data-en="Home" data-fr="Accueil">Home</a></li>
-            <li><a href="projects.html" data-cn="项目" data-en="Projects" data-fr="Projets" class="active">Projects</a></li>
-            <li><a href="resume.html" data-cn="简历" data-en="Resume" data-fr="CV">Resume</a></li>
-            <li><a href="contact.html" data-cn="联系" data-en="Contact" data-fr="Contact">Contact</a></li>
+            <li><a href="index.html" data-en="Home" data-cn="首页" data-fr="Accueil">Home</a></li>
+            <li><a href="projects.html" class="active" data-en="Projects" data-cn="项目" data-fr="Projets">Projects</a></li>
+            <li><a href="resume.html" data-en="Resume" data-cn="简历" data-fr="CV">Resume</a></li>
+            <li><a href="contact.html" data-en="Contact" data-cn="联系" data-fr="Contact">Contact</a></li>
         </ul>
     </nav>
-
     <div class="language-switch">
-        <button onclick="changeLanguage('cn')">中文</button>
         <button onclick="changeLanguage('en')">English</button>
+        <button onclick="changeLanguage('cn')">中文</button>
         <button onclick="changeLanguage('fr')">Français</button>
     </div>
 </header>
@@ -41,116 +39,219 @@
 <!-- ==========================
      Hero
 =========================== -->
-<section class="hero reveal" style="min-height: 40vh; padding-top: 120px;">
+<section class="hero reveal active" style="min-height: 36vh; padding-top: 84px; padding-bottom: 24px;">
     <div class="hero-content">
-        <!-- 放大标题字体、加粗并增加字间距 -->
-        <h1 class="hero-title" style="font-size: 4.2rem; font-weight: 800; letter-spacing: 2px; margin-bottom: 25px;" 
-            data-cn="我的量化项目" 
-            data-en="Quantitative Projects" 
-            data-fr="Projets Quantitatifs">
-            Quantitative Projects
+        <span class="hero-badge"
+            data-en="Open-Source Portfolio · Tested with GitHub Actions CI"
+            data-cn="开源作品集 · 全套单元测试与 GitHub Actions CI 验证"
+            data-fr="Portfolio Open-Source · Tests Automatisés & CI">
+            Open-Source Portfolio · Tested with GitHub Actions CI
+        </span>
+        <h1 class="hero-title"
+            data-en="Quantitative & Actuarial Projects"
+            data-cn="量化金融与精算开源项目"
+            data-fr="Projets Quantitatifs & Actuariels">
+            Quantitative & Actuarial Projects
         </h1>
-        <p data-cn="展示我在多因子量化研究、底层交易架构开发、金融衍生品定价及统计建模领域的深度实践。"
-           data-en="Showcasing my deep practice in multi-factor quantitative research, trading architecture development, financial derivatives pricing, and statistical modeling."
-           data-fr="Présentation de ma pratique approfondie en recherche quantitative multi-facteurs, architecture de trading, et modélisation statistique."
-           style="font-size: 1.15rem;">
-           Showcasing my deep practice in multi-factor quantitative research, trading architecture development, financial derivatives pricing, and statistical modeling.
+        <p class="hero-description"
+           data-en="Explore my full collection of practical quantitative finance tools, actuarial risk & derivatives engines, beginner-friendly UofT study helpers, and data science research — all linked directly to GitHub."
+           data-cn="集中展示我的实战量化投研工具、精算与衍生品计算引擎、多伦多大学精算课程中英双语辅助工具以及数据科学研究项目，均附 GitHub 源码直达链接。"
+           data-fr="Découvrez mes outils pratiques de finance quantitative, moteurs actuariels et dérivés, guides d'étude UofT bilingues et projets de science des données sur GitHub.">
+           Explore my full collection of practical quantitative finance tools, actuarial risk & derivatives engines, beginner-friendly UofT study helpers, and data science research — all linked directly to GitHub.
         </p>
     </div>
 </section>
 
 <!-- ==========================
-     Projects
+     Filterable Portfolio Grid
 =========================== -->
-<section class="reveal">
-    <h2 class="section-title" data-cn="核心资产组合" data-en="Core Portfolio" data-fr="Portefeuille Principal">
-        Core Portfolio
-    </h2>
+<section class="reveal active" style="padding-top: 24px;">
+    <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (12)" data-cn="全部项目 (12)" data-fr="Tous les Projets (12)">All Projects (12)</button>
+        <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
+        <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
+        <button class="filter-btn" data-filter="uoft" data-en="UofT Study Helpers" data-cn="UofT 课程辅助工具" data-fr="Outils UofT & SOA">UofT Study Helpers</button>
+        <button class="filter-btn" data-filter="data" data-en="Data Science" data-cn="数据挖掘与分析" data-fr="Science des Données">Data Science</button>
+    </div>
 
     <div class="projects-grid">
 
-        <!-- Project 0: TK Quant Terminal (Flagship) -->
-        <div class="project-card" style="border: 1px solid #ea580c; box-shadow: 0 0 20px rgba(234, 88, 12, 0.15);">
-            <!-- 添加了正确的量化图表路径 -->
-            <img src="images/projects/project1.png" alt="TK Quant Terminal" style="width: 100%; height: 220px; object-fit: cover; border-radius: 15px; margin-bottom: 20px;">
-            
-            <h3 data-cn="TK 量化终端：机构级高频风控引擎" 
-                data-en="TK Quant Terminal: Institutional Quant & Risk Engine" 
-                data-fr="TK Quant Terminal: Moteur Quantitatif Institutionnel">
-                TK Quant Terminal: Institutional Quant & Risk Engine
-            </h3>
-            <p data-cn="采用全异步微服务架构开发的量化交易终端。深度集成大盘宏观基准风控、Z-Score 均值回归套利、参数化 VaR 以及 Kelly 准则动态资金配置。"
-               data-en="A fully asynchronous microservices-based quant trading terminal. Deeply integrates benchmark macro risk monitoring, Z-Score mean reversion arbitrage, parametric VaR, and Kelly Criterion dynamic capital allocation."
-               data-fr="Un terminal de trading quantitatif basé sur des microservices asynchrones. Intègre la surveillance du risque macro, l'arbitrage Z-Score, la VaR paramétrique et l'allocation de capital via le critère de Kelly.">
-               A fully asynchronous microservices-based quant trading terminal. Deeply integrates benchmark macro risk monitoring, Z-Score mean reversion arbitrage, parametric VaR, and Kelly Criterion dynamic capital allocation.
+        <!-- 1. TK Quant Terminal -->
+        <div class="project-card featured" data-category="quant">
+            <img src="images/projects/project1.png" alt="TK Quant Terminal" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 18px;">
+            <span class="project-cat-tag" data-en="Flagship · Quant Terminal" data-cn="旗舰项目 · 量化终端" data-fr="Projet Phare · Terminal">Flagship · Quant Terminal</span>
+            <h3 data-en="TK Quant Terminal: Institutional Quant & Risk Engine" data-cn="TK 量化终端：机构级多因子与风控引擎" data-fr="TK Quant Terminal : Moteur Quantitatif Institutionnel">TK Quant Terminal: Institutional Quant & Risk Engine</h3>
+            <p data-en="Interactive Streamlit trading terminal integrating macro benchmark risk gates, VWAP institutional anchors, Z-Score mean reversion, Kelly Criterion dynamic sizing, and parametric VaR across global markets."
+               data-cn="基于 Streamlit 的交互式量化交易与精算风控终端，集成大盘宏观基准风控阀、机构 VWAP 锚点、Z-Score 均值回归、凯利准则动态仓位与参数化 VaR。"
+               data-fr="Terminal de trading quantitatif Streamlit intégrant le contrôle du risque macro, le VWAP, le retour à la moyenne Z-Score, le critère de Kelly et la VaR paramétrique.">
+               Interactive Streamlit trading terminal integrating macro benchmark risk gates, VWAP institutional anchors, Z-Score mean reversion, Kelly Criterion dynamic sizing, and parametric VaR across global markets.
             </p>
-            <p class="project-method"
-               data-cn="方法：异步微服务架构 · 统计套利 · 参数化 VaR · 动态仓位"
-               data-en="Methods: Async Microservices · StatArb · Parametric VaR · Dynamic Position Sizing"
-               data-fr="Méthodes: Microservices Asynchrones · StatArb · VaR Paramétrique">
-               Methods: Async Microservices · StatArb · Parametric VaR · Dynamic Position Sizing
-            </p>
-            <p>
-                <strong>Tech Stack:</strong> Python · Asyncio · Pandas-TA · SQLite · Streamlit
-            </p>
-            <a href="project-judgment.html" class="btn" style="background: linear-gradient(135deg, #f97316, #ea580c); color: white;"
-               data-cn="查看架构详情"
-               data-en="View Architecture Details"
-               data-fr="Voir les détails de l'architecture">
-                View Architecture Details
-            </a>
+            <div class="tag-row"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">Kelly / VaR</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/tk-quant-terminal" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+                <a href="project-judgment.html" class="btn btn-outline btn-sm" data-en="Architecture Details" data-cn="架构详情" data-fr="Architecture">Architecture Details</a>
+            </div>
         </div>
 
-        <!-- Project 1: Aliyun Tianchi -->
-        <div class="project-card">
-            <!-- 添加了基差回测图表路径 -->
-            <img src="images/projects/project2.png" alt="Aliyun Tianchi Project" style="width: 100%; height: 220px; object-fit: cover; border-radius: 15px; margin-bottom: 20px;">
-            
-            <h3 data-cn="Aliyun Tianchi 数据挖掘项目" 
-                data-en="Aliyun Tianchi Data Mining Project" 
-                data-fr="Projet d'Exploration de Données Aliyun Tianchi">
-                Aliyun Tianchi Data Mining Project
-            </h3>
-            <p data-cn="使用 Python 对大规模商业数据集进行特征工程；应用 EDA 技术识别高维数据中的模式。微调模型参数，优化特定业务场景的预测准确性，展现逻辑解决问题能力。"
-               data-en="Performed feature engineering on large-scale business datasets using Python; applied EDA techniques to identify patterns in high-dimensional data. Fine-tuned model parameters to optimize predictive accuracy for specific business scenarios, demonstrating logical problem-solving skills."
-               data-fr="Ingénierie des caractéristiques sur des ensembles de données commerciales à grande échelle à l'aide de Python; application de techniques d'EDA.">
-               Performed feature engineering on large-scale business datasets using Python; applied EDA techniques to identify patterns in high-dimensional data. Fine-tuned model parameters to optimize predictive accuracy for specific business scenarios, demonstrating logical problem-solving skills.
+        <!-- 2. Quant Backtest & Tearsheet -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</span>
+            <h3 data-en="Quant Backtest & Performance Tearsheet Engine" data-cn="量化策略回测与绩效诊断 Tearsheet 引擎" data-fr="Moteur de Backtesting & Tearsheet Quantitatif">Quant Backtest & Performance Tearsheet Engine</h3>
+            <p data-en="Zero-lookahead next-bar backtesting engine with commission/slippage modeling, built-in Dual MA, Bollinger Mean Reversion & Vol-Target CTA strategies, CSV market loader, and standalone SVG HTML tearsheets."
+               data-cn="无未来函数次日开盘成交回测引擎，内置手续费与滑点建模、双均线/布林带/波动率目标 CTA 策略，支持导入任意 CSV 行情并一键导出 SVG 收益与回撤诊断报告。"
+               data-fr="Moteur de backtesting sans biais futur avec frais/slippage, stratégies Dual MA, Bollinger et CTA Vol-Target, import CSV et rapports HTML SVG.">
+               Zero-lookahead next-bar backtesting engine with commission/slippage modeling, built-in Dual MA, Bollinger Mean Reversion & Vol-Target CTA strategies, CSV market loader, and standalone SVG HTML tearsheets.
             </p>
-            <p class="project-method"
-               data-cn="方法：Python · 特征工程 · EDA"
-               data-en="Methods: Python · Feature Engineering · EDA"
-               data-fr="Méthodes : Python · Ingénierie des Caractéristiques · EDA">
-               Methods: Python · Feature Engineering · EDA
-            </p>
-            <p>
-                <strong>Tech Stack:</strong> Python · Pandas · NumPy · Scikit-Learn
-            </p>
+            <div class="tag-row"><span class="tag">Backtesting</span><span class="tag">Sharpe / Sortino</span><span class="tag">CSV Ready</span><span class="tag">HTML Tearsheet</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-backtest-tearsheet" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
         </div>
 
-        <!-- Project 2: Wellspring -->
-        <div class="project-card">
-            <!-- 添加了早期个人网站截图路径 -->
-            <img src="images/projects/project3.png" alt="Wellspring Project" style="width: 100%; height: 220px; object-fit: cover; border-radius: 15px; margin-bottom: 20px;">
-            
-            <h3 data-cn="Wellspring 社区影响数据分析" 
-                data-en="Wellspring Community Impact Data Analysis" 
-                data-fr="Analyse des Données d'Impact Communautaire Wellspring">
-                Wellspring Community Impact Data Analysis
-            </h3>
-            <p data-cn="使用 Python 和 R 通过数据清理和回归分析来分析社区影响；设计可视化图表，向利益相关者传达关键趋势。"
-               data-en="Analyzed community impact through data cleaning and regression analysis in Python and R; designed visualizations to communicate key trends to stakeholders."
-               data-fr="Analyse de l'impact communautaire grâce au nettoyage des données et à l'analyse de régression en Python et R.">
-               Analyzed community impact through data cleaning and regression analysis in Python and R; designed visualizations to communicate key trends to stakeholders.
+        <!-- 3. Portfolio Optimizer & Risk Parity -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</span>
+            <h3 data-en="Portfolio Optimizer, Risk Parity & Rebalance Sheet" data-cn="多资产组合优化、风险平价与一键调仓单引擎" data-fr="Optimiseur de Portefeuille, Parité de Risque & Ordres">Portfolio Optimizer, Risk Parity & Rebalance Sheet</h3>
+            <p data-en="Institutional portfolio allocation featuring Ledoit-Wolf covariance shrinkage, Min-Variance, Max-Sharpe, Equal Risk Contribution (Risk Parity), Black-Litterman views blending, and actionable BUY/SELL share order sheets."
+               data-cn="机构级资产配置引擎：支持 Ledoit-Wolf 协方差收缩、最小方差、最大夏普、等风险贡献（Risk Parity）、Black-Litterman 观点融合，并直接输出精确到股数的买卖调仓清单。"
+               data-fr="Allocation d'actifs institutionnelle : Ledoit-Wolf, Min-Variance, Max-Sharpe, Parité de Risque (ERC), Black-Litterman et génération d'ordres d'achat/vente.">
+               Institutional portfolio allocation featuring Ledoit-Wolf covariance shrinkage, Min-Variance, Max-Sharpe, Equal Risk Contribution (Risk Parity), Black-Litterman views blending, and actionable BUY/SELL share order sheets.
             </p>
-            <p class="project-method"
-               data-cn="方法：Python · R · 回归分析 · 数据可视化"
-               data-en="Methods: Python · R · Regression Analysis · Visualization"
-               data-fr="Méthodes : Nettoyage de données · Analyse de régression">
-               Methods: Python · R · Regression Analysis · Visualization
+            <div class="tag-row"><span class="tag">Risk Parity (ERC)</span><span class="tag">Black-Litterman</span><span class="tag">Ledoit-Wolf</span><span class="tag">Rebalance Orders</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/portfolio-optimizer-risk-parity" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- 4. Fixed Income Bond Analytics -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Fixed Income & ALM" data-cn="固收交易台与免疫" data-fr="Taux Fixes & ALM">Fixed Income & ALM</span>
+            <h3 data-en="Fixed Income Desk, KRD & Redington Immunization" data-cn="固收债券分析、关键利率久期与 Redington 免疫" data-fr="Analyse Obligataire, KRD & Immunisation de Redington">Fixed Income Desk, KRD & Redington Immunization</h3>
+            <p data-en="Bond valuation, Newton-Raphson YTM, Macaulay/Modified Duration, Convexity, DV01, Z-Spread over Treasury zero curves, 2Y–30Y Key Rate Durations, and Redington two-bond ALM immunization stress testing."
+               data-cn="涵盖债券定价、YTM 求解、久期/凸性/DV01、国债零息曲线 Z-Spread、2Y–30Y 关键利率久期（KRD）画像及 Redington 双债券免疫与 ±200bp 利率冲击测试。"
+               data-fr="Valorisation obligataire, YTM, Duration, Convexité, DV01, Z-Spread, Key Rate Durations (2Y–30Y) et immunisation ALM de Redington sous chocs de taux.">
+               Bond valuation, Newton-Raphson YTM, Macaulay/Modified Duration, Convexity, DV01, Z-Spread over Treasury zero curves, 2Y–30Y Key Rate Durations, and Redington two-bond ALM immunization stress testing.
             </p>
-            <p>
-                <strong>Tech Stack:</strong> Python · R · Matplotlib
+            <div class="tag-row"><span class="tag">YTM / DV01</span><span class="tag">Z-Spread</span><span class="tag">Key Rate Duration</span><span class="tag">Immunization</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/fixed-income-bond-analytics" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- 5. Actuarial Loss Reserving Engine -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Actuarial Science · P&C" data-cn="精算科学 · 财险准备金" data-fr="Actuariat · IARD">Actuarial Science · P&C</span>
+            <h3 data-en="Actuarial Loss Reserving & Solvency II Engine" data-cn="财险精算准备金评估与 Solvency II 风险引擎" data-fr="Moteur de Provisionnement & Solvabilité II">Actuarial Loss Reserving & Solvency II Engine</h3>
+            <p data-en="Loss development triangles, Mack (1993) distribution-free Chain-Ladder standard errors (verified to the dollar on Mack's GenIns benchmark), Bornhuetter-Ferguson, Cape Cod, and ODP Bootstrap VaR/TVaR."
+               data-cn="赔付进展三角形、Mack (1993) 无分布链梯法标准误（精确复现经典论文 GenIns 基准）、BF 法、Cape Cod 法及 ODP Bootstrap 蒙特卡洛 99.5% VaR/TVaR 资本测算。"
+               data-fr="Triangles de liquidation, Chain-Ladder de Mack (1993), Bornhuetter-Ferguson, Cape Cod et ODP Bootstrap pour la VaR/TVaR Solvabilité II.">
+               Loss development triangles, Mack (1993) distribution-free Chain-Ladder standard errors (verified to the dollar on Mack's GenIns benchmark), Bornhuetter-Ferguson, Cape Cod, and ODP Bootstrap VaR/TVaR.
             </p>
+            <div class="tag-row"><span class="tag">Mack Chain-Ladder</span><span class="tag">Bornhuetter-Ferguson</span><span class="tag">ODP Bootstrap</span><span class="tag">Solvency II</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-loss-reserving-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- 6. Stochastic Vol Surface Pricer -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Derivatives & Volatility" data-cn="衍生品与随机波动率" data-fr="Dérivés & Volatilité">Derivatives & Volatility</span>
+            <h3 data-en="Stochastic Vol Surface & Derivatives Pricer" data-cn="随机波动率曲面校准与衍生品定价引擎" data-fr="Surface de Volatilité Stochastique & Dérivés">Stochastic Vol Surface & Derivatives Pricer</h3>
+            <p data-en="BSM 1st/2nd-order Greeks (Vanna & Volga), Implied Volatility solver, Hagan SABR smile calibration, Heston Fourier semi-analytical & Antithetic Monte Carlo (European, Asian, Barrier), and CRR American options."
+               data-cn="支持 BSM 全套一阶/二阶希腊字母、隐含波动率求解、SABR 微笑校准、Heston 傅里叶半解析与对偶蒙特卡洛（欧式/亚式/障碍期权）以及 CRR 美式期权二叉树。"
+               data-fr="Grecques BSM (Vanna/Volga), volatilité implicite, calibration SABR, Heston Fourier & Monte Carlo (européennes, asiatiques, barrières) et arbres CRR américains.">
+               BSM 1st/2nd-order Greeks (Vanna & Volga), Implied Volatility solver, Hagan SABR smile calibration, Heston Fourier semi-analytical & Antithetic Monte Carlo (European, Asian, Barrier), and CRR American options.
+            </p>
+            <div class="tag-row"><span class="tag">Black-Scholes</span><span class="tag">SABR</span><span class="tag">Heston MC</span><span class="tag">CRR American</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/stochastic-vol-surface-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- 7. Economic Scenario Generator & Life ALM Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="ESG & Life Actuarial" data-cn="经济情景与寿险 ALM" data-fr="ESG & Actuariat Vie">ESG & Life Actuarial</span>
+            <h3 data-en="Economic Scenario Generator & Life ALM Risk Lab" data-cn="经济情景生成器（ESG）与寿险 ALM 偿付实验室" data-fr="Générateur de Scénarios Économiques & ALM Vie">Economic Scenario Generator & Life ALM Risk Lab</h3>
+            <p data-en="Nelson-Siegel-Svensson yield curve calibration (0.71 bps RMSE), Vasicek & CIR short-rate models, Cholesky-correlated equity/rate scenarios, Gompertz-Makeham life contingencies, and 20-year ALM ruin testing."
+               data-cn="Nelson-Siegel-Svensson 收益率曲线拟合（RMSE 0.71 bps）、Vasicek/CIR 短利率模型、Cholesky 相关股债情景生成、Gompertz-Makeham 寿险精算与 20 年 ALM 破产压力测试。"
+               data-fr="Courbe Nelson-Siegel-Svensson, taux courts Vasicek/CIR, scénarios corrélés Cholesky, mortalité Gompertz-Makeham et stress-test ALM sur 20 ans.">
+               Nelson-Siegel-Svensson yield curve calibration (0.71 bps RMSE), Vasicek & CIR short-rate models, Cholesky-correlated equity/rate scenarios, Gompertz-Makeham life contingencies, and 20-year ALM ruin testing.
+            </p>
+            <div class="tag-row"><span class="tag">NSS Curve</span><span class="tag">Vasicek / CIR</span><span class="tag">Life Tables</span><span class="tag">ALM Solvency</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/economic-scenario-risk-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- 8. UofT ACT240 / Exam FM Helper -->
+        <div class="project-card" id="uoft-helpers" data-category="uoft">
+            <span class="project-cat-tag" data-en="UofT ACT240 · Exam FM · Bilingual" data-cn="UofT ACT240 · Exam FM · 中英双语" data-fr="UofT ACT240 · Examen FM">UofT ACT240 · Exam FM · Bilingual</span>
+            <h3 data-en="UofT ACT240 & SOA Exam FM Study Helper" data-cn="多伦多大学 ACT240 / SOA Exam FM 零基础辅助工具" data-fr="Assistant d'Étude UofT ACT240 & SOA Examen FM">UofT ACT240 & SOA Exam FM Study Helper</h3>
+            <p data-en="Beginner-friendly step-by-step English/Chinese study helper with offline browser calculator: interest rate equivalence, level/increasing annuities, full loan amortization schedules, IRR/NPV, and Exam FM drills."
+               data-cn="面向精算初学者的中英双语入门工具（含离线网页计算器）：利率/利息力等价换算、水平与等差递增年金、贷款摊销表、IRR/NPV 及 Exam FM 随机刷题生成器。"
+               data-fr="Outil pédagogique bilingue avec calculatrice hors ligne : équivalence de taux, annuités, tableaux d'amortissement, TRI/VAN et exercices Examen FM.">
+               Beginner-friendly step-by-step English/Chinese study helper with offline browser calculator: interest rate equivalence, level/increasing annuities, full loan amortization schedules, IRR/NPV, and Exam FM drills.
+            </p>
+            <div class="tag-row"><span class="tag">ACT240</span><span class="tag">SOA Exam FM</span><span class="tag">Offline Web App</span><span class="tag">EN + 中文</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/uoft-act240-fm-helper" target="_blank" class="btn btn-sm" data-en="GitHub Repo & Guide ↗" data-cn="GitHub 仓库与教程 ↗" data-fr="Dépôt & Guide ↗">GitHub Repo & Guide ↗</a>
+            </div>
+        </div>
+
+        <!-- 9. UofT ACT247 / ACT348 Life Contingencies Helper -->
+        <div class="project-card" data-category="uoft">
+            <span class="project-cat-tag" data-en="UofT ACT247 / ACT348 · Bilingual" data-cn="UofT ACT247 / ACT348 · 中英双语" data-fr="UofT ACT247 / ACT348">UofT ACT247 / ACT348 · Bilingual</span>
+            <h3 data-en="UofT ACT247/348 Life Contingencies Helper" data-cn="多伦多大学 ACT247/348 寿险精算入门辅助工具" data-fr="Assistant UofT ACT247/348 Mathématiques Vie">UofT ACT247/348 Life Contingencies Helper</h3>
+            <p data-en="Step-by-step bilingual study toolkit for life contingencies: Makeham survival tables, UDD vs. Constant Force fractional ages, prospective vs. Thiele recursive reserves, and joint-life / last-survivor identities."
+               data-cn="寿险精算分步讲解与代码验算工具：Makeham 生命表与换算函数、UDD 与常死亡力分数年龄对比、未来法 vs Thiele 递推法准备金验证以及联合生命/最后生存者估值。"
+               data-fr="Boîte à outils bilingue pour les assurances vie : table Makeham, âges fractionnaires (UDD vs Force Constante), réserves prospectives/récursives et vies conjointes.">
+               Step-by-step bilingual study toolkit for life contingencies: Makeham survival tables, UDD vs. Constant Force fractional ages, prospective vs. Thiele recursive reserves, and joint-life / last-survivor identities.
+            </p>
+            <div class="tag-row"><span class="tag">ACT247 / 348</span><span class="tag">Reserves</span><span class="tag">UDD vs CF</span><span class="tag">EN + 中文</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/uoft-act247-life-contingencies-helper" target="_blank" class="btn btn-sm" data-en="GitHub Repo & Guide ↗" data-cn="GitHub 仓库与教程 ↗" data-fr="Dépôt & Guide ↗">GitHub Repo & Guide ↗</a>
+            </div>
+        </div>
+
+        <!-- 10. UofT STA257 / Exam P Probability Helper -->
+        <div class="project-card" data-category="uoft">
+            <span class="project-cat-tag" data-en="UofT STA257 · Exam P · Bilingual" data-cn="UofT STA257 · Exam P · 中英双语" data-fr="UofT STA257 · Examen P">UofT STA257 · Exam P · Bilingual</span>
+            <h3 data-en="UofT STA257/261 & SOA Exam P Probability Helper" data-cn="多伦多大学 STA257 / SOA Exam P 概率与保单工具" data-fr="Assistant UofT STA257 & SOA Examen P">UofT STA257/261 & SOA Exam P Probability Helper</h3>
+            <p data-en="Beginner-friendly bilingual probability & policy modification calculator: exact per-loss E[Y^L], per-payment E[Y^P], Loss Elimination Ratio (LER) under deductibles & limits, Bayes risk updater, and Exam P drills."
+               data-cn="专为 STA257 与 Exam P 新手打造的保单条款与概率辅助工具：精确计算免赔额/保单上限下的单次损失与理赔期望、损失消除率（LER）、贝叶斯风险分类及随机刷题。"
+               data-fr="Calculateur bilingue pour STA257 & Examen P : franchises, plafonds, ratio d'élimination des pertes (LER), théorème de Bayes et générateur d'exercices.">
+               Beginner-friendly bilingual probability & policy modification calculator: exact per-loss E[Y^L], per-payment E[Y^P], Loss Elimination Ratio (LER) under deductibles & limits, Bayes risk updater, and Exam P drills.
+            </p>
+            <div class="tag-row"><span class="tag">STA257 / 261</span><span class="tag">SOA Exam P</span><span class="tag">Deductibles & LER</span><span class="tag">EN + 中文</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/uoft-sta257-exam-p-probability-helper" target="_blank" class="btn btn-sm" data-en="GitHub Repo & Guide ↗" data-cn="GitHub 仓库与教程 ↗" data-fr="Dépôt & Guide ↗">GitHub Repo & Guide ↗</a>
+            </div>
+        </div>
+
+        <!-- 11. Aliyun Tianchi -->
+        <div class="project-card" data-category="data">
+            <img src="images/projects/project2.png" alt="Aliyun Tianchi Data Mining" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 18px;">
+            <span class="project-cat-tag" data-en="Data Science" data-cn="数据挖掘" data-fr="Science des Données">Data Science</span>
+            <h3 data-en="Aliyun Tianchi Data Mining Project" data-cn="Aliyun Tianchi 商业数据挖掘项目" data-fr="Projet d'Exploration de Données Aliyun Tianchi">Aliyun Tianchi Data Mining Project</h3>
+            <p data-en="Performed feature engineering and exploratory data analysis (EDA) on large-scale business datasets in Python, tuning model hyperparameters to optimize predictive accuracy on high-dimensional patterns."
+               data-cn="使用 Python 对大规模商业数据集进行特征工程与探索性数据分析（EDA），识别高维数据模式并微调模型超参数，显著提升预测准确率。"
+               data-fr="Ingénierie des caractéristiques et analyse exploratoire (EDA) sur des ensembles de données commerciales à grande échelle avec Python et Scikit-Learn.">
+               Performed feature engineering and exploratory data analysis (EDA) on large-scale business datasets in Python, tuning model hyperparameters to optimize predictive accuracy on high-dimensional patterns.
+            </p>
+            <div class="tag-row"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-Learn</span><span class="tag">EDA</span></div>
+        </div>
+
+        <!-- 12. Wellspring -->
+        <div class="project-card" data-category="data">
+            <img src="images/projects/project3.png" alt="Wellspring Community Impact" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px; margin-bottom: 18px;">
+            <span class="project-cat-tag" data-en="Statistical Modeling" data-cn="统计建模与可视化" data-fr="Modélisation Statistique">Statistical Modeling</span>
+            <h3 data-en="Wellspring Community Impact Data Analysis" data-cn="Wellspring 社区影响统计数据分析" data-fr="Analyse d'Impact Communautaire Wellspring">Wellspring Community Impact Data Analysis</h3>
+            <p data-en="Cleaned and modeled multi-year community program datasets in Python and R using regression analysis, designing clear visual briefings to communicate measurable social impact trends to stakeholders."
+               data-cn="使用 Python 与 R 对社区项目数据进行清洗与回归分析，设计清晰直观的数据可视化图表，向利益相关方呈现关键趋势与社会影响。"
+               data-fr="Nettoyage de données et analyse de régression en Python et R pour évaluer l'impact communautaire avec des visualisations dédiées aux parties prenantes.">
+               Cleaned and modeled multi-year community program datasets in Python and R using regression analysis, designing clear visual briefings to communicate measurable social impact trends to stakeholders.
+            </p>
+            <div class="tag-row"><span class="tag">Python</span><span class="tag">R</span><span class="tag">Regression</span><span class="tag">Matplotlib</span></div>
         </div>
 
     </div>
@@ -161,8 +262,8 @@
 =========================== -->
 <footer>
     <p>© 2026 Kai Teng. All Rights Reserved.</p>
-    <p data-cn="数学 · 精算科学 · 统计 · 量化研究"
-       data-en="Mathematics · Actuarial Science · Statistics · Quantitative Research"
+    <p data-en="Mathematics · Actuarial Science · Statistics · Quantitative Research"
+       data-cn="数学 · 精算科学 · 统计 · 量化研究"
        data-fr="Mathématiques · Actuariat · Statistiques · Recherche Quantitative">
         Mathematics · Actuarial Science · Statistics · Quantitative Research
     </p>
