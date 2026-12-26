@@ -101,19 +101,19 @@
      Navigation
 =========================== -->
 <header class="navbar">
-    <div class="logo">Kai Teng</div>
+    <a href="index.html" class="logo">Kai Teng</a>
     <nav>
         <ul class="nav-links">
-            <li><a href="index.html" data-cn="首页" data-en="Home" data-fr="Accueil">Home</a></li>
-            <li><a href="projects.html" data-cn="项目" data-en="Projects" data-fr="Projets">Projects</a></li>
-            <li><a href="resume.html" data-cn="简历" data-en="Resume" data-fr="CV">Resume</a></li>
-            <li><a href="contact.html" data-cn="联系" data-en="Contact" data-fr="Contact">Contact</a></li>
+            <li><a href="index.html" data-en="Home" data-cn="首页" data-fr="Accueil">Home</a></li>
+            <li><a href="projects.html" data-en="Projects" data-cn="项目" data-fr="Projets">Projects</a></li>
+            <li><a href="resume.html" class="active" data-en="Resume" data-cn="简历" data-fr="CV">Resume</a></li>
+            <li><a href="contact.html" data-en="Contact" data-cn="联系" data-fr="Contact">Contact</a></li>
         </ul>
     </nav>
 
     <div class="language-switch">
-        <button onclick="changeLanguage('cn')">中文</button>
         <button onclick="changeLanguage('en')">English</button>
+        <button onclick="changeLanguage('cn')">中文</button>
         <button onclick="changeLanguage('fr')">Français</button>
     </div>
 </header>
