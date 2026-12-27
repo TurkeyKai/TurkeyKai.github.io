@@ -68,7 +68,8 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (14)" data-cn="全部项目 (14)" data-fr="Tous les Projets (14)">All Projects (14)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (17)" data-cn="全部项目 (17)" data-fr="Tous les Projets (17)">All Projects (17)</button>
+        <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
         <button class="filter-btn" data-filter="uoft" data-en="UofT Study Helpers" data-cn="UofT 课程辅助工具" data-fr="Outils UofT & SOA">UofT Study Helpers</button>
@@ -76,6 +77,51 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- New 1: SEC EDGAR Filing Watcher -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Automation · SEC EDGAR Pipeline" data-cn="自动化管道 · SEC 监管公告监控" data-fr="Automatisation · SEC EDGAR">Automation · SEC EDGAR Pipeline</span>
+            <h3 data-en="SEC EDGAR Filing Watcher & Webhook Alerter" data-cn="SEC EDGAR 监管公告实时监控与推送管道" data-fr="Moniteur de Dépôts SEC EDGAR & Alertes">SEC EDGAR Filing Watcher & Webhook Alerter</h3>
+            <p data-en="Zero-API-key monitor connecting directly to official SEC EDGAR JSON feeds (10-K, 10-Q, 8-K, Form 4 insider trades & 13F-HR) with SQLite deduplication, Discord/Slack webhooks, .ics calendar export, and warm HTML digests."
+               data-cn="无需 API Key，直连 SEC EDGAR 官方接口实时追踪 10-K/8-K/Form 4 内幕交易与 13F 持仓（内置北美险企与科技股），支持 SQLite 去重、Discord/Slack 推送与 .ics 日历导出。"
+               data-fr="Moniteur sans clé API connecté directement à SEC EDGAR (10-K, 8-K, Form 4, 13F) avec déduplication SQLite, webhooks Discord/Slack et export calendrier .ics.">
+               Zero-API-key monitor connecting directly to official SEC EDGAR JSON feeds (10-K, 10-Q, 8-K, Form 4 insider trades & 13F-HR) with SQLite deduplication, Discord/Slack webhooks, .ics calendar export, and warm HTML digests.
+            </p>
+            <div class="tag-row"><span class="tag">SEC EDGAR</span><span class="tag">SQLite Dedup</span><span class="tag">Webhooks</span><span class="tag">.ics Calendar</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/sec-edgar-filing-watcher" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- New 2: Quant Research MCP Server -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="AI Agents · Model Context Protocol" data-cn="AI Agent 基础设施 · MCP 服务端" data-fr="Agents IA · Protocole MCP">AI Agents · Model Context Protocol</span>
+            <h3 data-en="Quant Research MCP Server (JSON-RPC 2.0)" data-cn="量化与精算研究专用 MCP 服务端" data-fr="Serveur MCP pour la Recherche Quantitative">Quant Research MCP Server (JSON-RPC 2.0)</h3>
+            <p data-en="Self-hosted zero-dependency Model Context Protocol (MCP) server for Claude Desktop, Cursor & Antigravity exposing automated financial CSV look-ahead/outlier auditing, macro .ics calendar generation, and trade log review."
+               data-cn="零依赖自托管 MCP (Model Context Protocol) 服务端，可一键接入 Claude Desktop、Cursor 或 Antigravity，让 AI 直接审计金融 CSV 未来函数/脏数据、生成宏观日历与复盘交易日志。"
+               data-fr="Serveur MCP auto-hébergé sans dépendances pour Claude Desktop et Cursor : audit de qualité CSV (biais futur), calendrier macro .ics et synthèse des journaux de trading.">
+               Self-hosted zero-dependency Model Context Protocol (MCP) server for Claude Desktop, Cursor & Antigravity exposing automated financial CSV look-ahead/outlier auditing, macro .ics calendar generation, and trade log review.
+            </p>
+            <div class="tag-row"><span class="tag">MCP 2024-11-05</span><span class="tag">JSON-RPC 2.0</span><span class="tag">AI Agents</span><span class="tag">Data Audit</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-research-mcp-server" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- New 3: Trade Journal & Alert Bot -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Trading Workflow · SQLite + Alerts" data-cn="交易复盘工作流 · SQLite + 告警" data-fr="Workflow Trading · SQLite + Alertes">Trading Workflow · SQLite + Alerts</span>
+            <h3 data-en="Personal Trade & Thesis Journal + Alert Bot" data-cn="本地 SQLite 交易逻辑复盘日志与价格告警机器人" data-fr="Journal de Trading SQLite & Bot d'Alertes">Personal Trade & Thesis Journal + Alert Bot</h3>
+            <p data-en="Privacy-first local SQLite trade & investment thesis journal with behavioral mistake tagging, declarative Discord/Slack price threshold alert rules, CSV export, and a warm-toned HTML review dashboard."
+               data-cn="本地隐私优先的 SQLite 交易与投资逻辑复盘系统，支持策略归因、行为失误标签统计、声明式价格阈值 Webhook 告警以及暖色调 HTML 复盘看板。"
+               data-fr="Journal de trading SQLite local avec suivi des thèses et biais comportementaux, moteur d'alertes Discord/Slack, export CSV et tableau de bord HTML.">
+               Privacy-first local SQLite trade & investment thesis journal with behavioral mistake tagging, declarative Discord/Slack price threshold alert rules, CSV export, and a warm-toned HTML review dashboard.
+            </p>
+            <div class="tag-row"><span class="tag">SQLite</span><span class="tag">Trade Journal</span><span class="tag">Alert Bot</span><span class="tag">HTML Dashboard</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/trade-journal-and-alert-bot" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- 1. TK Quant Terminal -->
         <div class="project-card featured" data-category="quant">
