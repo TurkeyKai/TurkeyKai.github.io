@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (17)" data-cn="全部项目 (17)" data-fr="Tous les Projets (17)">All Projects (17)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (19)" data-cn="全部项目 (19)" data-fr="Tous les Projets (19)">All Projects (19)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,37 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Featured: TFSA ETF Smart Advisor (Family, Friends & Quant) -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Live Web App · Family, Friends &amp; Quant" data-cn="在线多场景应用 · 家人/朋友/量化" data-fr="App Web · Famille, Amis &amp; Quant">Live Web App · Family, Friends &amp; Quant</span>
+            <h3 data-en="TFSA ETF Smart Advisor (21 TSX Commission-Free ETFs)" data-cn="加拿大 TFSA 免佣 ETF 智能配置助手（4 大生活场景）" data-fr="Conseiller ETF CELI/TFSA (21 ETF TSX sans frais)">TFSA ETF Smart Advisor (21 TSX Commission-Free ETFs)</h3>
+            <p data-en="Warm bilingual web app &amp; FastAPI backend covering 21 Canadian commission-free TSX ETFs with 4 real-life presets: Family Steady, Friends/Student Monthly DCA, Tax-Free Dividend Income, and 6-Factor Quant Rotation."
+               data-cn="专为家人、朋友、学生与量化爱好者打造的暖色调双语应用与 FastAPI 后端，覆盖 21 只加拿大免佣 TSX ETF，支持爸妈稳健养老、学生月定投、免税红利现金流与六因子量化轮动一键切换。"
+               data-fr="Application web bilingue et backend FastAPI couvrant 21 ETF canadiens sans commission avec 4 scénarios : Famille Prudent, Étudiant DCA, Dividendes sans impôt et Rotation Quant.">
+               Warm bilingual web app &amp; FastAPI backend covering 21 Canadian commission-free TSX ETFs with 4 real-life presets: Family Steady, Friends/Student Monthly DCA, Tax-Free Dividend Income, and 6-Factor Quant Rotation.
+            </p>
+            <div class="tag-row"><span class="tag">TSX TFSA</span><span class="tag">4 Scenarios</span><span class="tag">FastAPI</span><span class="tag">Live App</span></div>
+            <div class="card-actions">
+                <a href="https://turkeykai.github.io/tfsa-etf-smart-advisor/" target="_blank" class="btn btn-sm" data-en="Open Live App ↗" data-cn="直接打开网页版 ↗" data-fr="Ouvrir l'App ↗">Open Live App ↗</a>
+                <a href="https://github.com/TurkeyKai/tfsa-etf-smart-advisor" target="_blank" class="btn btn-outline btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Featured: Mac Quant Auto-Analyst -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="macOS Daemon · Self-Evaluating Quant" data-cn="Mac 后台守护程序 · 自我进化量化" data-fr="Daemon macOS · Quant Auto-Évolutif">macOS Daemon · Self-Evaluating Quant</span>
+            <h3 data-en="Mac Quant Auto-Analyst (Closed-Loop Self-Evaluation)" data-cn="Mac 本地长期运行自动量化自我分析程序" data-fr="Mac Quant Auto-Analyst (Auto-Évaluation Continue)">Mac Quant Auto-Analyst (Closed-Loop Self-Evaluation)</h3>
+            <p data-en="Long-running Mac local daemon that fetches live market data, grades its own prior signals against realized returns in SQLite, adapts multi-factor weights automatically, sends macOS alerts, and updates a warm live dashboard."
+               data-cn="专为 Mac 本地长期后台（launchd）打造的自主进化量化分析程序：自动拉取行情、对照真实涨跌给自己过往预测打分、动态进化因子权重、macOS 桌面通知并刷新暖色调本地看板。"
+               data-fr="Daemon macOS longue durée avec auto-évaluation continue sur SQLite, pondération adaptative des facteurs, notifications macOS et tableau de bord HTML auto-rafraîchi.">
+               Long-running Mac local daemon that fetches live market data, grades its own prior signals against realized returns in SQLite, adapts multi-factor weights automatically, sends macOS alerts, and updates a warm live dashboard.
+            </p>
+            <div class="tag-row"><span class="tag">macOS launchd</span><span class="tag">Self-Evaluating</span><span class="tag">SQLite</span><span class="tag">Auto-Refresh</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/mac-quant-auto-analyst" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- New 1: SEC EDGAR Filing Watcher -->
         <div class="project-card featured" data-category="automation">
