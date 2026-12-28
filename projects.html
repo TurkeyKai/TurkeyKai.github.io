@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (19)" data-cn="全部项目 (19)" data-fr="Tous les Projets (19)">All Projects (19)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (27)" data-cn="全部项目 (27)" data-fr="Tous les Projets (27)">All Projects (27)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,126 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Trending 1/8: Options GEX & Dealer Positioning Radar -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Market Microstructure · Options GEX" data-cn="市场微观结构 · 期权做市商 GEX" data-fr="Microstructure · Options GEX">Market Microstructure · Options GEX</span>
+            <h3 data-en="Options GEX &amp; Dealer Positioning Radar" data-cn="期权做市商 Gamma 敞口（GEX）与翻转位雷达" data-fr="Radar d'Exposition Gamma (GEX) &amp; Vanna">Options GEX &amp; Dealer Positioning Radar</h3>
+            <p data-en="Computes Dealer Gamma Exposure (GEX) per strike, Zero-Gamma Flip via bisection, Call/Put Walls, and Vanna Exposure (VEX) from synthetic or real CSV option chains with warm SVG reports."
+               data-cn="零依赖计算做市商各行权价 Gamma 敞口（GEX）、零 Gamma 翻转位（Gamma Flip）、Call/Put 压力支撑墙与 Vanna 敞口，支持实盘 CSV 期权链导入与暖色调 SVG 报告。"
+               data-fr="Calcule l'exposition Gamma (GEX), le point Zero-Gamma Flip, les murs Call/Put et le Vanna (VEX) à partir de chaînes d'options CSV avec rapports SVG.">
+               Computes Dealer Gamma Exposure (GEX) per strike, Zero-Gamma Flip via bisection, Call/Put Walls, and Vanna Exposure (VEX) from synthetic or real CSV option chains with warm SVG reports.
+            </p>
+            <div class="tag-row"><span class="tag">Dealer GEX</span><span class="tag">Gamma Flip</span><span class="tag">Vanna (VEX)</span><span class="tag">CSV Chain</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/options-gex-dealer-radar" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Trending 2/8: Limit Order Book, OFI & Avellaneda-Stoikov Sim -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="High-Frequency · Order Book &amp; MM" data-cn="高频微观结构 · 订单簿与做市模拟" data-fr="Haute Fréquence · Carnet d'Ordres">High-Frequency · Order Book &amp; MM</span>
+            <h3 data-en="Limit Order Book (LOB), OFI &amp; Market-Making Sim" data-cn="价格-时间优先限价订单簿（LOB）、OFI 与做市模拟器" data-fr="Carnet d'Ordres (LOB), OFI &amp; Market-Making">Limit Order Book (LOB), OFI &amp; Market-Making Sim</h3>
+            <p data-en="Exact Price-Time Priority LOB matching engine (Limit, Market, Cancel), Volume-Weighted Micro-Price, Cont-Kukanov-Stoikov Order Flow Imbalance (OFI), and Avellaneda-Stoikov inventory-skew market making."
+               data-cn="纯 Python 精确实现价格-时间优先（FIFO）撮合引擎、成交量加权微价格（Micro-Price）、订单流不平衡（OFI）及 Avellaneda-Stoikov 库存偏斜做市模拟。"
+               data-fr="Moteur d'appariement LOB priorité prix-temps, Micro-Price, déséquilibre de flux d'ordres (OFI) et simulation de market-making Avellaneda-Stoikov.">
+               Exact Price-Time Priority LOB matching engine (Limit, Market, Cancel), Volume-Weighted Micro-Price, Cont-Kukanov-Stoikov Order Flow Imbalance (OFI), and Avellaneda-Stoikov inventory-skew market making.
+            </p>
+            <div class="tag-row"><span class="tag">LOB Matching</span><span class="tag">OFI</span><span class="tag">Avellaneda-Stoikov</span><span class="tag">Micro-Price</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/limit-order-book-ofi-sim" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Trending 3/8: Kalman Filter Pairs Trading & Stat-Arb -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Stat-Arb · State-Space Kalman" data-cn="统计套利 · 卡尔曼滤波配对交易" data-fr="Arbitrage Statistique · Kalman">Stat-Arb · State-Space Kalman</span>
+            <h3 data-en="Kalman Filter Pairs Trading &amp; Stat-Arb Engine" data-cn="卡尔曼滤波动态对冲配对交易与统计套利引擎" data-fr="Trading de Paires par Filtre de Kalman">Kalman Filter Pairs Trading &amp; Stat-Arb Engine</h3>
+            <p data-en="Pure-Python 2D state-space Kalman Filter tracking dynamic hedge ratios without look-ahead bias, paired with OU mean-reversion half-life, Hurst exponent, ADF t-stat, CSV import, and SVG reports."
+               data-cn="纯 Python 二维状态空间卡尔曼滤波实时追踪漂移对冲比率 β_t（零未来函数），集成 OU 半衰期、Hurst 指数、ADF 检验、实盘 CSV 导入与三图联动 SVG 报告。"
+               data-fr="Filtre de Kalman 2D estimant le ratio de couverture dynamique sans biais futur, demi-vie OU, exposant de Hurst, test ADF et backtest complet.">
+               Pure-Python 2D state-space Kalman Filter tracking dynamic hedge ratios without look-ahead bias, paired with OU mean-reversion half-life, Hurst exponent, ADF t-stat, CSV import, and SVG reports.
+            </p>
+            <div class="tag-row"><span class="tag">Kalman Filter</span><span class="tag">OU Half-Life</span><span class="tag">Hurst</span><span class="tag">Pairs Trading</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/kalman-pairs-stat-arb" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Trending 4/8: Credit Default & Merton Distance-to-Default Radar -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Credit Risk · Merton &amp; Basel III" data-cn="信用风险 · Merton 违约距离与巴塞尔" data-fr="Risque de Crédit · Merton &amp; Bâle III">Credit Risk · Merton &amp; Basel III</span>
+            <h3 data-en="Credit Default &amp; Merton Distance-to-Default Radar" data-cn="Merton 结构化违约距离与巴塞尔信用 VaR 雷达" data-fr="Radar de Défaut Structurel de Merton &amp; VaR Crédit">Credit Default &amp; Merton Distance-to-Default Radar</h3>
+            <p data-en="Nonlinear Merton/KMV solver for implied asset value &amp; volatility, Distance-to-Default (DtD), 1Y PD, implied credit spreads, Altman Z-Score distress zones, and Basel Vasicek 99.9% Credit VaR."
+               data-cn="纯 Python 求解 Merton/KMV 隐含资产价值与波动率、违约距离 DtD、隐含信用利差、Altman Z-Score 财务困境分区与巴塞尔 Vasicek 99.9% 信用 VaR 资本。"
+               data-fr="Solveur structurel Merton/KMV (DtD, PD 1 an, spreads implicites), score Z d'Altman et VaR Crédit Vasicek 99,9 % conforme à Bâle II/III.">
+               Nonlinear Merton/KMV solver for implied asset value &amp; volatility, Distance-to-Default (DtD), 1Y PD, implied credit spreads, Altman Z-Score distress zones, and Basel Vasicek 99.9% Credit VaR.
+            </p>
+            <div class="tag-row"><span class="tag">Merton KMV</span><span class="tag">Altman Z</span><span class="tag">Vasicek VaR</span><span class="tag">Credit Spread</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/credit-default-merton-radar" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Trending 5/8: Earnings Volatility & VRP Implied-Move Scanner -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Options Volatility · Earnings VRP" data-cn="期权波动率 · 财报 VRP 扫描器" data-fr="Volatilité Options · VRP Résultats">Options Volatility · Earnings VRP</span>
+            <h3 data-en="Earnings Volatility &amp; VRP Implied-Move Scanner" data-cn="财报期权隐含涨跌幅与方差风险溢价（VRP）扫描器" data-fr="Scanner de Volatilité &amp; Prime de Risque (VRP)">Earnings Volatility &amp; VRP Implied-Move Scanner</h3>
+            <p data-en="Screens pre-earnings option chains using ATM Straddle implied moves vs history, Yang-Zhang realized volatility, term-structure backwardation, pure event-jump variance, and action tiers."
+               data-cn="扫描财报前期权链：对比 ATM 跨式隐含涨跌幅与历史波动、Yang-Zhang 隔夜实际波动率、期限结构倒挂度与事件方差拆解，自动输出分级决策建议。"
+               data-fr="Analyse pré-résultats : mouvement implicite Straddle ATM, volatilité réalisée Yang-Zhang, structure par terme et prime de risque de variance (VRP).">
+               Screens pre-earnings option chains using ATM Straddle implied moves vs history, Yang-Zhang realized volatility, term-structure backwardation, pure event-jump variance, and action tiers.
+            </p>
+            <div class="tag-row"><span class="tag">Earnings VRP</span><span class="tag">Yang-Zhang RV</span><span class="tag">Implied Move</span><span class="tag">Term Slope</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/earnings-vrp-implied-move-scanner" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Trending 6/8: Lee-Carter Stochastic Mortality & Longevity Risk -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Life Actuarial · Longevity Risk" data-cn="寿险精算 · 长寿风险预测" data-fr="Actuariat Vie · Risque de Longévité">Life Actuarial · Longevity Risk</span>
+            <h3 data-en="Lee-Carter Stochastic Mortality &amp; Longevity Forecaster" data-cn="Lee-Carter 随机死亡率建模与长寿风险资本实验室" data-fr="Prévision de Mortalité Stochastique Lee-Carter">Lee-Carter Stochastic Mortality &amp; Longevity Forecaster</h3>
+            <p data-en="Pure-Python rank-1 SVD calibration of the Lee-Carter (1992) mortality surface, random-walk-with-drift k_t Monte Carlo fan charts, projected life expectancy e_65, and annuity longevity capital shocks."
+               data-cn="纯 Python 幂迭代 SVD 校准经典 Lee-Carter 死亡率曲面，蒙特卡洛模拟 κ_t 扇形图、预测 65 岁预期余寿 e_65 并量化年金长寿风险资本冲击。"
+               data-fr="Calibration SVD du modèle Lee-Carter, simulation Monte Carlo de κ_t, espérance de vie e_65 et chocs de capital longévité sur rentes viagères.">
+               Pure-Python rank-1 SVD calibration of the Lee-Carter (1992) mortality surface, random-walk-with-drift k_t Monte Carlo fan charts, projected life expectancy e_65, and annuity longevity capital shocks.
+            </p>
+            <div class="tag-row"><span class="tag">Lee-Carter SVD</span><span class="tag">Longevity Risk</span><span class="tag">Annuity PV</span><span class="tag">Fan Chart</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-mortality-lee-carter" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Trending 7/8: P&C Insurance Frequency-Severity GLM Ratemaking -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="P&amp;C Pricing · IRLS GLMs" data-cn="财险精算定价 · IRLS 广义线性模型" data-fr="Tarification IARD · GLM IRLS">P&amp;C Pricing · IRLS GLMs</span>
+            <h3 data-en="P&amp;C Insurance Frequency-Severity GLM Ratemaking Engine" data-cn="非寿险频率-严重度 GLM 精算定价与基尼检验引擎" data-fr="Moteur de Tarification GLM Fréquence-Sévérité">P&amp;C Insurance Frequency-Severity GLM Ratemaking Engine</h3>
+            <p data-en="From-scratch IRLS solver for Poisson Claim Frequency (with log-exposure offset) and Gamma Severity GLMs, multiplicative pure-premium rating relativities, Actuarial Gini/Lorenz lift curves, and A/E deciles."
+               data-cn="零依赖手写 IRLS 求解泊松频率 GLM（含暴露度偏置）与伽马严重度 GLM，输出乘法费率因子、精算基尼系数、洛伦兹提升曲线与十分位 A/E 检验表。"
+               data-fr="Solveur IRLS pur Python pour GLM Poisson (fréquence) et Gamma (sévérité), relativités tarifaires, courbe de Lorenz, indice de Gini et lift décile A/E.">
+               From-scratch IRLS solver for Poisson Claim Frequency (with log-exposure offset) and Gamma Severity GLMs, multiplicative pure-premium rating relativities, Actuarial Gini/Lorenz lift curves, and A/E deciles.
+            </p>
+            <div class="tag-row"><span class="tag">Poisson GLM</span><span class="tag">Gamma GLM</span><span class="tag">IRLS Solver</span><span class="tag">Gini / Lift</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/insurance-glm-ratemaking-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Trending 8/8: Macro Yield-Curve Recession & Policy-Rate Monitor -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Macro Quant · Yield Curve &amp; Fed" data-cn="宏观量化 · 收益率曲线与美联储" data-fr="Macro Quant · Courbe des Taux">Macro Quant · Yield Curve &amp; Fed</span>
+            <h3 data-en="Macro Yield-Curve Recession &amp; Policy-Rate Monitor" data-cn="宏观收益率曲线衰退概率与政策利率监控台" data-fr="Moniteur Macro de Récession &amp; Règle de Taylor">Macro Yield-Curve Recession &amp; Policy-Rate Monitor</h3>
+            <p data-en="Combines the NY Fed Estrella-Mishkin 10Y-3M probit recession probability, real-time Sahm Rule unemployment trigger, and Taylor (1993) policy-rate stance with CSV import and warm dual-SVG dashboards."
+               data-cn="集成纽约联储 Estrella-Mishkin 10Y-3M 衰退概率 Probit 模型、萨姆规则失业率预警与泰勒规则政策紧缩度，支持 CSV 导入与暖色调双图 SVG 报告。"
+               data-fr="Probabilité de récession Probit Fed NY (10A-3M), règle de Sahm sur le chômage et taux directeur implicite de Taylor avec tableaux de bord SVG.">
+               Combines the NY Fed Estrella-Mishkin 10Y-3M probit recession probability, real-time Sahm Rule unemployment trigger, and Taylor (1993) policy-rate stance with CSV import and warm dual-SVG dashboards.
+            </p>
+            <div class="tag-row"><span class="tag">NY Fed Probit</span><span class="tag">Sahm Rule</span><span class="tag">Taylor Rule</span><span class="tag">Macro Regime</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/macro-yield-recession-monitor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Featured: TFSA ETF Smart Advisor (Family, Friends & Quant) -->
         <div class="project-card featured" data-category="quant">
