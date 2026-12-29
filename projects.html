@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (57)" data-cn="全部项目 (57)" data-fr="Tous les Projets (57)">All Projects (57)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (63)" data-cn="全部项目 (63)" data-fr="Tous les Projets (63)">All Projects (63)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 5 #1: Almgren-Chriss Optimal Execution Simulator -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Algo Execution · Almgren-Chriss" data-cn="算法交易 · Almgren-Chriss 最优拆单" data-fr="Exécution Algo · Almgren-Chriss">Algo Execution · Almgren-Chriss</span>
+            <h3 data-en="Almgren-Chriss Optimal Execution &amp; TWAP/VWAP Sim" data-cn="Almgren-Chriss 最优清算路径与 TWAP/VWAP 执行缺口模拟器" data-fr="Exécution Optimale Almgren-Chriss, TWAP &amp; VWAP">Almgren-Chriss Optimal Execution &amp; TWAP/VWAP Sim</h3>
+            <p data-en="Exact closed-form Almgren-Chriss (2000) optimal liquidation balancing permanent/temporary market impact vs timing risk, benchmarked against uniform TWAP and U-shaped VWAP."
+               data-cn="精确求解经典 Almgren-Chriss (2000) 最优拆单路径，权衡永久/临时市场冲击与持仓波动风险，并与 TWAP 及 U 型 VWAP 对比执行缺口。"
+               data-fr="Trajectoire optimale d'Almgren-Chriss (2000) équilibrant impact de marché et risque de volatilité, comparée à TWAP et VWAP en U.">
+               Exact closed-form Almgren-Chriss (2000) optimal liquidation balancing permanent/temporary market impact vs timing risk, benchmarked against uniform TWAP and U-shaped VWAP.
+            </p>
+            <div class="tag-row"><span class="tag">Almgren-Chriss</span><span class="tag">TWAP / VWAP</span><span class="tag">Impl. Shortfall</span><span class="tag">Execution</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/almgren-chriss-optimal-execution-sim" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #2: Counterparty CVA, DVA & 95% PFE XVA Engine -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Derivatives Risk · CVA / DVA / PFE" data-cn="交易对手风险 · CVA/DVA 与 PFE" data-fr="Risque Contrepartie · CVA &amp; PFE">Derivatives Risk · CVA / DVA / PFE</span>
+            <h3 data-en="Counterparty Credit Risk: EPE, 95% PFE, CVA &amp; DVA" data-cn="场外利率互换交易对手信用风险（EPE/95% PFE/CVA/DVA）引擎" data-fr="Risque de Crédit de Contrepartie (EPE, PFE 95 %, CVA/DVA)">Counterparty Credit Risk: EPE, 95% PFE, CVA &amp; DVA</h3>
+            <p data-en="Monte Carlo Vasicek/Hull-White interest-rate swap exposure engine computing hump-shaped EE, EPE, 95% PFE, unilateral CVA, and bilateral DVA with warm SVG exposure profiles."
+               data-cn="蒙特卡洛模拟利率互换全生命周期驼峰型敞口曲线，精确计算期望正敞口 EPE、95% 潜在未来敞口 PFE、单边 CVA 与双边 DVA。"
+               data-fr="Simulation Monte Carlo d'exposition sur swaps de taux : EE en bosse, EPE, PFE 95 %, CVA unilatérale et DVA bilatérale.">
+               Monte Carlo Vasicek/Hull-White interest-rate swap exposure engine computing hump-shaped EE, EPE, 95% PFE, unilateral CVA, and bilateral DVA with warm SVG exposure profiles.
+            </p>
+            <div class="tag-row"><span class="tag">CVA / DVA</span><span class="tag">95% PFE</span><span class="tag">IRS Exposure</span><span class="tag">XVA</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/counterparty-cva-pfe-xva-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #3: Variable Annuity GMDB Rider Pricer -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Life Actuarial · Variable Annuity GMDB" data-cn="寿险精算 · 变额年金 GMDB" data-fr="Actuariat Vie · Rente Variable GMDB">Life Actuarial · Variable Annuity GMDB</span>
+            <h3 data-en="Variable Annuity GMDB Rider &amp; CTE Capital Pricer" data-cn="变额年金 GMDB（本金返还 vs 年度棘轮）随机定价与 CTE 资本" data-fr="Tarification de Garantie GMDB &amp; Capital CTE70/90">Variable Annuity GMDB Rider &amp; CTE Capital Pricer</h3>
+            <p data-en="Risk-neutral Monte Carlo valuation of Return-of-Premium (ROP) and Annual High-Water Mark Ratchet GMDB riders, solving fair rider fees (bps) and CTE70/CTE90 tail capital reserves."
+               data-cn="风险中性蒙特卡洛评估本金返还型（ROP）与年度高水位棘轮型（Ratchet）GMDB 附约，求解公平费率（bps）与 CTE70/CTE90 尾部准备金。"
+               data-fr="Valorisation Monte Carlo des garanties GMDB (ROP et Ratchet annuel), frais équitables en bps et réserves de capital CTE70/CTE90.">
+               Risk-neutral Monte Carlo valuation of Return-of-Premium (ROP) and Annual High-Water Mark Ratchet GMDB riders, solving fair rider fees (bps) and CTE70/CTE90 tail capital reserves.
+            </p>
+            <div class="tag-row"><span class="tag">GMDB Rider</span><span class="tag">Ratchet</span><span class="tag">CTE70 / CTE90</span><span class="tag">SOA ALTAM</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/variable-annuity-gmdb-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #4: Parametric Weather Insurance Pricer + LM Studio -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Climate InsurTech · Parametric + LM Studio" data-cn="气候保险科技 · 参数型天气保险" data-fr="InsurTech Climat · Assurance Paramétrique">Climate InsurTech · Parametric + LM Studio</span>
+            <h3 data-en="Parametric Weather &amp; Climate Index Insurance Pricer" data-cn="参数型天气与气候指数保险定价器（含本地 LM Studio 核保简报）" data-fr="Tarification d'Assurance Météo Paramétrique &amp; LM Studio">Parametric Weather &amp; Climate Index Insurance Pricer</h3>
+            <p data-en="Prices Ontario Heat CDD, Prairie Drought Rainfall, and Atlantic Hurricane Wind parametric index contracts with trigger probabilities, Rate-on-Line (RoL), and local LM Studio briefs."
+               data-cn="定价安省高温 CDD、草原干旱降雨量与大西洋飓风风速参数型合约，输出触发概率、费率（RoL）与本地 LM Studio 核保简报。"
+               data-fr="Tarifie des contrats paramétriques (chaleur CDD, sécheresse, ouragans) avec taux en ligne (RoL) et synthèses locales via LM Studio.">
+               Prices Ontario Heat CDD, Prairie Drought Rainfall, and Atlantic Hurricane Wind parametric index contracts with trigger probabilities, Rate-on-Line (RoL), and local LM Studio briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Parametric</span><span class="tag">Weather Index</span><span class="tag">Rate-on-Line</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/parametric-weather-insurance-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #5: Canadian RESP & CESG Education Planner + LM Studio -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Canadian Finance · RESP / CESG + LM Studio" data-cn="加拿大理财 · RESP 教育基金与 CESG" data-fr="Finances Canada · REEE &amp; SCEE">Canadian Finance · RESP / CESG + LM Studio</span>
+            <h3 data-en="Canadian RESP &amp; 20% CESG Education Savings Planner" data-cn="加拿大 RESP 教育储蓄计划与 20% 联邦 CESG 补贴优化器" data-fr="Planificateur d'Épargne-Études REEE &amp; Subvention SCEE">Canadian RESP &amp; 20% CESG Education Savings Planner</h3>
+            <p data-en="Models CRA's $50,000 lifetime RESP cap and 20% CESG grant ($7,200 max with catch-up rules), comparing Annual Pacing vs Hybrid Front-Loading vs Lump Sum with local LM Studio briefs."
+               data-cn="严格遵循 CRA $50,000 供款上限与 20% CESG 联邦补贴（$7,200 封顶与补领规则），对比三大供款策略并接入本地 LM Studio 家庭规划简报。"
+               data-fr="Modélise le plafond REEE de 50 000 $ et la SCEE de 20 % (max 7 200 $), comparant versements annuels, hybrides et forfaitaires avec LM Studio.">
+               Models CRA's $50,000 lifetime RESP cap and 20% CESG grant ($7,200 max with catch-up rules), comparing Annual Pacing vs Hybrid Front-Loading vs Lump Sum with local LM Studio briefs.
+            </p>
+            <div class="tag-row"><span class="tag">RESP / CESG</span><span class="tag">$7,200 Grant</span><span class="tag">LM Studio</span><span class="tag">Canada</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-resp-cesg-education-planner" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #6: LM Studio Actuarial Python Code Reviewer -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Local AI · AST Code Auditor" data-cn="本地 AI · 精算代码静态审计" data-fr="IA Locale · Audit de Code AST">Local AI · AST Code Auditor</span>
+            <h3 data-en="LM Studio Actuarial &amp; Quant Python Code Reviewer" data-cn="LM Studio 隐私优先精算与量化 Python 代码静态审计副驾驶" data-fr="Réviseur de Code Python Actuariel &amp; Quant (AST + LM Studio)">LM Studio Actuarial &amp; Quant Python Code Reviewer</h3>
+            <p data-en="Zero-dependency Python AST static auditor detecting mutable defaults, bare excepts, float equality bugs, and unseeded Monte Carlo RNGs, paired with offline local LM Studio refactoring advice."
+               data-cn="基于 Python 内置 AST 静态排查可变默认参数、裸 except、浮点数直接相等与未固定种子的蒙特卡洛随机数，并结合本地 LM Studio 离线给出重构建议。"
+               data-fr="Auditeur AST Python détectant les pièges numériques et Monte Carlo non reproductibles, couplé aux conseils de refactorisation locaux LM Studio.">
+               Zero-dependency Python AST static auditor detecting mutable defaults, bare excepts, float equality bugs, and unseeded Monte Carlo RNGs, paired with offline local LM Studio refactoring advice.
+            </p>
+            <div class="tag-row"><span class="tag">Python AST</span><span class="tag">Code Review</span><span class="tag">LM Studio</span><span class="tag">Privacy-First</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-actuarial-code-reviewer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 4 #1: Hierarchical Risk Parity (HRP) Lab -->
         <div class="project-card featured" data-category="quant">
