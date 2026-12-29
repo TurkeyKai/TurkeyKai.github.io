@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (45)" data-cn="全部项目 (45)" data-fr="Tous les Projets (45)">All Projects (45)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (51)" data-cn="全部项目 (51)" data-fr="Tous les Projets (51)">All Projects (51)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 3 #1: Treasury Yield Curve PCA Lab -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Fixed Income · Yield Curve PCA" data-cn="固收利率 · 收益率曲线 PCA" data-fr="Taux Fixes · ACP Courbe des Taux">Fixed Income · Yield Curve PCA</span>
+            <h3 data-en="Treasury Yield Curve PCA &amp; Butterfly Hedging Lab" data-cn="美债收益率曲线 PCA（水平/斜率/曲率）与蝶式对冲实验室" data-fr="ACP de la Courbe des Taux &amp; Couverture Papillon">Treasury Yield Curve PCA &amp; Butterfly Hedging Lab</h3>
+            <p data-en="Exact Jacobi eigendecomposition PCA on 3M–30Y Treasury yield changes extracting Level, Slope, and Curvature factors plus PCA-neutral 2s5s10s butterfly DV01 hedge weights."
+               data-cn="纯 Python 精确 Jacobi 特征分解对 3M–30Y 美债收益率日变动做主成分分析，提取水平、斜率与曲率三因子并计算 PCA 中性 2s5s10s 蝶式对冲权重。"
+               data-fr="ACP par décomposition de Jacobi sur la courbe 3M–30A (Niveau, Pente, Courbure) et calcul des poids DV01 neutres pour le papillon 2s5s10s.">
+               Exact Jacobi eigendecomposition PCA on 3M–30Y Treasury yield changes extracting Level, Slope, and Curvature factors plus PCA-neutral 2s5s10s butterfly DV01 hedge weights.
+            </p>
+            <div class="tag-row"><span class="tag">Jacobi PCA</span><span class="tag">Level/Slope/Curv</span><span class="tag">2s5s10s Butterfly</span><span class="tag">Rates</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/treasury-yield-curve-pca-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 3 #2: Fractional & Multi-Asset Kelly Criterion Position Sizer -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Quant Risk · Kelly Sizing" data-cn="量化风控 · 凯利准则仓位" data-fr="Gestion du Risque · Critère de Kelly">Quant Risk · Kelly Sizing</span>
+            <h3 data-en="Fractional &amp; Multi-Asset Kelly Position Sizer" data-cn="分数凯利与多资产连续凯利仓位管理及回撤前沿引擎" data-fr="Dimensionnement de Position Kelly Fractionnaire &amp; Multi-Actifs">Fractional &amp; Multi-Asset Kelly Position Sizer</h3>
+            <p data-en="Binary-event Kelly sizing for prediction markets, continuous-time multi-asset Kelly vector, and Monte Carlo geometric growth vs catastrophic drawdown frontiers across 0.25x–1.5x Kelly."
+               data-cn="支持二元预测市场凯利公式、多资产连续时间凯利向量及 0.25x–1.5x 凯利倍数的蒙特卡洛复利增长与极端回撤前沿对比。"
+               data-fr="Critère de Kelly binaire et multi-actifs en temps continu avec frontière Monte Carlo croissance géométrique vs drawdown extrême.">
+               Binary-event Kelly sizing for prediction markets, continuous-time multi-asset Kelly vector, and Monte Carlo geometric growth vs catastrophic drawdown frontiers across 0.25x–1.5x Kelly.
+            </p>
+            <div class="tag-row"><span class="tag">Half Kelly</span><span class="tag">Multi-Asset</span><span class="tag">Drawdown Frontier</span><span class="tag">Monte Carlo</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/kelly-criterion-position-sizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 3 #3: Solvency II SCR Capital Aggregator + LM Studio -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Actuarial Capital · Solvency II + LM Studio" data-cn="精算资本 · Solvency II + LM Studio" data-fr="Capital Actuariel · Solvabilité II">Actuarial Capital · Solvency II + LM Studio</span>
+            <h3 data-en="Solvency II Standard Formula SCR Aggregator" data-cn="Solvency II 标准法 BSCR 相关性聚合与本地 LM Studio ORSA 报告" data-fr="Agrégateur de Capital SCR Solvabilité II &amp; ORSA">Solvency II Standard Formula SCR Aggregator</h3>
+            <p data-en="Implements the EIOPA Solvency II BSCR correlation matrix across Market, Default, Life, Health, and Non-Life modules, quantifies diversification benefits, and drafts local LM Studio ORSA Board memos."
+               data-cn="内置 EIOPA 五大风险模块相关系数矩阵，量化分散化资本节省与偿付能力充足率，并原生接入本地 LM Studio 生成 ORSA 董事会风险备忘录。"
+               data-fr="Matrice de corrélation BSCR Solvabilité II (EIOPA), bénéfice de diversification, ratio de solvabilité et mémo ORSA local via LM Studio.">
+               Implements the EIOPA Solvency II BSCR correlation matrix across Market, Default, Life, Health, and Non-Life modules, quantifies diversification benefits, and drafts local LM Studio ORSA Board memos.
+            </p>
+            <div class="tag-row"><span class="tag">Solvency II</span><span class="tag">BSCR Matrix</span><span class="tag">ORSA Memo</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/solvency-ii-scr-capital-aggregator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 3 #4: Telematics UBI Auto Pricing Lab + LM Studio -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="InsurTech · UBI Telematics + LM Studio" data-cn="保险科技 · 车联网 UBI 定价" data-fr="InsurTech · Télématique Auto UBI">InsurTech · UBI Telematics + LM Studio</span>
+            <h3 data-en="UBI Auto Telematics &amp; Bühlmann Credibility Lab" data-cn="车险 UBI 车联网行为评分、Bühlmann 信度定价与 LM Studio 简报" data-fr="Tarification Auto Télématique UBI &amp; Crédibilité de Bühlmann">UBI Auto Telematics &amp; Bühlmann Credibility Lab</h3>
+            <p data-en="Scores connected-car telematics trips (hard braking, speeding, night driving), blends behavioral relativities via Bühlmann credibility Z, and generates local LM Studio actuarial pricing briefs."
+               data-cn="对车联网驾驶行为（急刹、超速、夜间驾驶）进行量化评分，结合 Bühlmann 信度理论测算续保折扣/加费并支持本地 LM Studio 精算解读。"
+               data-fr="Score les comportements télématiques, applique la crédibilité de Bühlmann selon le kilométrage et génère des notes tarifaires locales via LM Studio.">
+               Scores connected-car telematics trips (hard braking, speeding, night driving), blends behavioral relativities via Bühlmann credibility Z, and generates local LM Studio actuarial pricing briefs.
+            </p>
+            <div class="tag-row"><span class="tag">UBI Telematics</span><span class="tag">Bühlmann Z</span><span class="tag">LM Studio</span><span class="tag">Auto P&amp;C</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/telematics-ubi-auto-pricing-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 3 #5: Health Actuarial PMPM Capitation Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Health Actuarial · PMPM &amp; Stop-Loss" data-cn="健康险精算 · PMPM 与止损定价" data-fr="Actuariat Santé · PMPM &amp; Stop-Loss">Health Actuarial · PMPM &amp; Stop-Loss</span>
+            <h3 data-en="Health Insurance PMPM Capitation &amp; Metal-Tier AV Lab" data-cn="健康险 PMPM 医疗成本分解、四档精算价值（AV）与止损实验室" data-fr="Tarification Santé PMPM, Valeur Actuarielle &amp; Stop-Loss">Health Insurance PMPM Capitation &amp; Metal-Tier AV Lab</h3>
+            <p data-en="Computes trended Per-Member-Per-Month (PMPM) medical burning costs across inpatient/outpatient/Rx, simulates Bronze–Platinum Actuarial Values (AV), and prices specific stop-loss attachment layers."
+               data-cn="基于住院/门诊/处方药频次与单价测算 PMPM 医疗成本，模拟铜/银/金/铂金四档精算价值（AV）免赔额与自付封顶，并评估超赔止损保费。"
+               data-fr="Calcule les coûts médicaux PMPM, simule la valeur actuarielle des niveaux Bronze à Platine et tarifie la réassurance Stop-Loss spécifique.">
+               Computes trended Per-Member-Per-Month (PMPM) medical burning costs across inpatient/outpatient/Rx, simulates Bronze–Platinum Actuarial Values (AV), and prices specific stop-loss attachment layers.
+            </p>
+            <div class="tag-row"><span class="tag">Health PMPM</span><span class="tag">Actuarial Value</span><span class="tag">Stop-Loss</span><span class="tag">SOA G&amp;H</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/health-insurance-pmpm-capitation-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 3 #6: LM Studio Actuarial NL-to-SQL Analyst -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Local AI · NL-to-SQL + SQLite" data-cn="本地 AI · 自然语言转 SQL 精算分析" data-fr="IA Locale · NL-vers-SQL Actuariel">Local AI · NL-to-SQL + SQLite</span>
+            <h3 data-en="LM Studio Privacy-First Actuarial SQL Analyst" data-cn="LM Studio 隐私优先精算组合自然语言转 SQL 分析师" data-fr="Analyste SQL Actuariel Local en Langage Naturel (LM Studio)">LM Studio Privacy-First Actuarial SQL Analyst</h3>
+            <p data-en="Zero-dependency Natural-Language-to-SQL actuarial analyst on stdlib SQLite with local LM Studio query generation, strict read-only SELECT safety guard, offline fallback, and warm SVG charts."
+               data-cn="基于内置 SQLite 与本地 LM Studio 的自然语言转 SQL 精算分析助手：支持按险种与加拿大省份查询赔付率，内置严格只读 SELECT 安全阀与暖色调图表。"
+               data-fr="Analyste NL-vers-SQL sans dépendances sur SQLite avec LM Studio local, pare-feu SELECT lecture seule strict et graphiques SVG.">
+               Zero-dependency Natural-Language-to-SQL actuarial analyst on stdlib SQLite with local LM Studio query generation, strict read-only SELECT safety guard, offline fallback, and warm SVG charts.
+            </p>
+            <div class="tag-row"><span class="tag">NL-to-SQL</span><span class="tag">LM Studio</span><span class="tag">SQLite Guard</span><span class="tag">Loss Ratio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-actuarial-sql-analyst" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 2 #1: Actuarial Survival Analysis (KM / Log-Rank / Cox PH) -->
         <div class="project-card featured" data-category="actuarial">
