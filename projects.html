@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (73)" data-cn="全部项目 (73)" data-fr="Tous les Projets (73)">All Projects (73)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (79)" data-cn="全部项目 (79)" data-fr="Tous les Projets (79)">All Projects (79)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 4 #1: Backtest Overfitting & PBO Auditor -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Backtest Robustness · CSCV PBO &amp; LM Studio" data-cn="回测审计 · PBO 过拟合检验 + LM Studio" data-fr="Robustesse Backtest · PBO &amp; LM Studio">Backtest Robustness · CSCV PBO &amp; LM Studio</span>
+            <h3 data-en="Backtest Overfitting &amp; PBO Auditor" data-cn="量化回测过拟合（CSCV PBO &amp; DSR）审计引擎" data-fr="Auditeur de Surapprentissage de Backtest (PBO &amp; DSR)">Backtest Overfitting &amp; PBO Auditor</h3>
+            <p data-en="Implements Bailey-López de Prado CSCV Probability of Backtest Overfitting (PBO), Deflated Sharpe Ratio (DSR), Stationary Block Bootstrap, Look-Ahead leakage detection, and local LM Studio governance memos."
+               data-cn="纯 Python 实现 CSCV 回测过拟合概率（PBO）、通缩夏普比率（DSR）、平稳区块自助检验与未来函数泄漏检测，并接入本地 LM Studio 生成风控评审意见。"
+               data-fr="Implémente la probabilité PBO par validation croisée CSCV, le ratio de Sharpe déflaté (DSR), le bootstrap par blocs et une revue locale LM Studio.">
+               Implements Bailey-López de Prado CSCV Probability of Backtest Overfitting (PBO), Deflated Sharpe Ratio (DSR), Stationary Block Bootstrap, Look-Ahead leakage detection, and local LM Studio governance memos.
+            </p>
+            <div class="tag-row"><span class="tag">CSCV PBO</span><span class="tag">Deflated Sharpe</span><span class="tag">LM Studio</span><span class="tag">Zero-Dep</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/backtest-overfit-pbo-auditor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #2: Black-Litterman + CVaR Allocator -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Portfolio Optimization · Black-Litterman &amp; CVaR" data-cn="组合优化 · Black-Litterman + 尾部风险 CVaR" data-fr="Allocation · Black-Litterman &amp; CVaR">Portfolio Optimization · Black-Litterman &amp; CVaR</span>
+            <h3 data-en="Black-Litterman + CVaR Tail-Risk Allocator" data-cn="Black-Litterman 观点融合与 CVaR 尾部风险配置器" data-fr="Allocateur Black-Litterman &amp; CVaR">Black-Litterman + CVaR Tail-Risk Allocator</h3>
+            <p data-en="Blends reverse-optimized market equilibrium priors with absolute/relative investor views, optimizes 95% Expected Shortfall (CVaR) via Cholesky Monte Carlo, and generates local LM Studio IC briefs."
+               data-cn="融合市场均衡先验与主观绝对/相对观点，通过 Cholesky 蒙特卡洛优化 95% 条件在险价值（CVaR），并支持本地 LM Studio 投委会解读。"
+               data-fr="Combine l'équilibre de marché avec les vues investisseur, optimise le CVaR à 95% par Monte Carlo et génère une note locale LM Studio.">
+               Blends reverse-optimized market equilibrium priors with absolute/relative investor views, optimizes 95% Expected Shortfall (CVaR) via Cholesky Monte Carlo, and generates local LM Studio IC briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Black-Litterman</span><span class="tag">95% CVaR</span><span class="tag">LM Studio</span><span class="tag">Zero-Dep</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/black-litterman-cvar-allocator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #3: SULT Life Contingencies & FPT Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="SOA FAM-L / ALTAM · SULT &amp; FPT Reserves" data-cn="北美精算 · SULT 生命表与 FPT 准备金实验室" data-fr="Actuariat Vie · SULT &amp; Réserves FPT">SOA FAM-L / ALTAM · SULT &amp; FPT Reserves</span>
+            <h3 data-en="SULT Life Contingencies &amp; FPT Reserve Lab" data-cn="SOA 标准终极生命表（SULT）与完全修正准备金（FPT）引擎" data-fr="Laboratoire SULT &amp; Réserves FPT">SULT Life Contingencies &amp; FPT Reserve Lab</h3>
+            <p data-en="Exact SOA SULT Makeham survival law, life assurances &amp; Woolhouse m-thly annuities, Net Level Premium vs Full Preliminary Term (FPT) reserves, and exact Thiele recursion checks."
+               data-cn="精确实现 SOA SULT Makeham 死亡率法则、寿险/年金精算现值、均衡纯保费准备金（NLP）与完全修正准备金（FPT）对比及 Thiele 递归验证。"
+               data-fr="Loi de Makeham SULT exacte, assurances et rentes Woolhouse, réserves NLP vs FPT et vérification récursive de Thiele.">
+               Exact SOA SULT Makeham survival law, life assurances &amp; Woolhouse m-thly annuities, Net Level Premium vs Full Preliminary Term (FPT) reserves, and exact Thiele recursion checks.
+            </p>
+            <div class="tag-row"><span class="tag">SOA SULT</span><span class="tag">FPT Reserves</span><span class="tag">Thiele</span><span class="tag">Actuarial</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/life-contingencies-sult-fpt-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #4: Canadian FHSA + HBP Homebuyer Planner -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Finance · FHSA + HBP + ON/Toronto LTT" data-cn="加拿大理财 · FHSA 首套房税务与房贷规划" data-fr="Finance Canadienne · CELIAPP + RAP + B-20">Canadian Finance · FHSA + HBP + ON/Toronto LTT</span>
+            <h3 data-en="Canadian FHSA + HBP First-Time Homebuyer Planner" data-cn="加拿大首次购房 FHSA + RRSP HBP + 安省/多伦多税贷规划器" data-fr="Planificateur Immobilier Canadien (CELIAPP + RAP)">Canadian FHSA + HBP First-Time Homebuyer Planner</h3>
+            <p data-en="Models FHSA ($8k/yr, $40k cap), RRSP HBP ($60k), Ontario &amp; Toronto LTT first-time rebates, CMHC insurance + 8% PST, OSFI B-20 stress test, and local LM Studio buyer advice."
+               data-cn="整合 FHSA 免税首付账户、RRSP HBP、安省与多伦多首次购房土地转让税退税、CMHC 保险与 OSFI B-20 压力测试，并接入本地 LM Studio 顾问。"
+               data-fr="Modélise CELIAPP, RAP, rabais LTT Ontario/Toronto, assurance SCHL, test de résistance BSIF B-20 et conseils locaux LM Studio.">
+               Models FHSA ($8k/yr, $40k cap), RRSP HBP ($60k), Ontario &amp; Toronto LTT first-time rebates, CMHC insurance + 8% PST, OSFI B-20 stress test, and local LM Studio buyer advice.
+            </p>
+            <div class="tag-row"><span class="tag">FHSA / HBP</span><span class="tag">Toronto LTT</span><span class="tag">OSFI B-20</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-fhsa-homebuyer-planner" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #5: Local LM Studio Behavioral Trade Coach -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Local AI · Behavioral Finance &amp; LM Studio" data-cn="本地 AI · 行为金融交易心理教练" data-fr="IA Locale · Finance Comportementale">Local AI · Behavioral Finance &amp; LM Studio</span>
+            <h3 data-en="Local LM Studio Behavioral Trade Coach" data-cn="本地 LM Studio 隐私交易心理与行为偏差复盘教练" data-fr="Coach Comportemental de Trading (LM Studio Local)">Local LM Studio Behavioral Trade Coach</h3>
+            <p data-en="Privately audits trade ledgers for Disposition Effect, Revenge-Trading streaks, and FOMO slippage, computes counterfactual disciplined P&amp;L, and coaches via local LM Studio."
+               data-cn="100% 本地离线量化交易账本中的处置效应、报复性交易与 FOMO 滑点损耗，计算严格纪律反事实收益，并调用本地 LM Studio 输出盘前铁律。"
+               data-fr="Audite localement l'effet de disposition, le revenge trading et le FOMO avec P&amp;L contrefactuel et coaching privé via LM Studio.">
+               Privately audits trade ledgers for Disposition Effect, Revenge-Trading streaks, and FOMO slippage, computes counterfactual disciplined P&amp;L, and coaches via local LM Studio.
+            </p>
+            <div class="tag-row"><span class="tag">LM Studio</span><span class="tag">Behavioral Finance</span><span class="tag">Revenge Trade</span><span class="tag">Privacy-First</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-behavioral-trade-coach" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #6: Actuarial Ruin Theory (Cramer-Lundberg) -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Actuarial Risk Theory · Cramér-Lundberg &amp; Panjer" data-cn="精算风险论 · 破产概率与再保险盈余" data-fr="Théorie du Risque · Ruine &amp; Panjer">Actuarial Risk Theory · Cramér-Lundberg &amp; Panjer</span>
+            <h3 data-en="Cramér-Lundberg Actuarial Ruin Theory Lab" data-cn="Cramér-Lundberg 精算破产论与超赔再保险盈余引擎" data-fr="Laboratoire de Théorie de la Ruine (Cramér-Lundberg)">Cramér-Lundberg Actuarial Ruin Theory Lab</h3>
+            <p data-en="Computes Lundberg adjustment coefficient R, exact Exponential ruin probability, Panjer compound Poisson recursion, and Monte Carlo finite-horizon ruin with Excess-of-Loss reinsurance."
+               data-cn="求解 Lundberg 调节系数 R、指数索赔精确破产概率、Panjer 复合泊松递推，并对比超赔再保险（XoL）对 5 年期破产概率的压降效果。"
+               data-fr="Calcule le coefficient d'ajustement de Lundberg R, la ruine exacte, la récursion de Panjer et l'impact d'une réassurance XoL.">
+               Computes Lundberg adjustment coefficient R, exact Exponential ruin probability, Panjer compound Poisson recursion, and Monte Carlo finite-horizon ruin with Excess-of-Loss reinsurance.
+            </p>
+            <div class="tag-row"><span class="tag">Ruin Theory</span><span class="tag">Lundberg R</span><span class="tag">Panjer</span><span class="tag">XoL Reinsurance</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-ruin-theory-cramer-lundberg" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Batch 10 #1: Crypto Funding Rate Arbitrage -->
         <div class="project-card" data-category="quant">
