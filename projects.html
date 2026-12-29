@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (51)" data-cn="全部项目 (51)" data-fr="Tous les Projets (51)">All Projects (51)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (57)" data-cn="全部项目 (57)" data-fr="Tous les Projets (57)">All Projects (57)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 4 #1: Hierarchical Risk Parity (HRP) Lab -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Portfolio Quant · López de Prado HRP" data-cn="组合优化 · 层次风险平价 HRP" data-fr="Allocation · Parité Hiérarchique HRP">Portfolio Quant · López de Prado HRP</span>
+            <h3 data-en="Hierarchical Risk Parity (HRP) Allocation Lab" data-cn="层次风险平价（HRP）聚类与递归二分组合配置引擎" data-fr="Laboratoire d'Allocation Parité de Risque Hiérarchique (HRP)">Hierarchical Risk Parity (HRP) Allocation Lab</h3>
+            <p data-en="Zero-dependency Marcos López de Prado HRP: correlation distance matrix, single-linkage agglomerative clustering, quasi-diagonalization, and recursive bisection inverse-variance weights."
+               data-cn="零依赖实现经典 HRP 算法：相关系数距离矩阵、单连接层次聚类、准对角化排序与递归二分逆方差权重分配，规避协方差矩阵求逆不稳定问题。"
+               data-fr="Implémentation pur Python de HRP : distance de corrélation, clustering hiérarchique, quasi-diagonalisation et bissection récursive.">
+               Zero-dependency Marcos López de Prado HRP: correlation distance matrix, single-linkage agglomerative clustering, quasi-diagonalization, and recursive bisection inverse-variance weights.
+            </p>
+            <div class="tag-row"><span class="tag">HRP</span><span class="tag">Clustering</span><span class="tag">Recursive Bisection</span><span class="tag">Zero-Dep</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/hierarchical-risk-parity-hrp-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #2: 2-State Gaussian HMM Market Regime Detector -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Statistical Learning · Gaussian HMM" data-cn="统计学习 · 隐马尔可夫状态切换" data-fr="Apprentissage Statistique · HMM">Statistical Learning · Gaussian HMM</span>
+            <h3 data-en="2-State Gaussian HMM Market Regime Detector" data-cn="两状态高斯隐马尔可夫（Baum-Welch + Viterbi）市场状态识别器" data-fr="Détecteur de Régimes de Marché HMM Gaussien">2-State Gaussian HMM Market Regime Detector</h3>
+            <p data-en="Pure-Python scaled Forward-Backward Baum-Welch EM and log-space Viterbi decoder separating Calm Bull vs High-Vol Crisis market regimes with warm SVG posterior probability timelines."
+               data-cn="纯 Python 缩放前向-后向 Baum-Welch EM 算法与对数空间 Viterbi 解码，实时识别低波牛市与高波危机状态并生成暖色调后验概率图。"
+               data-fr="Algorithme Baum-Welch EM et décodage de Viterbi pur Python séparant régimes calmes et crises de haute volatilité avec chronologie SVG.">
+               Pure-Python scaled Forward-Backward Baum-Welch EM and log-space Viterbi decoder separating Calm Bull vs High-Vol Crisis market regimes with warm SVG posterior probability timelines.
+            </p>
+            <div class="tag-row"><span class="tag">Gaussian HMM</span><span class="tag">Baum-Welch EM</span><span class="tag">Viterbi</span><span class="tag">Regimes</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/hmm-market-regime-detector" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #3: CDS Hazard-Rate Curve Bootstrapper -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Credit Derivatives · CDS Bootstrap" data-cn="信用衍生品 · CDS 违约强度曲线" data-fr="Dérivés de Crédit · Courbe CDS">Credit Derivatives · CDS Bootstrap</span>
+            <h3 data-en="CDS Hazard-Rate Curve Bootstrapper &amp; CS01 Pricer" data-cn="信用违约互换（CDS）分段违约强度引导与 RPV01/CS01 定价器" data-fr="Bootstrap de Courbe d'Intensité de Défaut CDS &amp; CS01">CDS Hazard-Rate Curve Bootstrapper &amp; CS01 Pricer</h3>
+            <p data-en="Bootstraps piecewise-constant hazard rates and risk-neutral survival probabilities from 1Y–10Y CDS par spreads, computing Protection Leg PV, RPV01, upfront MTM, and CS01."
+               data-cn="从 1Y–10Y 市场 CDS 平价利差反推分段常值违约强度与生存概率曲线，精确计算保护腿现值、风险年金 RPV01、盯市价值与 CS01。"
+               data-fr="Extrait les intensités de défaut et probabilités de survie à partir des spreads CDS 1A–10A, avec calcul de RPV01, MTM et CS01.">
+               Bootstraps piecewise-constant hazard rates and risk-neutral survival probabilities from 1Y–10Y CDS par spreads, computing Protection Leg PV, RPV01, upfront MTM, and CS01.
+            </p>
+            <div class="tag-row"><span class="tag">CDS Bootstrap</span><span class="tag">Hazard Rate</span><span class="tag">RPV01 / CS01</span><span class="tag">Credit</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/cds-hazard-curve-bootstrapper" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #4: IFRS 9 Expected Credit Loss (ECL) Engine + LM Studio -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Banking &amp; Actuarial · IFRS 9 + LM Studio" data-cn="会计与风控 · IFRS 9 预期信用损失" data-fr="Risque Bancaire · IFRS 9 ECL">Banking &amp; Actuarial · IFRS 9 + LM Studio</span>
+            <h3 data-en="IFRS 9 Stage 1/2/3 Expected Credit Loss (ECL) Engine" data-cn="IFRS 9 三阶段多情景预期信用损失（ECL）与 LM Studio 审计备忘录" data-fr="Moteur de Pertes de Crédit Attendues IFRS 9 (ECL)">IFRS 9 Stage 1/2/3 Expected Credit Loss (ECL) Engine</h3>
+            <p data-en="Automates IFRS 9 Stage 1 (12M), Stage 2 (Lifetime SICR), and Stage 3 (Impaired) staging with Base/Upside/Downside macro weighting and local LM Studio Audit Committee memos."
+               data-cn="自动划分 IFRS 9 三阶段（12 个月 / 存续期 SICR / 已违约），支持基准/乐观/悲观宏观情景加权折现并接入本地 LM Studio 出具审计备忘录。"
+               data-fr="Automatise le classement IFRS 9 (Étapes 1/2/3), la pondération multi-scénarios PD×LGD×EAD et les mémos locaux du comité d'audit via LM Studio.">
+               Automates IFRS 9 Stage 1 (12M), Stage 2 (Lifetime SICR), and Stage 3 (Impaired) staging with Base/Upside/Downside macro weighting and local LM Studio Audit Committee memos.
+            </p>
+            <div class="tag-row"><span class="tag">IFRS 9 ECL</span><span class="tag">Stage 1/2/3</span><span class="tag">PD×LGD×EAD</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/ifrs9-ecl-credit-loss-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #5: Canadian Ontario Tax & RRSP/FHSA Optimizer + LM Studio -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Canadian Finance · Ontario Tax + LM Studio" data-cn="加拿大理财 · 安省个税与 RRSP/FHSA 优化" data-fr="Fiscalité Canada · Impôt Ontario &amp; REER">Canadian Finance · Ontario Tax + LM Studio</span>
+            <h3 data-en="Canada Federal &amp; Ontario Tax + RRSP/FHSA Optimizer" data-cn="加拿大联邦与安大略省个税（含附加税）及 FHSA/RRSP 退税优化器" data-fr="Optimiseur d'Impôt Fédéral/Ontario, REER &amp; CELIAPP">Canada Federal &amp; Ontario Tax + RRSP/FHSA Optimizer</h3>
+            <p data-en="Exact Federal + Ontario progressive brackets, Ontario Surtax (20%/36%), marginal vs average tax rates, RRSP/FHSA immediate refund curve, and local LM Studio Canadian tax briefs."
+               data-cn="精确计算加拿大联邦与安省累进税阶、安省附加税（Surtax）、边际与平均税率、FHSA/RRSP 供款退税率，并支持本地 LM Studio 税务规划简报。"
+               data-fr="Tranches fédérales et ontariennes, surtaxe de l'Ontario, taux marginal, simulateur de remboursement REER/CELIAPP et conseils locaux LM Studio.">
+               Exact Federal + Ontario progressive brackets, Ontario Surtax (20%/36%), marginal vs average tax rates, RRSP/FHSA immediate refund curve, and local LM Studio Canadian tax briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Ontario Surtax</span><span class="tag">RRSP / FHSA</span><span class="tag">LM Studio</span><span class="tag">Canada</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-ontario-tax-rrsp-optimizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 4 #6: LM Studio Policy Wording & Exclusion Gap Auditor -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="InsurTech AI · Policy Wording Audit" data-cn="保险科技 AI · 保单条款免责审计" data-fr="InsurTech IA · Audit de Polices">InsurTech AI · Policy Wording Audit</span>
+            <h3 data-en="LM Studio Insurance Policy Wording &amp; Gap Auditor" data-cn="LM Studio 隐私优先保单条款与免责缺口审计副驾驶" data-fr="Auditeur Local de Clauses &amp; Exclusions d'Assurance (LM Studio)">LM Studio Insurance Policy Wording &amp; Gap Auditor</h3>
+            <p data-en="Deterministically extracts coverage limits, deductibles, waiting periods, and critical exclusions (Flood, Cyber, Earthquake, Mold) paired with offline local LM Studio coverage-gap memos."
+               data-cn="自动提取保单保额、免赔额、等待期与关键免责条款（洪水/网络攻击/地震/霉菌等），结合本地 LM Studio 离线生成保障缺口审计报告。"
+               data-fr="Extrait limites, franchises, délais de carence et exclusions clés (inondation, cyber, séisme) avec rapport d'audit local hors ligne via LM Studio.">
+               Deterministically extracts coverage limits, deductibles, waiting periods, and critical exclusions (Flood, Cyber, Earthquake, Mold) paired with offline local LM Studio coverage-gap memos.
+            </p>
+            <div class="tag-row"><span class="tag">Policy Audit</span><span class="tag">Exclusions</span><span class="tag">LM Studio</span><span class="tag">Privacy-First</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-policy-wording-auditor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 3 #1: Treasury Yield Curve PCA Lab -->
         <div class="project-card featured" data-category="quant">
