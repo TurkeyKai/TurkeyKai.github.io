@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (63)" data-cn="全部项目 (63)" data-fr="Tous les Projets (63)">All Projects (63)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (73)" data-cn="全部项目 (73)" data-fr="Tous les Projets (73)">All Projects (73)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,156 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Batch 10 #1: Crypto Funding Rate Arbitrage -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Delta-Neutral · Perpetual Carry" data-cn="中性套利 · 资金费率套息" data-fr="Delta-Neutre · Taux de Financement">Delta-Neutral · Perpetual Carry</span>
+            <h3 data-en="Delta-Neutral Perpetual Funding-Rate Arb Sim" data-cn="现货+永续合约资金费率 Delta 中性套利回测器" data-fr="Simulateur d'Arbitrage de Taux de Financement Perpétuel">Delta-Neutral Perpetual Funding-Rate Arb Sim</h3>
+            <p data-en="Backtests Long Spot + Short Perpetual Swap 8-hour funding carry with entry/exit threshold gating, maker/taker fees, leverage collateral efficiency, APR, and Sharpe ratio."
+               data-cn="回测现货多头+永续空头 8 小时资金费率套利策略，涵盖进出场阈值控制、手续费损耗、杠杆资金利用率、年化 APR 与夏普比率。"
+               data-fr="Backtest de portage Spot/Perpétuel sur cycles de 8h avec frais, efficacité de marge, APR annualisé et ratio de Sharpe.">
+               Backtests Long Spot + Short Perpetual Swap 8-hour funding carry with entry/exit threshold gating, maker/taker fees, leverage collateral efficiency, APR, and Sharpe ratio.
+            </p>
+            <div class="tag-row"><span class="tag">Funding Arb</span><span class="tag">Delta-Neutral</span><span class="tag">Carry APR</span><span class="tag">Zero-Dep</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/crypto-funding-rate-arb-sim" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #2: Convertible Bond Tree Pricer -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Hybrid Derivatives · Convertible Bonds" data-cn="混合衍生品 · 可转债定价" data-fr="Dérivés Hybrides · Obligations Convertibles">Hybrid Derivatives · Convertible Bonds</span>
+            <h3 data-en="Tsiveriotis-Fernandes Convertible Bond Pricer" data-cn="Tsiveriotis-Fernandes 可转债二叉树定价与条款引擎" data-fr="Valorisation d'Obligations Convertibles (Tsiveriotis-Fernandes)">Tsiveriotis-Fernandes Convertible Bond Pricer</h3>
+            <p data-en="Splits convertible bond value into equity (risk-free discount) and cash-only credit components with issuer call, investor put, bond floor, conversion parity, delta, and CS01."
+               data-cn="采用经典 Tsiveriotis-Fernandes 二叉树分离转股与纯债信用折现，精确建模赎回/回售条款、纯债底、转股平价、Delta 与 CS01。"
+               data-fr="Arbre binomial Tsiveriotis-Fernandes séparant composantes actions et crédit avec clauses de rappel/put, plancher obligataire et delta.">
+               Splits convertible bond value into equity (risk-free discount) and cash-only credit components with issuer call, investor put, bond floor, conversion parity, delta, and CS01.
+            </p>
+            <div class="tag-row"><span class="tag">Convertible Bond</span><span class="tag">Credit Split</span><span class="tag">Call / Put</span><span class="tag">CS01</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/convertible-bond-tree-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #3: Exotic Barrier Option Lab -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Exotic Options · Reiner-Rubinstein &amp; MC" data-cn="奇异期权 · 障碍期权与布朗桥 MC" data-fr="Options Exotiques · Barrières &amp; Pont Brownien">Exotic Options · Reiner-Rubinstein &amp; MC</span>
+            <h3 data-en="Barrier Option Closed-Form &amp; Brownian-Bridge MC" data-cn="障碍期权 Reiner-Rubinstein 闭式解与布朗桥蒙特卡洛实验室" data-fr="Options à Barrière : Formule Fermée &amp; Pont Brownien">Barrier Option Closed-Form &amp; Brownian-Bridge MC</h3>
+            <p data-en="Prices continuous Down-and-Out and Down-and-In barrier calls via exact Reiner-Rubinstein formulas and Brownian-bridge Monte Carlo, verifying exact In-Out Parity."
+               data-cn="实现连续监控敲出/敲入障碍期权的 Reiner-Rubinstein 闭式解与布朗桥步内敲出概率蒙特卡洛校正，验证精确敲入-敲出平价。"
+               data-fr="Valorise les options barrières continues par Reiner-Rubinstein et Monte Carlo à pont brownien avec parité In-Out exacte.">
+               Prices continuous Down-and-Out and Down-and-In barrier calls via exact Reiner-Rubinstein formulas and Brownian-bridge Monte Carlo, verifying exact In-Out Parity.
+            </p>
+            <div class="tag-row"><span class="tag">Barrier Options</span><span class="tag">Brownian Bridge</span><span class="tag">In-Out Parity</span><span class="tag">Exotics</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/barrier-option-dupire-mc-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #4: Catastrophe Bond Wang Transform Pricer -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="ILS / Catastrophe · Wang Transform" data-cn="保险连接证券 · 巨灾债券定价" data-fr="Titres ILS · Obligations Catastrophe">ILS / Catastrophe · Wang Transform</span>
+            <h3 data-en="Catastrophe Bond (ILS) Wang Transform Pricer" data-cn="巨灾债券（Cat Bond）Wang 扭曲变换与 Lane 利差定价器" data-fr="Tarification d'Obligations Catastrophe (Transformée de Wang)">Catastrophe Bond (ILS) Wang Transform Pricer</h3>
+            <p data-en="Simulates compound Poisson-Pareto catastrophe losses and prices Junior/Mezz/Senior ILS tranches via Wang (2000) Distortion Transform and Lane Financial risk spreads."
+               data-cn="模拟复合泊松-帕累托巨灾损失，基于 Wang 扭曲变换与 Lane Financial 实证模型为次级/夹层/优先档巨灾债券定价。"
+               data-fr="Simule des sinistres catastrophe Poisson-Pareto et tarifie les tranches ILS via la transformée de Wang et le modèle de Lane.">
+               Simulates compound Poisson-Pareto catastrophe losses and prices Junior/Mezz/Senior ILS tranches via Wang (2000) Distortion Transform and Lane Financial risk spreads.
+            </p>
+            <div class="tag-row"><span class="tag">Cat Bonds</span><span class="tag">Wang Transform</span><span class="tag">Lane Spread</span><span class="tag">ILS</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/cat-bond-wang-transform-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #5: Reinsurance Treaty Stack Optimizer -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="P&amp;C Reinsurance · QS + XoL + Stop-Loss" data-cn="财险再保险 · 多层分保结构优化" data-fr="Réassurance IARD · Programme Multi-Couches">P&amp;C Reinsurance · QS + XoL + Stop-Loss</span>
+            <h3 data-en="Multi-Layer Reinsurance Treaty Stack Optimizer" data-cn="成数分保 + 险位超赔（含复效）+ 止损多层再保优化器" data-fr="Optimiseur de Programme de Réassurance Multi-Couches">Multi-Layer Reinsurance Treaty Stack Optimizer</h3>
+            <p data-en="Simulates layered Quota Share, Per-Risk Excess-of-Loss (with paid pro-rata reinstatements), and Aggregate Stop-Loss programs to quantify Net VaR99, TVaR99, and capital relief."
+               data-cn="串联模拟成数分保、险位超赔（含复效保费）与年度总止损合约，量化净留存 99% VaR / TVaR 与资本释放效果。"
+               data-fr="Simule Quote-Part, Excédent de Sinistre par risque avec reconstitutions et Stop-Loss agrégé pour mesurer le soulagement en capital VaR99.">
+               Simulates layered Quota Share, Per-Risk Excess-of-Loss (with paid pro-rata reinstatements), and Aggregate Stop-Loss programs to quantify Net VaR99, TVaR99, and capital relief.
+            </p>
+            <div class="tag-row"><span class="tag">Quota Share</span><span class="tag">Per-Risk XoL</span><span class="tag">Stop-Loss</span><span class="tag">CAS Exam 8</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/reinsurance-treaty-stack-optimizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #6: NCCI Workers' Comp E-Mod Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="P&amp;C Actuarial · NCCI Experience Rating" data-cn="财险精算 · 工伤险 E-Mod 经验费率" data-fr="Actuariat IARD · Modificateur NCCI E-Mod">P&amp;C Actuarial · NCCI Experience Rating</span>
+            <h3 data-en="NCCI Workers' Comp Experience Mod (E-Mod) Lab" data-cn="工伤保险 NCCI 经验调整系数（E-Mod）主超赔拆分引擎" data-fr="Calculateur de Modificateur d'Expérience NCCI (E-Mod)">NCCI Workers' Comp Experience Mod (E-Mod) Lab</h3>
+            <p data-en="Exact NCCI Experience Modification Factor calculator splitting primary vs excess losses ($18,500 split point), applying 70% medical-only ERA reductions and ballast weights."
+               data-cn="精确实现 NCCI 工伤险 E-Mod 公式：主赔/超赔分界点拆分、纯医疗 70% ERA 减计、信度与镇流权重，直观展示高频小案对保费的惩罚。"
+               data-fr="Formule exacte NCCI E-Mod : séparation primaire/excédent, réduction médicale ERA de 70 %, poids de crédibilité et facteur de ballast.">
+               Exact NCCI Experience Modification Factor calculator splitting primary vs excess losses ($18,500 split point), applying 70% medical-only ERA reductions and ballast weights.
+            </p>
+            <div class="tag-row"><span class="tag">NCCI E-Mod</span><span class="tag">Split Point</span><span class="tag">ERA 70%</span><span class="tag">CAS Exam 5</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/workers-comp-experience-mod-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #7: LM Studio Reinsurance Treaty Auditor -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="InsurTech AI · Reinsurance Treaty Audit" data-cn="保险科技 AI · 再保合同条款审计" data-fr="InsurTech IA · Audit de Traités">InsurTech AI · Reinsurance Treaty Audit</span>
+            <h3 data-en="LM Studio Reinsurance Treaty &amp; Hours-Clause Auditor" data-cn="LM Studio 隐私优先再保险合同小时条款与复效审计师" data-fr="Auditeur Local de Traités de Réassurance (LM Studio)">LM Studio Reinsurance Treaty &amp; Hours-Clause Auditor</h3>
+            <p data-en="Deterministically audits reinsurance treaty slips for Hours Clauses (72h/168h), Reinstatements, Follow-the-Fortunes, Sunset clauses, and Cyber exclusions + local LM Studio memos."
+               data-cn="自动核查再保合同中的小时条款（72h/168h）、复效条款、跟随命运、日落条款与沉默网络风险免责，并接入本地 LM Studio 出具审查意见。"
+               data-fr="Vérifie les clauses d'heures (72h/168h), reconstitutions, sunset et exclusions cyber avec synthèses locales hors ligne via LM Studio.">
+               Deterministically audits reinsurance treaty slips for Hours Clauses (72h/168h), Reinstatements, Follow-the-Fortunes, Sunset clauses, and Cyber exclusions + local LM Studio memos.
+            </p>
+            <div class="tag-row"><span class="tag">Hours Clause</span><span class="tag">Reinsurance</span><span class="tag">LM Studio</span><span class="tag">Privacy-First</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-reinsurance-treaty-auditor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #8: LM Studio FNOL Claims Classifier -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="InsurTech AI · FNOL Shorthand Triage" data-cn="保险科技 AI · 报案 FNOL 智能分拣" data-fr="InsurTech IA · Triage FNOL">InsurTech AI · FNOL Shorthand Triage</span>
+            <h3 data-en="LM Studio FNOL Shorthand Claims Classifier" data-cn="LM Studio 财险报案（FNOL）速记智能归类与初始准备金路由" data-fr="Classificateur Local de Sinistres FNOL (LM Studio)">LM Studio FNOL Shorthand Claims Classifier</h3>
+            <p data-en="Classifies messy unstructured FNOL adjuster notes into closed-set P&amp;C reserving lines (AUTO_BI, AUTO_PD, PROP_WATER, PROP_FIRE, COMM_LIAB) with strict local LM Studio JSON output."
+               data-cn="将非结构化理赔员报案速记自动归类至五大精算准备金险种并建议初始个案准备金，原生支持本地 LM Studio 严格 JSON 输出与离线回退。"
+               data-fr="Classe les notes FNOL non structurées dans les branches de provisionnement IARD avec réserves initiales et sortie JSON locale LM Studio.">
+               Classifies messy unstructured FNOL adjuster notes into closed-set P&amp;C reserving lines (AUTO_BI, AUTO_PD, PROP_WATER, PROP_FIRE, COMM_LIAB) with strict local LM Studio JSON output.
+            </p>
+            <div class="tag-row"><span class="tag">FNOL Triage</span><span class="tag">Reserving Lines</span><span class="tag">LM Studio</span><span class="tag">JSON Guard</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-fnol-claims-classifier" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #9: LM Studio Actuarial ASOP Checker -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Actuarial Governance · ASOP / CIA + LM Studio" data-cn="精算治理 · ASOP/CIA 合规审查" data-fr="Gouvernance Actuarielle · ASOP / ICA">Actuarial Governance · ASOP / CIA + LM Studio</span>
+            <h3 data-en="LM Studio Actuarial ASOP &amp; CIA Compliance Checker" data-cn="LM Studio 精算估值报告 ASOP / CIA 准则合规审查助手" data-fr="Vérificateur de Conformité Actuarielle ASOP / ICA (LM Studio)">LM Studio Actuarial ASOP &amp; CIA Compliance Checker</h3>
+            <p data-en="Audits actuarial valuation memoranda against 6 core ASOP (41, 23, 25, 27, 56) and CIA disclosure pillars paired with offline local LM Studio Appointed Actuary peer-review checklists."
+               data-cn="对照 ASOP 41/23/25/56 与加拿大精算师协会（CIA）六大披露准则核查估值报告缺口，并接入本地 LM Studio 生成同业复核清单。"
+               data-fr="Audite les mémos actuariels selon 6 piliers ASOP/ICA (données, hypothèses, validation, sensibilité) avec revue locale via LM Studio.">
+               Audits actuarial valuation memoranda against 6 core ASOP (41, 23, 25, 27, 56) and CIA disclosure pillars paired with offline local LM Studio Appointed Actuary peer-review checklists.
+            </p>
+            <div class="tag-row"><span class="tag">ASOP 41/23/56</span><span class="tag">CIA Standards</span><span class="tag">LM Studio</span><span class="tag">Governance</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-actuarial-asop-checker" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Batch 10 #10: Canadian CPP & OAS Timing Optimizer -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Canadian Retirement · CPP/OAS + LM Studio" data-cn="加拿大退休精算 · CPP/OAS 领取时机" data-fr="Retraite Canada · RPC &amp; SV + LM Studio">Canadian Retirement · CPP/OAS + LM Studio</span>
+            <h3 data-en="Canadian CPP (60–70) &amp; OAS Timing Optimizer" data-cn="加拿大 CPP（60–70 岁）与 OAS（含回收税）精算领取时机优化器" data-fr="Optimiseur d'Âge de Demande RPC (60–70) &amp; SV (65–70)">Canadian CPP (60–70) &amp; OAS Timing Optimizer</h3>
+            <p data-en="Models official CRA CPP (-36% at 60 to +42% at 70) and OAS (+36% at 70 + 15% clawback recovery tax) actuarial present values at age 60 with offline local LM Studio retirement briefs."
+               data-cn="精确建模加拿大 CRA 官方 CPP（60 岁减 36% 至 70 岁加 42%）与 OAS（70 岁加 36% 及 15% 高收入回收税）的 60 岁精算现值，支持本地 LM Studio 养老规划。"
+               data-fr="Modélise les facteurs officiels RPC (-36 % à +42 %) et SV (+36 % + récupération fiscale de 15 %) en valeur actualisée réelle avec LM Studio.">
+               Models official CRA CPP (-36% at 60 to +42% at 70) and OAS (+36% at 70 + 15% clawback recovery tax) actuarial present values at age 60 with offline local LM Studio retirement briefs.
+            </p>
+            <div class="tag-row"><span class="tag">CPP +42%</span><span class="tag">OAS Clawback</span><span class="tag">LM Studio</span><span class="tag">Canada</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-cpp-oas-timing-optimizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 5 #1: Almgren-Chriss Optimal Execution Simulator -->
         <div class="project-card featured" data-category="quant">
