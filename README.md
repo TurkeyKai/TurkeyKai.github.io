@@ -2,11 +2,11 @@
 
 [![Live Site](https://img.shields.io/badge/Live%20Website-turkeykai.github.io-c2410c?style=for-the-badge)](https://turkeykai.github.io)
 [![Languages](https://img.shields.io/badge/Trilingual-EN%20%7C%20中文%20%7C%20FR-7c2d12?style=for-the-badge)](https://turkeykai.github.io)
-[![Projects](https://img.shields.io/badge/Open--Source%20Repos-45-15803d?style=for-the-badge)](https://turkeykai.github.io/projects.html)
+[![Projects](https://img.shields.io/badge/Open--Source%20Repos-51-15803d?style=for-the-badge)](https://turkeykai.github.io/projects.html)
 
 > **Warm Editorial Trilingual Portfolio & Interactive Actuarial Hub (English + 中文详解)**  
 > The personal portfolio website of **Kai Teng (滕凯)** — Honours B.Sc. Specialist in Actuarial Science & Minor in Statistics and Mathematics at the **University of Toronto**, **SOA Affiliate Member (Exam FM & P)**, and former Summer Research Intern at **Zheshang Futures (浙商期货)**.  
-> 滕凯（多伦多大学精算学专修 / 统计与数学辅修）的个人暖色调三语作品集网站（默认英语，支持中/英/法一键切换），集中展示全部 **45 个开源量化金融、精算风险、本地 LM Studio AI 与 UofT 课程辅助项目**，并内置 6 合 1 精算学习工具箱。
+> 滕凯（多伦多大学精算学专修 / 统计与数学辅修）的个人暖色调三语作品集网站（默认英语，支持中/英/法一键切换），集中展示全部 **51 个开源量化金融、精算风险、本地 LM Studio AI 与 UofT 课程辅助项目**，并内置 6 合 1 精算学习工具箱。
 
 ---
 
@@ -15,7 +15,7 @@
 | File | Route | Description |
 | :--- | :--- | :--- |
 | `index.html` | Home | Warm editorial hero, academic profile, Zheshang Futures experience, and featured repositories |
-| `projects.html` | Projects Hub | Filterable showcase of all **45 open-source repositories** across 5 categories (`Automation & AI`, `Quant & Desk`, `Actuarial & Derivatives`, `UofT Study Helpers`, `Data Science`) |
+| `projects.html` | Projects Hub | Filterable showcase of all **51 open-source repositories** across 5 categories (`Automation & AI`, `Quant & Desk`, `Actuarial & Derivatives`, `UofT Study Helpers`, `Data Science`) |
 | `tools.html` | Daily Toolkit | Embedded 6-in-1 UofT 4.0 GPA + CR/NCR calculator, BA II Plus TVM solver, SOA countdown, Pomodoro timer & deadline tracker |
 | `resume.html` | Resume / CV | Full trilingual academic & industry CV with downloadable PDF (`assets/documents/resume.pdf`) |
 | `contact.html` | Contact | Direct email, GitHub, and academic contact channels |
