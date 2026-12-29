@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (27)" data-cn="全部项目 (27)" data-fr="Tous les Projets (27)">All Projects (27)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (39)" data-cn="全部项目 (39)" data-fr="Tous les Projets (39)">All Projects (39)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,186 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- New Cycle 1: LM Studio Earnings Call Sentiment Radar -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Local AI · LM Studio + NLP" data-cn="本地 AI · LM Studio 财报情绪" data-fr="IA Locale · LM Studio NLP">Local AI · LM Studio + NLP</span>
+            <h3 data-en="LM Studio Earnings Call Sentiment Radar" data-cn="LM Studio 本地财报电话会情绪与避重就轻雷达" data-fr="Radar de Sentiment d'Appels de Résultats (LM Studio)">LM Studio Earnings Call Sentiment Radar</h3>
+            <p data-en="Zero-dependency Loughran-McDonald financial lexicon polarity scorer and hedging/uncertainty detector with native local LM Studio (localhost:1234) executive takeaways and warm SVG reports."
+               data-cn="零依赖 Loughran-McDonald 金融情绪词典打分与管理层不确定性/模棱两可措辞检测，原生接入本地 LM Studio 生成核心要点与暖色调 SVG 报告。"
+               data-fr="Analyse de polarité financière Loughran-McDonald, détection d'incertitude et synthèse locale via LM Studio avec rapports SVG chaleureux.">
+               Zero-dependency Loughran-McDonald financial lexicon polarity scorer and hedging/uncertainty detector with native local LM Studio (localhost:1234) executive takeaways and warm SVG reports.
+            </p>
+            <div class="tag-row"><span class="tag">LM Studio</span><span class="tag">Loughran-McDonald</span><span class="tag">Earnings NLP</span><span class="tag">Offline Fallback</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-earnings-sentiment-radar" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- New Cycle 2: IFRS 17 Life CSM Projection Engine -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Life Actuarial · IFRS 17 + LM Studio" data-cn="寿险精算 · IFRS 17 合同服务边际" data-fr="Actuariat Vie · IFRS 17 CSM">Life Actuarial · IFRS 17 + LM Studio</span>
+            <h3 data-en="IFRS 17 Life Insurance CSM Projection Engine" data-cn="IFRS 17 寿险一般计量模型（BBA）与 CSM 滚算引擎" data-fr="Moteur de Projection CSM Assurance Vie IFRS 17">IFRS 17 Life Insurance CSM Projection Engine</h3>
+            <p data-en="General Measurement Model (BBA) projection computing Best Estimate Liability (BEL), Risk Adjustment (RA), Contractual Service Margin (CSM) roll-forward, onerous loss components, and local LM Studio CFO memos."
+               data-cn="纯 Python 实现 IFRS 17 一般计量模型：最佳估计负债（BEL）、风险调整（RA）、CSM 逐年摊销滚算、亏损合同识别与本地 LM Studio 精算备忘录。"
+               data-fr="Projection IFRS 17 (BBA) : BEL, ajustement pour risque, déroulement de la marge de service contractuelle (CSM), contrats onéreux et mémo LM Studio.">
+               General Measurement Model (BBA) projection computing Best Estimate Liability (BEL), Risk Adjustment (RA), Contractual Service Margin (CSM) roll-forward, onerous loss components, and local LM Studio CFO memos.
+            </p>
+            <div class="tag-row"><span class="tag">IFRS 17</span><span class="tag">CSM / BEL</span><span class="tag">LM Studio</span><span class="tag">Life Actuarial</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/ifrs17-life-csm-projection-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- New Cycle 3: DB Pension Funding & ALM Simulator -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Pension Actuarial · PBO &amp; LDI" data-cn="养老金精算 · PBO 与 ALM 滑降" data-fr="Actuariat Retraite · PBO &amp; ALM">Pension Actuarial · PBO &amp; LDI</span>
+            <h3 data-en="Defined Benefit Pension Funding &amp; ALM Simulator" data-cn="确定给付型（DB）养老金负债 PBO 与 ALM 滑降模拟器" data-fr="Simulateur de Financement &amp; ALM Régime à Prestations Définies">Defined Benefit Pension Funding &amp; ALM Simulator</h3>
+            <p data-en="Models Projected Benefit Obligation (PBO), Service Cost, Funding Ratio, 15-year stochastic Monte Carlo asset-liability fan charts, and de-risking LDI glidepath schedules."
+               data-cn="建模确定给付养老金（DB）预计给付义务（PBO）、服务成本、资金充足率、15 年蒙特卡洛资产负债扇形图与 LDI 风险滑降路径。"
+               data-fr="Modélise l'obligation PBO, le ratio de capitalisation, les projections Monte Carlo sur 15 ans et les trajectoires de dérisquage LDI.">
+               Models Projected Benefit Obligation (PBO), Service Cost, Funding Ratio, 15-year stochastic Monte Carlo asset-liability fan charts, and de-risking LDI glidepath schedules.
+            </p>
+            <div class="tag-row"><span class="tag">Pension PBO</span><span class="tag">ALM Glidepath</span><span class="tag">Monte Carlo</span><span class="tag">Funding Ratio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/pension-db-funding-alm-simulator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- New Cycle 4: GARCH(1,1) & GJR-GARCH Volatility Forecaster -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Volatility Modeling · GARCH / GJR" data-cn="波动率建模 · GARCH 与杠杆效应" data-fr="Volatilité · GARCH &amp; GJR-GARCH">Volatility Modeling · GARCH / GJR</span>
+            <h3 data-en="GARCH(1,1) &amp; GJR-GARCH Volatility Forecaster" data-cn="GARCH(1,1) 与 GJR-GARCH 非对称波动率预测与 VaR 引擎" data-fr="Prévision de Volatilité GARCH(1,1) &amp; GJR-GARCH">GARCH(1,1) &amp; GJR-GARCH Volatility Forecaster</h3>
+            <p data-en="Pure-Python Quasi-Maximum Likelihood Nelder-Mead estimator for symmetric GARCH(1,1) and asymmetric GJR-GARCH leverage volatility, multi-horizon term structures, and 99% VaR/ES."
+               data-cn="纯 Python 实现拟极大似然 Nelder-Mead 求解对称 GARCH(1,1) 与非对称 GJR-GARCH 杠杆效应、多期限波动率曲面与 99% VaR/ES 预测。"
+               data-fr="Estimateur QML Nelder-Mead pur Python pour GARCH(1,1) et GJR-GARCH asymétrique, structure par terme de volatilité et VaR/ES 99 %.">
+               Pure-Python Quasi-Maximum Likelihood Nelder-Mead estimator for symmetric GARCH(1,1) and asymmetric GJR-GARCH leverage volatility, multi-horizon term structures, and 99% VaR/ES.
+            </p>
+            <div class="tag-row"><span class="tag">GARCH(1,1)</span><span class="tag">GJR Leverage</span><span class="tag">QML Solver</span><span class="tag">VaR / ES</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/garch-gjr-volatility-forecaster" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- New Cycle 5: Fama-French 5-Factor Attribution + LM Studio -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Factor Quant · Fama-French + LM Studio" data-cn="多因子归因 · Fama-French 5 因子" data-fr="Facteurs · Fama-French 5 + LM Studio">Factor Quant · Fama-French + LM Studio</span>
+            <h3 data-en="Fama-French 5-Factor Performance Attribution" data-cn="Fama-French 五因子组合归因与本地 LM Studio 投研备忘录" data-fr="Attribution de Performance Fama-French 5 Facteurs">Fama-French 5-Factor Performance Attribution</h3>
+            <p data-en="Pure-Python OLS regression decomposing portfolio excess returns into Alpha, Market, Size (SMB), Value (HML), Profitability (RMW), and Investment (CMA) with t-stats and local LM Studio commentary."
+               data-cn="纯 Python 最小二乘回归将组合超额收益拆解为 Alpha 与市场/市值/价值/盈利/投资五因子，输出 t 统计量、R² 与本地 LM Studio 归因解读。"
+               data-fr="Régression OLS décomposant les rendements en Alpha, Marché, SMB, HML, RMW et CMA avec t-stats et synthèse locale LM Studio.">
+               Pure-Python OLS regression decomposing portfolio excess returns into Alpha, Market, Size (SMB), Value (HML), Profitability (RMW), and Investment (CMA) with t-stats and local LM Studio commentary.
+            </p>
+            <div class="tag-row"><span class="tag">Fama-French 5</span><span class="tag">OLS Alpha</span><span class="tag">LM Studio</span><span class="tag">Attribution</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/fama-french-factor-attribution" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- New Cycle 6: Options Iron Condor & Multi-Leg Payoff Lab -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Options Desk · Multi-Leg Payoff" data-cn="期权策略 · 铁鹰与多腿损益实验室" data-fr="Options · Stratégies Multi-Jambes">Options Desk · Multi-Leg Payoff</span>
+            <h3 data-en="Options Iron Condor &amp; Multi-Leg Payoff Lab" data-cn="期权铁鹰（Iron Condor）与多腿策略损益/胜率实验室" data-fr="Laboratoire de Payoff Iron Condor &amp; Multi-Jambes">Options Iron Condor &amp; Multi-Leg Payoff Lab</h3>
+            <p data-en="Builds Iron Condors, Strangles, and Vertical Spreads with exact Black-Scholes-Merton net Greeks, breakeven points, lognormal Probability of Profit (POP), and warm SVG expiration/T+0 curves."
+               data-cn="零依赖构建铁鹰、宽跨式与垂直价差策略，精确计算 BSM 组合净希腊字母、盈亏平衡点、对数正态胜率（POP）并绘制到期/T+0 损益 SVG 图。"
+               data-fr="Construit Iron Condors, Strangles et spreads verticaux avec grecques BSM nettes, seuils de rentabilité, probabilité de profit (POP) et courbes SVG.">
+               Builds Iron Condors, Strangles, and Vertical Spreads with exact Black-Scholes-Merton net Greeks, breakeven points, lognormal Probability of Profit (POP), and warm SVG expiration/T+0 curves.
+            </p>
+            <div class="tag-row"><span class="tag">Iron Condor</span><span class="tag">Net Greeks</span><span class="tag">Lognormal POP</span><span class="tag">SVG Payoff</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/options-iron-condor-payoff-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- LM Batch 1: Multi-Agent Trading Risk Committee -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Multi-Agent AI · LM Studio Chair" data-cn="多智能体投研 · LM Studio 主席" data-fr="Multi-Agents IA · LM Studio">Multi-Agent AI · LM Studio Chair</span>
+            <h3 data-en="Multi-Agent Trading &amp; Risk Committee (LM Studio)" data-cn="多智能体量化投研与风控委员会（支持 LM Studio）" data-fr="Comité Multi-Agents de Trading &amp; Risque">Multi-Agent Trading &amp; Risk Committee (LM Studio)</h3>
+            <p data-en="Four deterministic specialist agents (Momentum, Mean-Reversion, Volatility/Drawdown, Macro/Tail) debate each ticker and pass their votes to a local LM Studio Investment Committee Chair."
+               data-cn="动量、均值回归、波动率风控与宏观尾部四大专家 Agent 并行辩论投票，交由本地 LM Studio 投资委员会主席综合裁决并输出暖色调报告。"
+               data-fr="Quatre agents spécialistes débattent sur chaque actif et soumettent leurs votes à un président de comité local propulsé par LM Studio.">
+               Four deterministic specialist agents (Momentum, Mean-Reversion, Volatility/Drawdown, Macro/Tail) debate each ticker and pass their votes to a local LM Studio Investment Committee Chair.
+            </p>
+            <div class="tag-row"><span class="tag">Multi-Agent</span><span class="tag">LM Studio</span><span class="tag">Risk Committee</span><span class="tag">Zero-Dep</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/trading-agents-risk-committee" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- LM Batch 2: LM Studio Actuarial Claims Copilot -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="InsurTech AI · LM Studio Claims" data-cn="保险科技 AI · LM Studio 理赔副驾" data-fr="InsurTech IA · Sinistres LM Studio">InsurTech AI · LM Studio Claims</span>
+            <h3 data-en="LM Studio Actuarial Claims Triage Copilot" data-cn="LM Studio 本地精算理赔分级与反欺诈副驾驶" data-fr="Copilote Actuariel de Triage des Sinistres (LM Studio)">LM Studio Actuarial Claims Triage Copilot</h3>
+            <p data-en="Privacy-first local P&amp;C claims severity triage, red-flag fraud scoring, case-reserve range estimation, and local LM Studio adjuster review memos with offline fallback."
+               data-cn="隐私优先的本地财险理赔定损分级、红旗反欺诈打分、个案准备金区间测算，支持本地 LM Studio 自动撰写理赔审核意见。"
+               data-fr="Triage local de sévérité des sinistres IARD, détection d'anomalies, estimation de provisions et mémos d'experts via LM Studio.">
+               Privacy-first local P&amp;C claims severity triage, red-flag fraud scoring, case-reserve range estimation, and local LM Studio adjuster review memos with offline fallback.
+            </p>
+            <div class="tag-row"><span class="tag">LM Studio</span><span class="tag">Claims Triage</span><span class="tag">Case Reserve</span><span class="tag">InsurTech</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-actuarial-claims-copilot" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- LM Batch 3: LM Studio Financial RAG Analyst -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Local RAG · Okapi BM25 + LM Studio" data-cn="本地金融 RAG · BM25 + LM Studio" data-fr="RAG Financier Local · LM Studio">Local RAG · Okapi BM25 + LM Studio</span>
+            <h3 data-en="LM Studio Financial Filings RAG Analyst" data-cn="LM Studio 零依赖本地金融研报/10-K RAG 问答助手" data-fr="Analyste RAG de Rapports Financiers (LM Studio)">LM Studio Financial Filings RAG Analyst</h3>
+            <p data-en="Pure-Python Okapi BM25 chunk retrieval over 10-K filings and actuarial footnotes paired with local LM Studio grounded Q&amp;A citations and zero cloud data leakage."
+               data-cn="纯 Python Okapi BM25 文本分块检索 10-K 年报与精算附注，结合本地 LM Studio 生成带原文引用的离线问答报告，数据绝不上云。"
+               data-fr="Recherche BM25 pur Python sur des rapports 10-K et notes actuarielles, couplée à LM Studio en local pour des réponses sourcées hors ligne.">
+               Pure-Python Okapi BM25 chunk retrieval over 10-K filings and actuarial footnotes paired with local LM Studio grounded Q&amp;A citations and zero cloud data leakage.
+            </p>
+            <div class="tag-row"><span class="tag">Okapi BM25</span><span class="tag">Local RAG</span><span class="tag">LM Studio</span><span class="tag">10-K Q&amp;A</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-financial-rag-analyst" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- LM Batch 4: Copula Tail-Risk VaR Engine -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Tail Risk · Copulas + LM Studio" data-cn="尾部风险 · Copula 相关性引擎" data-fr="Risque Extrême · Copules">Tail Risk · Copulas + LM Studio</span>
+            <h3 data-en="Copula Tail-Dependence VaR &amp; ES Engine" data-cn="高斯/Student-t/Clayton Copula 尾部相关 VaR 与 ES 引擎" data-fr="Moteur VaR &amp; ES par Copules de Dépendance de Queue">Copula Tail-Dependence VaR &amp; ES Engine</h3>
+            <p data-en="Simulates Gaussian, Student-t, and Clayton copulas to quantify lower-tail crash dependence, 99% VaR/Expected Shortfall, and diversification breakdown with local LM Studio risk briefs."
+               data-cn="对比高斯、Student-t 与 Clayton Copula 量化崩盘期下尾相关性、99% VaR/ES 与分散化失效，并支持本地 LM Studio 风险简报。"
+               data-fr="Simule des copules Gaussiennes, Student-t et Clayton pour mesurer la dépendance de queue basse, la VaR/ES 99 % et la rupture de diversification.">
+               Simulates Gaussian, Student-t, and Clayton copulas to quantify lower-tail crash dependence, 99% VaR/Expected Shortfall, and diversification breakdown with local LM Studio risk briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Student-t Copula</span><span class="tag">Clayton</span><span class="tag">Tail VaR/ES</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/copula-tail-risk-var-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- LM Batch 5: EVT Catastrophe Reinsurance Pricer -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Reinsurance · Extreme Value Theory" data-cn="再保险精算 · 极值理论 EVT" data-fr="Réassurance · Théorie des Valeurs Extrêmes">Reinsurance · Extreme Value Theory</span>
+            <h3 data-en="EVT Catastrophe &amp; XoL Reinsurance Pricer" data-cn="极值理论（EVT/GPD）巨灾建模与超赔再保险定价器" data-fr="Tarification Réassurance Catastrophe EVT &amp; XoL">EVT Catastrophe &amp; XoL Reinsurance Pricer</h3>
+            <p data-en="Fits Peaks-Over-Threshold Generalized Pareto Distributions (GPD), computes 1-in-100 and 1-in-250 year return levels, and prices Excess-of-Loss (XoL) catastrophe reinsurance layers."
+               data-cn="采用超阈值（POT）广义帕累托分布（GPD）拟合百年/250 年一遇巨灾损失，并测算超赔（XoL）再保险分层纯保费与费率（RoL）。"
+               data-fr="Ajuste des lois Pareto généralisées (GPD/POT), calcule les périodes de retour 100/250 ans et tarifie les tranches de réassurance XoL.">
+               Fits Peaks-Over-Threshold Generalized Pareto Distributions (GPD), computes 1-in-100 and 1-in-250 year return levels, and prices Excess-of-Loss (XoL) catastrophe reinsurance layers.
+            </p>
+            <div class="tag-row"><span class="tag">EVT / GPD</span><span class="tag">XoL Layers</span><span class="tag">1-in-250Y PML</span><span class="tag">Reinsurance</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/evt-catastrophe-reinsurance-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- LM Batch 6: Canadian Mortgage, FHSA, RRSP & TFSA Planner -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Canadian Personal Finance · OSFI B-20" data-cn="加拿大个人理财 · 房贷与税务规划" data-fr="Finances Canadiennes · Hypothèque &amp; CELI">Canadian Personal Finance · OSFI B-20</span>
+            <h3 data-en="Canadian Mortgage, FHSA, RRSP &amp; TFSA Planner" data-cn="加拿大半年度复利房贷、OSFI B-20 压测与 FHSA/RRSP/TFSA 规划器" data-fr="Planificateur Hypothécaire Canadien, CELIAPP, REER &amp; CELI">Canadian Mortgage, FHSA, RRSP &amp; TFSA Planner</h3>
+            <p data-en="Exact Canadian semi-annual mortgage compounding, OSFI B-20 stress test qualification, CMHC insurance tiers, FHSA/RRSP/TFSA tax-shelter allocation, and local LM Studio financial summaries."
+               data-cn="精确遵循加拿大法定半年度复利计算房贷、OSFI B-20 压力测试、CMHC 保费、FHSA/RRSP/TFSA 税务优化与本地 LM Studio 理财建议。"
+               data-fr="Capitalisation semi-annuelle canadienne, test de résistance OSFI B-20, assurance SCHL et optimisation fiscale CELIAPP/REER/CELI avec LM Studio.">
+               Exact Canadian semi-annual mortgage compounding, OSFI B-20 stress test qualification, CMHC insurance tiers, FHSA/RRSP/TFSA tax-shelter allocation, and local LM Studio financial summaries.
+            </p>
+            <div class="tag-row"><span class="tag">OSFI B-20</span><span class="tag">FHSA/RRSP/TFSA</span><span class="tag">LM Studio</span><span class="tag">Canada</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-mortgage-tfsa-rrsp-planner" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Trending 1/8: Options GEX & Dealer Positioning Radar -->
         <div class="project-card featured" data-category="quant">
