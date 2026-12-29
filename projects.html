@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (39)" data-cn="全部项目 (39)" data-fr="Tous les Projets (39)">All Projects (39)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (45)" data-cn="全部项目 (45)" data-fr="Tous les Projets (45)">All Projects (45)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 2 #1: Actuarial Survival Analysis (KM / Log-Rank / Cox PH) -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Actuarial Science · Survival &amp; Lapse" data-cn="精算科学 · 生存分析与退保率" data-fr="Actuariat · Analyse de Survie">Actuarial Science · Survival &amp; Lapse</span>
+            <h3 data-en="Actuarial Survival Analysis (Kaplan-Meier &amp; Cox PH)" data-cn="精算生存分析引擎：Kaplan-Meier、Log-Rank 与 Cox 比例风险" data-fr="Analyse de Survie Actuarielle (Kaplan-Meier &amp; Cox PH)">Actuarial Survival Analysis (Kaplan-Meier &amp; Cox PH)</h3>
+            <p data-en="Zero-dependency Kaplan-Meier survival curves with Greenwood 95% CIs, Nelson-Aalen cumulative hazard, Mantel-Cox Log-Rank tests, and Newton-Raphson Cox PH regression with Harrell's C-Index."
+               data-cn="零依赖实现 Kaplan-Meier 生存曲线（含 Greenwood 95% 置信区间）、Nelson-Aalen 累积风险、Log-Rank 双组检验与 Cox 比例风险回归（Harrell C-Index）。"
+               data-fr="Courbes Kaplan-Meier avec IC Greenwood 95 %, Nelson-Aalen, test Log-Rank et régression Cox PH Newton-Raphson avec indice C de Harrell.">
+               Zero-dependency Kaplan-Meier survival curves with Greenwood 95% CIs, Nelson-Aalen cumulative hazard, Mantel-Cox Log-Rank tests, and Newton-Raphson Cox PH regression with Harrell's C-Index.
+            </p>
+            <div class="tag-row"><span class="tag">Kaplan-Meier</span><span class="tag">Cox PH</span><span class="tag">Log-Rank</span><span class="tag">Policy Lapse</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/survival-kaplan-meier-cox-actuary" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 2 #2: WoE / IV Credit Scorecard + LM Studio -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Credit Risk · WoE/IV + LM Studio" data-cn="信用风控 · WoE/IV 评分卡 + LM Studio" data-fr="Risque de Crédit · Scorecard &amp; LM Studio">Credit Risk · WoE/IV + LM Studio</span>
+            <h3 data-en="WoE / IV Retail Credit Scorecard &amp; LM Studio Engine" data-cn="银行级 WoE/IV 信用评分卡（PDO 300–850）与 LM Studio 简报" data-fr="Scorecard de Crédit WoE/IV (PDO 300–850) &amp; LM Studio">WoE / IV Retail Credit Scorecard &amp; LM Studio Engine</h3>
+            <p data-en="Pure-Python Weight of Evidence (WoE), Information Value (IV), IRLS logistic regression, 300–850 PDO scaling, ROC AUC / Gini / KS diagnostics, and local LM Studio credit-committee narratives."
+               data-cn="纯 Python 实现 WoE 证据权重、IV 特征筛选、IRLS 逻辑回归、PDO 300–850 标准分转换、AUC/Gini/KS 检验与本地 LM Studio 信审委员会简报。"
+               data-fr="WoE/IV, régression logistique IRLS, échelle PDO 300–850, AUC/Gini/KS et synthèse locale du comité de crédit via LM Studio.">
+               Pure-Python Weight of Evidence (WoE), Information Value (IV), IRLS logistic regression, 300–850 PDO scaling, ROC AUC / Gini / KS diagnostics, and local LM Studio credit-committee narratives.
+            </p>
+            <div class="tag-row"><span class="tag">WoE / IV</span><span class="tag">PDO 300–850</span><span class="tag">KS / Gini</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/credit-scorecard-woe-iv-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 2 #3: Gatheral Raw SVI Vol Surface Lab -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Derivatives · Gatheral Raw SVI" data-cn="衍生品定价 · Gatheral SVI 波动率曲面" data-fr="Dérivés · Surface SVI Gatheral">Derivatives · Gatheral Raw SVI</span>
+            <h3 data-en="Gatheral Raw SVI Implied Volatility Surface Lab" data-cn="Gatheral Raw SVI 隐含波动率微笑拟合与无套利检验实验室" data-fr="Laboratoire de Surface de Volatilité SVI Gatheral">Gatheral Raw SVI Implied Volatility Surface Lab</h3>
+            <p data-en="Calibrates Gatheral's Raw SVI volatility smile via pure-Python Nelder-Mead, verifies Durrleman butterfly-arbitrage density g(k) >= 0 and calendar arbitrage across expiries, and exports warm SVG charts."
+               data-cn="纯 Python Nelder-Mead 拟合 Gatheral Raw SVI 波动率微笑，执行 Durrleman 蝶式无套利检验与跨期日历套利检查，输出暖色调 SVG 拟合图。"
+               data-fr="Calibre le smile SVI de Gatheral via Nelder-Mead, vérifie l'absence d'arbitrage papillon (Durrleman) et calendaire avec graphiques SVG.">
+               Calibrates Gatheral's Raw SVI volatility smile via pure-Python Nelder-Mead, verifies Durrleman butterfly-arbitrage density g(k) >= 0 and calendar arbitrage across expiries, and exports warm SVG charts.
+            </p>
+            <div class="tag-row"><span class="tag">Raw SVI</span><span class="tag">Durrleman g(k)</span><span class="tag">Vol Smile</span><span class="tag">Arbitrage Free</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/svi-implied-vol-surface-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 2 #4: LM Studio Personal Budget Auditor -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Local AI · Canadian Personal Finance" data-cn="本地 AI · 加拿大个人财务审计" data-fr="IA Locale · Finances Personnelles">Local AI · Canadian Personal Finance</span>
+            <h3 data-en="LM Studio Privacy-First Personal Budget Auditor" data-cn="LM Studio 隐私优先个人账单与隐形订阅审计师（加拿大版）" data-fr="Auditeur de Budget Personnel Local (LM Studio)">LM Studio Privacy-First Personal Budget Auditor</h3>
+            <p data-en="100% offline bank CSV categorizer for Canadian merchants, recurring subscription leak detector, 50/30/20 &amp; emergency-fund runway calculator, and local LM Studio Personal CFO coaching brief."
+               data-cn="100% 离线加拿大银行流水 CSV 自动分类、隐形订阅扣款排查、50/30/20 比例与应急金月数核算，原生接入本地 LM Studio 生成私人 CFO 建议。"
+               data-fr="Catégorisation CSV bancaire canadienne 100 % locale, détection d'abonnements récurrents, règle 50/30/20 et coaching CFO via LM Studio.">
+               100% offline bank CSV categorizer for Canadian merchants, recurring subscription leak detector, 50/30/20 &amp; emergency-fund runway calculator, and local LM Studio Personal CFO coaching brief.
+            </p>
+            <div class="tag-row"><span class="tag">LM Studio</span><span class="tag">CSV Audit</span><span class="tag">50/30/20</span><span class="tag">Privacy-First</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-personal-budget-auditor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 2 #5: LM Studio Insurance Underwriting Copilot -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="InsurTech AI · Life Underwriting" data-cn="保险科技 AI · 寿险核保副驾驶" data-fr="InsurTech IA · Souscription Vie">InsurTech AI · Life Underwriting</span>
+            <h3 data-en="LM Studio Life Insurance Underwriting Copilot" data-cn="LM Studio 本地寿险精算核保评点与 Table 评级副驾驶" data-fr="Copilote de Souscription Assurance Vie (LM Studio)">LM Studio Life Insurance Underwriting Copilot</h3>
+            <p data-en="Actuarial numerical rating (debit/credit points) workbench mapping medical biometrics to Pref+ / Std / Table A–H ratings, risk-adjusted premiums, and offline local LM Studio senior UW memos."
+               data-cn="采用精算数值评点法将体检指标映射为优选/标准/次标准 Table A–H 评级与加费保费，并结合本地 LM Studio 离线撰写资深核保意见。"
+               data-fr="Tarification actuarielle par points de débit/crédit (Table A–H), primes ajustées au risque et mémos de souscription locaux via LM Studio.">
+               Actuarial numerical rating (debit/credit points) workbench mapping medical biometrics to Pref+ / Std / Table A–H ratings, risk-adjusted premiums, and offline local LM Studio senior UW memos.
+            </p>
+            <div class="tag-row"><span class="tag">Underwriting</span><span class="tag">Table A–H</span><span class="tag">LM Studio</span><span class="tag">InsurTech</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-insurance-underwriting-copilot" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 2 #6: Monte Carlo Retirement SWR & CPP/OAS Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Canadian Retirement · SWR &amp; CPP/OAS" data-cn="加拿大退休精算 · 安全提取率 SWR" data-fr="Retraite Canada · SWR &amp; RPC/SV">Canadian Retirement · SWR &amp; CPP/OAS</span>
+            <h3 data-en="Monte Carlo Retirement SWR &amp; Canadian CPP/OAS Lab" data-cn="蒙特卡洛退休安全提取率（SWR）与加拿大 CPP/OAS 模拟器" data-fr="Simulateur Monte Carlo de Taux de Retrait (SWR &amp; RPC/SV)">Monte Carlo Retirement SWR &amp; Canadian CPP/OAS Lab</h3>
+            <p data-en="Quantifies 30-year sequence-of-returns risk across 3.5%–5.0% withdrawal rates with inflation-indexed Canadian CPP/OAS offsets, Guyton-Klinger guardrails, and P10/P50/P90 SVG fan charts."
+               data-cn="模拟 30 年退休收益顺序风险，对比 3.5%–5.0% 安全提取率存活概率，内置加拿大 CPP/OAS 通胀养老金抵扣、Guyton-Klinger 动态护栏与扇形图。"
+               data-fr="Simule le risque de séquence de rendements sur 30 ans (3,5 %–5,0 %), prestations canadiennes RPC/SV, garde-fous Guyton-Klinger et graphiques en éventail.">
+               Quantifies 30-year sequence-of-returns risk across 3.5%–5.0% withdrawal rates with inflation-indexed Canadian CPP/OAS offsets, Guyton-Klinger guardrails, and P10/P50/P90 SVG fan charts.
+            </p>
+            <div class="tag-row"><span class="tag">4% Rule SWR</span><span class="tag">CPP / OAS</span><span class="tag">Guardrails</span><span class="tag">Monte Carlo</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/monte-carlo-retirement-swr-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- New Cycle 1: LM Studio Earnings Call Sentiment Radar -->
         <div class="project-card featured" data-category="automation">
