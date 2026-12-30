@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (91)" data-cn="全部项目 (91)" data-fr="Tous les Projets (91)">All Projects (91)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (97)" data-cn="全部项目 (97)" data-fr="Tous les Projets (97)">All Projects (97)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 7 #1: Canadian Rent vs Buy Wealth Sim -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Housing · Rent vs Buy &amp; LM Studio" data-cn="加拿大置业 · 租房投资 vs 买房模拟 + LM Studio" data-fr="Immobilier Canada · Louer vs Acheter &amp; LM Studio">Canadian Housing · Rent vs Buy &amp; LM Studio</span>
+            <h3 data-en="Canadian Rent vs. Buy 20-Year Wealth Simulator" data-cn="加拿大租房定投 vs 买房 20 年净资产模拟器（含多伦多双税）" data-fr="Simulateur Louer vs Acheter sur 20 Ans (Canada)">Canadian Rent vs. Buy 20-Year Wealth Simulator</h3>
+            <p data-en="Models Ontario + Toronto double Land Transfer Tax, semi-annual mortgages, property tax, maintenance, PRE tax-free home sales vs. ETF investing, with local LM Studio advisor memos."
+               data-cn="精确计入安省与多伦多双重土地转让税、半年复利房贷、地税维护费及自住房免税红利，对比租房定投 ETF 的 20 年复利净资产，并接入本地 LM Studio。"
+               data-fr="Modélise les droits de mutation Ontario/Toronto, l'hypothèque semi-annuelle et l'investissement FNB sur 20 ans avec note locale LM Studio.">
+               Models Ontario + Toronto double Land Transfer Tax, semi-annual mortgages, property tax, maintenance, PRE tax-free home sales vs. ETF investing, with local LM Studio advisor memos.
+            </p>
+            <div class="tag-row"><span class="tag">Rent vs Buy</span><span class="tag">Toronto LTT</span><span class="tag">ETF Opportunity</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-rent-vs-buy-wealth-sim" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 7 #2: OIS Swap Yield Curve Bootstrapper -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Rates Desk · OIS Bootstrapping &amp; LM Studio" data-cn="利率交易台 · OIS 互换曲线自举与 DV01 + LM Studio" data-fr="Taux d'Intérêt · Courbe OIS &amp; LM Studio">Rates Desk · OIS Bootstrapping &amp; LM Studio</span>
+            <h3 data-en="OIS / Par Swap Yield Curve Bootstrapper &amp; IRS Pricer" data-cn="OIS / SOFR 利率互换曲线自举与 IRS 估值 DV01 引擎" data-fr="Bootstrap de Courbe OIS &amp; Valorisation de Swaps (IRS)">OIS / Par Swap Yield Curve Bootstrapper &amp; IRS Pricer</h3>
+            <p data-en="Bootstraps exact discount factors P(0,T), continuous zero rates, and 1Y implied forward rates from par swaps, values Receive-Fixed IRS with parallel DV01, and generates local LM Studio desk briefs."
+               data-cn="零依赖从平价互换报价反推精确贴现因子、连续零息曲线与 1 年期隐含远期利率，定价利率互换与平行 DV01，并接入本地 LM Studio 交易台简报。"
+               data-fr="Extrait facteurs d'actualisation, taux zéro et taux forward 1A à partir de swaps au pair, valorise les IRS (DV01) avec synthèse LM Studio.">
+               Bootstraps exact discount factors P(0,T), continuous zero rates, and 1Y implied forward rates from par swaps, values Receive-Fixed IRS with parallel DV01, and generates local LM Studio desk briefs.
+            </p>
+            <div class="tag-row"><span class="tag">OIS Curve</span><span class="tag">IRS Valuation</span><span class="tag">DV01</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/ois-swap-yield-curve-bootstrapper" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 7 #3: Canadian GIS/OAS Retirement Clawback Lab -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Retirement · GIS 50% EMTR &amp; LM Studio" data-cn="加拿大养老福利 · GIS 50% 回收陷阱与 TFSA 策略" data-fr="Retraite Canada · SRG 50% &amp; Stratégie CELI">Canadian Retirement · GIS 50% EMTR &amp; LM Studio</span>
+            <h3 data-en="Canadian GIS 50% Clawback &amp; OAS EMTR Lab" data-cn="加拿大 GIS 50% 回收悬崖与 TFSA vs RRIF 退休提款实验室" data-fr="Laboratoire de Récupération SRG (50%) &amp; SV (Canada)">Canadian GIS 50% Clawback &amp; OAS EMTR Lab</h3>
+            <p data-en="Maps Canada's hidden 50%–70% Effective Marginal Tax Rate cliff from GIS clawbacks and OAS recovery tax, quantifying lifetime cash gains from zero-clawback TFSA funding plus local LM Studio advice."
+               data-cn="绘制加拿大 0–12.5 万加元退休收入的 50%–70% 隐藏有效边际税率悬崖，量化切换零回收 TFSA 提款的终身政府福利净增益，并支持本地 LM Studio 顾问。"
+               data-fr="Cartographie le taux marginal effectif de 50–70% lié à la récupération du SRG/SV et chiffre l'avantage à vie du CELI avec LM Studio.">
+               Maps Canada's hidden 50%–70% Effective Marginal Tax Rate cliff from GIS clawbacks and OAS recovery tax, quantifying lifetime cash gains from zero-clawback TFSA funding plus local LM Studio advice.
+            </p>
+            <div class="tag-row"><span class="tag">GIS Clawback</span><span class="tag">EMTR Curve</span><span class="tag">TFSA vs RRIF</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-gis-oas-retirement-clawback-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 7 #4: Actuarial Profit Testing Life Engine -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="SOA ALTAM / ACT348 · Life Profit Testing" data-cn="北美寿险精算 · 现金流利润测试与 IRR" data-fr="Actuariat Vie · Profit Testing &amp; TRI">SOA ALTAM / ACT348 · Life Profit Testing</span>
+            <h3 data-en="Life Insurance Actuarial Profit Testing Engine" data-cn="寿险精算现金流利润测试引擎（利润签名、NPV 与 IRR）" data-fr="Moteur de Profit Testing en Assurance Vie">Life Insurance Actuarial Profit Testing Engine</h3>
+            <p data-en="Projects multi-year term life cash flows with initial new-business strain, mortality/lapse decrements, reserve changes, Profit Vector, Profit Signature, NPV, Profit Margin, and safeguarded IRR."
+               data-cn="逐年投影定期寿险首年获客费率差、死亡/退保多重减因与法定准备金变动，输出利润向量、利润签名、净现值 NPV、利润率与内部收益率 IRR。"
+               data-fr="Projette les flux d'assurance vie (frais initiaux, mortalité, rachats, réserves) : vecteur/signature de profit, VAN, marge et TRI.">
+               Projects multi-year term life cash flows with initial new-business strain, mortality/lapse decrements, reserve changes, Profit Vector, Profit Signature, NPV, Profit Margin, and safeguarded IRR.
+            </p>
+            <div class="tag-row"><span class="tag">Profit Testing</span><span class="tag">SOA ALTAM</span><span class="tag">NPV &amp; IRR</span><span class="tag">Actuarial</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-profit-testing-life-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 7 #5: Quant Volatility-Target CTA Engine -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Managed Futures · Vol Targeting &amp; TSMOM" data-cn="量化 CTA · 波动率目标管理与趋势跟踪" data-fr="CTA / Gestion de Vol · TSMOM &amp; EWMA">Managed Futures · Vol Targeting &amp; TSMOM</span>
+            <h3 data-en="Volatility-Targeted CTA &amp; TSMOM Trend Engine" data-cn="波动率目标管理（EWMA）与时间序列动量 CTA 引擎" data-fr="Moteur CTA à Volatilité Cible &amp; Momentum (TSMOM)">Volatility-Targeted CTA &amp; TSMOM Trend Engine</h3>
+            <p data-en="Compares Buy-and-Hold, causal RiskMetrics EWMA Volatility-Targeted Long, and 20/60d Time-Series Momentum CTA across bull and crisis regimes with Sharpe, Calmar, and max-drawdown audits."
+               data-cn="零未来函数对比买入持有、EWMA 波动率动态调仓与 20/60 日多周期时间序列动量 CTA，全面量化危机期回撤控制、夏普与卡玛比率。"
+               data-fr="Compare Buy-and-Hold, ciblage de volatilité EWMA causal et CTA TSMOM 20/60j sur régimes de crise avec Sharpe, Calmar et drawdown.">
+               Compares Buy-and-Hold, causal RiskMetrics EWMA Volatility-Targeted Long, and 20/60d Time-Series Momentum CTA across bull and crisis regimes with Sharpe, Calmar, and max-drawdown audits.
+            </p>
+            <div class="tag-row"><span class="tag">Vol Targeting</span><span class="tag">CTA TSMOM</span><span class="tag">EWMA</span><span class="tag">Crisis Alpha</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-volatility-target-cta-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 7 #6: Local LM Studio Actuarial Model Validation Auditor -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Model Risk · OSFI E-23 / SR 11-7 &amp; LM Studio" data-cn="模型风控 · OSFI E-23 / SR 11-7 验证审计 + LM Studio" data-fr="Risque de Modèle · BSIF E-23 &amp; LM Studio">Model Risk · OSFI E-23 / SR 11-7 &amp; LM Studio</span>
+            <h3 data-en="OSFI E-23 / SR 11-7 Model Validation Auditor" data-cn="精算与量化模型独立验证审计器（PSI / AUC / A-E + LM Studio）" data-fr="Auditeur de Validation de Modèles (BSIF E-23 / SR 11-7)">OSFI E-23 / SR 11-7 Model Validation Auditor</h3>
+            <p data-en="Audits Population Stability Index (PSI), out-of-time AUC/KS degradation, Brier score, and A/E calibration bias under OSFI E-23 &amp; SR 11-7, paired with local LM Studio MRM validation reports."
+               data-cn="对标加拿大 OSFI E-23 与美联储 SR 11-7 监管准则，零依赖检测 PSI 漂移、跨期 AUC/KS 衰减、Brier 评分与 A/E 校准偏差，并调用本地 LM Studio 生成独立验证报告。"
+               data-fr="Audite le PSI, la dégradation AUC/KS hors temps, le score de Brier et le ratio A/E selon BSIF E-23 / SR 11-7 avec rapport LM Studio.">
+               Audits Population Stability Index (PSI), out-of-time AUC/KS degradation, Brier score, and A/E calibration bias under OSFI E-23 &amp; SR 11-7, paired with local LM Studio MRM validation reports.
+            </p>
+            <div class="tag-row"><span class="tag">OSFI E-23</span><span class="tag">SR 11-7</span><span class="tag">PSI &amp; KS</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-actuarial-model-validation-auditor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 6 #1: Canadian Smith Manoeuvre Simulator -->
         <div class="project-card featured" data-category="automation">
