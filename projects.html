@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (85)" data-cn="全部项目 (85)" data-fr="Tous les Projets (85)">All Projects (85)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (91)" data-cn="全部项目 (91)" data-fr="Tous les Projets (91)">All Projects (91)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 6 #1: Canadian Smith Manoeuvre Simulator -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Finance · Smith Manoeuvre &amp; LM Studio" data-cn="加拿大理财 · 史密斯房贷抵税策略 + LM Studio" data-fr="Finance Canadienne · Manœuvre Smith &amp; LM Studio">Canadian Finance · Smith Manoeuvre &amp; LM Studio</span>
+            <h3 data-en="Canadian Smith Manoeuvre Debt-Conversion Simulator" data-cn="加拿大史密斯策略（Smith Manoeuvre）房贷抵税模拟器" data-fr="Simulateur de la Manœuvre Smith (Canada)">Canadian Smith Manoeuvre Debt-Conversion Simulator</h3>
+            <p data-en="Models Canadian semi-annual mortgage compounding, readvanceable HELOC recycling, CRA deductible interest refunds, breakeven hurdle returns, and local LM Studio tax/leverage reviews."
+               data-cn="精准建模加拿大半年复利房贷、可循环 HELOC 额度释放、CRA 投资利息退税加速还贷及盈亏平衡回报门槛，并接入本地 LM Studio 风险顾问。"
+               data-fr="Modélise la conversion d'hypothèque en marge de crédit déductible (HELOC), les remboursements fiscaux ARC et une revue locale LM Studio.">
+               Models Canadian semi-annual mortgage compounding, readvanceable HELOC recycling, CRA deductible interest refunds, breakeven hurdle returns, and local LM Studio tax/leverage reviews.
+            </p>
+            <div class="tag-row"><span class="tag">Smith Manoeuvre</span><span class="tag">HELOC</span><span class="tag">CRA Tax</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-smith-manoeuvre-simulator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 6 #2: Options Gamma Scalping Hedger -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Vol Arbitrage · Gamma Scalping &amp; LM Studio" data-cn="波动率套利 · 期权 Gamma Scalping + LM Studio" data-fr="Arbitrage de Vol · Gamma Scalping &amp; LM Studio">Vol Arbitrage · Gamma Scalping &amp; LM Studio</span>
+            <h3 data-en="Options Gamma Scalping &amp; Delta-Hedging Simulator" data-cn="期权 Gamma Scalping 动态 Delta 对冲与盈亏归因引擎" data-fr="Simulateur de Gamma Scalping &amp; Couverture Delta">Options Gamma Scalping &amp; Delta-Hedging Simulator</h3>
+            <p data-en="Simulates BSM long-gamma dynamic delta-band re-hedging, decomposing P&amp;L into convexity harvest, theta bleed, and slippage drag, with local LM Studio vol-desk briefs."
+               data-cn="纯 Python 模拟 BSM 多头 Gamma 动态带宽对冲，精确归因凸性收益、Theta 时间损耗与换手滑点，并调用本地 LM Studio 生成波动率交易台复盘。"
+               data-fr="Simule la couverture delta dynamique par bandes BSM : attribution Gamma/Theta, coûts de transaction et synthèse locale LM Studio.">
+               Simulates BSM long-gamma dynamic delta-band re-hedging, decomposing P&amp;L into convexity harvest, theta bleed, and slippage drag, with local LM Studio vol-desk briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Gamma Scalping</span><span class="tag">Delta Band</span><span class="tag">RV vs IV</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/options-gamma-scalping-hedger" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 6 #3: Canadian CCPC Salary vs Dividend Optimizer -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Corporate Tax · CCPC &amp; LM Studio" data-cn="加拿大公司税务 · 工资 vs 分红整合优化 + LM Studio" data-fr="Fiscalité SPCC · Salaire vs Dividende &amp; LM Studio">Canadian Corporate Tax · CCPC &amp; LM Studio</span>
+            <h3 data-en="Canadian CCPC Salary vs. Dividend Optimizer" data-cn="加拿大 CCPC 有限责任公司工资与分红税务整合优化器" data-fr="Optimiseur Salaire vs Dividende pour SPCC Canadienne">Canadian CCPC Salary vs. Dividend Optimizer</h3>
+            <p data-en="Compares All-Salary, All-Non-Eligible-Dividend, and Hybrid CCPC mixes under Ontario SBD (12.2%), CPP1/CPP2, RRSP room, dividend tax credits, and local LM Studio CPA guidance."
+               data-cn="对比安省小企业税率（12.2%）下全工资、全非合格分红及混合发放方案，精确核算双边 CPP1/CPP2、RRSP 额度、分红抵免与公司留存现金。"
+               data-fr="Compare salaire, dividendes non déterminés et mix hybride (DPE Ontario 12,2%, RPC1/2, REER, CTD) avec note CPA locale LM Studio.">
+               Compares All-Salary, All-Non-Eligible-Dividend, and Hybrid CCPC mixes under Ontario SBD (12.2%), CPP1/CPP2, RRSP room, dividend tax credits, and local LM Studio CPA guidance.
+            </p>
+            <div class="tag-row"><span class="tag">CCPC Tax</span><span class="tag">Ontario SBD</span><span class="tag">CPP1/CPP2</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-corporate-salary-dividend-optimizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 6 #4: Actuarial Buhlmann-Straub Credibility Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Actuarial Pricing · Empirical Bayes Credibility" data-cn="精算定价 · Bühlmann-Straub 经验贝叶斯信度" data-fr="Actuariat · Crédibilité de Bühlmann-Straub">Actuarial Pricing · Empirical Bayes Credibility</span>
+            <h3 data-en="Actuarial Bühlmann-Straub Credibility Pricing Lab" data-cn="精算 Bühlmann-Straub 非参数经验贝叶斯信度定价实验室" data-fr="Laboratoire de Crédibilité Bühlmann-Straub">Actuarial Bühlmann-Straub Credibility Pricing Lab</h3>
+            <p data-en="Computes exact nonparametric Empirical Bayes variance components (EPV, VHM, k = v/a), exposure-weighted credibility Z_i, renewal pure premiums, and Limited Fluctuation benchmarks."
+               data-cn="零依赖计算非参数 Bühlmann-Straub 组内方差 EPV、组间方差 VHM、信度权重 Z_i 与续保纯保费收缩，并附经典有限波动全信度基准对比。"
+               data-fr="Estime les composantes de variance empiriques (EPV, VHM, k), la crédibilité Z_i pondérée par l'exposition et les tarifs de renouvellement.">
+               Computes exact nonparametric Empirical Bayes variance components (EPV, VHM, k = v/a), exposure-weighted credibility Z_i, renewal pure premiums, and Limited Fluctuation benchmarks.
+            </p>
+            <div class="tag-row"><span class="tag">Bühlmann-Straub</span><span class="tag">Empirical Bayes</span><span class="tag">CAS MAS-II</span><span class="tag">Actuarial</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-buhlmann-straub-credibility-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 6 #5: Quant Pairs Cointegration Scanner -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Statistical Arbitrage · Engle-Granger &amp; ADF" data-cn="统计套利 · 全市场协整配对与半衰期扫描器" data-fr="Arbitrage Statistique · Cointégration &amp; ADF">Statistical Arbitrage · Engle-Granger &amp; ADF</span>
+            <h3 data-en="Quant Pairs Cointegration &amp; Half-Life Scanner" data-cn="统计套利全市场 Engle-Granger 协整配对与半衰期扫描器" data-fr="Scanner de Cointégration &amp; Demi-Vie Stat-Arb">Quant Pairs Cointegration &amp; Half-Life Scanner</h3>
+            <p data-en="Screens all N(N-1)/2 pairs across a multi-sector equity universe using pure-Python Engle-Granger OLS, Dickey-Fuller ADF t-statistics, OU half-life, and live Z-score entry flags."
+               data-cn="纯 Python 对股票池内全部配对执行 Engle-Granger 协整回归、ADF 单位根检验、OU 均值回归半衰期测算并输出实时 Z-Score 交易信号。"
+               data-fr="Filtre toutes les paires d'un univers actions via OLS Engle-Granger, test ADF, demi-vie Ornstein-Uhlenbeck et signaux Z-score.">
+               Screens all N(N-1)/2 pairs across a multi-sector equity universe using pure-Python Engle-Granger OLS, Dickey-Fuller ADF t-statistics, OU half-life, and live Z-score entry flags.
+            </p>
+            <div class="tag-row"><span class="tag">Engle-Granger</span><span class="tag">ADF Test</span><span class="tag">OU Half-Life</span><span class="tag">Stat-Arb</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-pairs-cointegration-scanner" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 6 #6: Local LM Studio 10-K Red-Flag Forensic Auditor -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Forensic Accounting · Beneish M-Score &amp; LM Studio" data-cn="财报排雷 · Beneish M-Score 舞弊审计 + LM Studio" data-fr="Audit Financier · M-Score Beneish &amp; LM Studio">Forensic Accounting · Beneish M-Score &amp; LM Studio</span>
+            <h3 data-en="Local LM Studio 10-K Forensic Accounting Auditor" data-cn="10-K 财报舞弊排雷（Beneish M-Score）与本地 LM Studio 审计引擎" data-fr="Auditeur Financier 10-K (M-Score Beneish &amp; LM Studio)">Local LM Studio 10-K Forensic Accounting Auditor</h3>
+            <p data-en="Computes the 8-variable Beneish M-Score, Sloan Accruals Ratio, and Cash Conversion Quality to flag aggressive accounting, paired with private local LM Studio 10-K footnote memos."
+               data-cn="零依赖计算经典 Beneish M-Score 八大财务异动因子、Sloan 应计项比率与现金转化率，自动识别财务激进信号并由本地 LM Studio 生成财报附注核查清单。"
+               data-fr="Calcule le M-Score de Beneish (8 ratios), les accruals de Sloan et la conversion de trésorerie avec note d'audit locale LM Studio.">
+               Computes the 8-variable Beneish M-Score, Sloan Accruals Ratio, and Cash Conversion Quality to flag aggressive accounting, paired with private local LM Studio 10-K footnote memos.
+            </p>
+            <div class="tag-row"><span class="tag">Beneish M-Score</span><span class="tag">Sloan Accruals</span><span class="tag">Forensic 10-K</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-10k-redflag-forensic-auditor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 5 #1: Canadian ACB & Superficial Loss Tracker -->
         <div class="project-card featured" data-category="automation">
