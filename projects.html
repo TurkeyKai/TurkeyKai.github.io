@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (97)" data-cn="全部项目 (97)" data-fr="Tous les Projets (97)">All Projects (97)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (103)" data-cn="全部项目 (103)" data-fr="Tous les Projets (103)">All Projects (103)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 8 #1: Autocallable Phoenix Note Pricer -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Structured Products · Phoenix Autocall &amp; LM Studio" data-cn="结构化产品 · 凤凰雪球票据定价 + LM Studio" data-fr="Produits Structurés · Phoenix Autocall &amp; LM Studio">Structured Products · Phoenix Autocall &amp; LM Studio</span>
+            <h3 data-en="Autocallable Phoenix Note Pricer (Memory Coupon &amp; KI)" data-cn="凤凰雪球自动赎回结构化票据定价与短 Vega 风险引擎" data-fr="Valorisation de Note Autocallable Phoenix (Coupon Mémoire)">Autocallable Phoenix Note Pricer (Memory Coupon &amp; KI)</h3>
+            <p data-en="Antithetic Monte Carlo engine for quarterly Phoenix autocallables with memory coupons, European knock-in puts, CRN Delta/short-Vega Greeks, redemption distribution SVG, and local LM Studio desk memos."
+               data-cn="采用对偶蒙特卡洛与公共随机数定价季度观察凤凰雪球票据（含记忆票息与欧式敲入看跌），输出 Delta/负 Vega、各期敲出概率分布与本地 LM Studio 交易台简报。"
+               data-fr="Moteur Monte Carlo antithétique pour notes Phoenix autocallables (coupons mémoire, barrière knock-in, Delta/Vega et synthèse LM Studio).">
+               Antithetic Monte Carlo engine for quarterly Phoenix autocallables with memory coupons, European knock-in puts, CRN Delta/short-Vega Greeks, redemption distribution SVG, and local LM Studio desk memos.
+            </p>
+            <div class="tag-row"><span class="tag">Phoenix Autocall</span><span class="tag">Short Vega</span><span class="tag">Monte Carlo</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/autocallable-phoenix-note-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 8 #2: Agency MBS Prepayment & Negative Convexity Engine -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Fixed Income · Agency MBS &amp; LM Studio" data-cn="固定收益 · 机构 MBS 提前还款与负凸性 + LM Studio" data-fr="Revenu Fixe · MBS Agence &amp; Convexité Négative">Fixed Income · Agency MBS &amp; LM Studio</span>
+            <h3 data-en="Agency MBS Prepayment (PSA/CPR) &amp; Negative Convexity Engine" data-cn="机构 MBS 住房抵押支持证券提前还款（PSA/CPR）与负凸性引擎" data-fr="Moteur MBS Agence : Remboursement Anticipé &amp; Convexité Négative">Agency MBS Prepayment (PSA/CPR) &amp; Negative Convexity Engine</h3>
+            <p data-en="Models 30-year Agency MBS pass-through cash flows with rate-sensitive refinancing S-curve, PSA/CPR/SMM prepayment speeds, WAL, effective duration, negative convexity, and local LM Studio desk memos."
+               data-cn="逐月模拟 30 年期机构 MBS 转手证券现金流，内置利率敏感再融资 S 曲线、PSA/CPR/SMM 提前还款模型、WAL、有效久期与负凸性，并接入本地 LM Studio 简报。"
+               data-fr="Modélise les flux MBS 30 ans avec courbe en S de refinancement PSA/CPR, durée moyenne pondérée, duration effective et convexité négative.">
+               Models 30-year Agency MBS pass-through cash flows with rate-sensitive refinancing S-curve, PSA/CPR/SMM prepayment speeds, WAL, effective duration, negative convexity, and local LM Studio desk memos.
+            </p>
+            <div class="tag-row"><span class="tag">Agency MBS</span><span class="tag">PSA / CPR</span><span class="tag">Negative Convexity</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/agency-mbs-prepayment-oas-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 8 #3: Canadian RSU & ESPP Tax Withholding Planner -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Tax · RSU / ESPP &amp; LM Studio" data-cn="加拿大税务 · 科技股 RSU/ESPP 扣税缺口与 ACB" data-fr="Fiscalité Canada · RSU / ESPP &amp; PBR">Canadian Tax · RSU / ESPP &amp; LM Studio</span>
+            <h3 data-en="Canadian RSU &amp; ESPP Tax Withholding &amp; ACB Planner" data-cn="加拿大 RSU 股票解禁与 ESPP 报税补税缺口及加元 ACB 规划器" data-fr="Planificateur Fiscal RSU &amp; ESPP Canada (Retenue &amp; PBR)">Canadian RSU &amp; ESPP Tax Withholding &amp; ACB Planner</h3>
+            <p data-en="Computes CRA T4 employment income on US-stock RSU vests and ESPP discounts, Ontario 53.53% marginal April tax-gap shortfall, CAD Adjusted Cost Base (ACB), and local LM Studio tax planning memos."
+               data-cn="精准计算美股 RSU 解禁与 ESPP 折扣的 CRA T4 应税收入、安省最高 53.53% 边际税率下的四月补税缺口与加元 ACB 成本基准，并支持本地 LM Studio 税务建议。"
+               data-fr="Calcule le revenu T4 des RSU/ESPP, l'écart d'impôt marginal Ontario (53,53%) et le PBR en CAD avec mémo fiscal LM Studio.">
+               Computes CRA T4 employment income on US-stock RSU vests and ESPP discounts, Ontario 53.53% marginal April tax-gap shortfall, CAD Adjusted Cost Base (ACB), and local LM Studio tax planning memos.
+            </p>
+            <div class="tag-row"><span class="tag">RSU / ESPP</span><span class="tag">CRA T4 &amp; ACB</span><span class="tag">Ontario Tax</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-rsu-espp-tax-withholding-planner" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 8 #4: ISDA SIMM Initial Margin Calculator -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Derivatives Risk · ISDA SIMM v2.6" data-cn="衍生品风控 · ISDA SIMM 初始保证金引擎" data-fr="Risque Dérivés · Marge Initiale ISDA SIMM">Derivatives Risk · ISDA SIMM v2.6</span>
+            <h3 data-en="ISDA SIMM v2.6 Multi-Asset Initial Margin Calculator" data-cn="ISDA SIMM v2.6 非集中清算衍生品多资产初始保证金计算器" data-fr="Calculateur de Marge Initiale ISDA SIMM v2.6">ISDA SIMM v2.6 Multi-Asset Initial Margin Calculator</h3>
+            <p data-en="Sensitivities-based Initial Margin aggregator for bilateral OTC portfolios across Interest Rate, FX, Equity, and Credit Delta buckets with cross-class correlations and diversification savings SVG."
+               data-cn="基于敏感度的双边 OTC 衍生品初始保证金聚合器，覆盖利率、外汇、权益与信用四大风险类别，支持桶内/跨类相关性矩阵与分散化保证金节省图表。"
+               data-fr="Agrégateur de marge initiale basé sur les sensibilités (Taux, FX, Actions, Crédit) avec corrélations inter-classes et bénéfice de diversification.">
+               Sensitivities-based Initial Margin aggregator for bilateral OTC portfolios across Interest Rate, FX, Equity, and Credit Delta buckets with cross-class correlations and diversification savings SVG.
+            </p>
+            <div class="tag-row"><span class="tag">ISDA SIMM</span><span class="tag">Initial Margin</span><span class="tag">OTC Risk</span><span class="tag">Diversification</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/isda-simm-initial-margin-calculator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 8 #5: Canadian Estate & Ontario Probate Tax Simulator -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Estate · Terminal Tax &amp; Ontario Probate" data-cn="加拿大遗产规划 · 离世视同出售税与安省遗嘱认证费" data-fr="Succession Canada · Impôt Final &amp; Homologation">Canadian Estate · Terminal Tax &amp; Ontario Probate</span>
+            <h3 data-en="Canadian Estate Deemed-Disposition &amp; Ontario Probate Simulator" data-cn="加拿大遗产离世视同出售税与安省 1.5% 遗嘱认证费模拟器" data-fr="Simulateur Fiscal Successoral &amp; Homologation (Ontario)">Canadian Estate Deemed-Disposition &amp; Ontario Probate Simulator</h3>
+            <p data-en="Simulates Canada's CRA final T1 terminal tax (RRSP/RRIF 100% inclusion, non-registered capital gains, Principal Residence Exemption) and Ontario 1.5% Estate Administration Tax with probate-bypass savings."
+               data-cn="精确测算加拿大最终税表（RRSP/RRIF 100% 计入、非注册资本利得、自住房免税）与安省 1.5% 遗产管理税，量化受益人指定对遗嘱认证费的节税效果。"
+               data-fr="Simule la déclaration finale ARC (REER/FERR, gains en capital, résidence principale) et la taxe d'homologation ontarienne (1,5%).">
+               Simulates Canada's CRA final T1 terminal tax (RRSP/RRIF 100% inclusion, non-registered capital gains, Principal Residence Exemption) and Ontario 1.5% Estate Administration Tax with probate-bypass savings.
+            </p>
+            <div class="tag-row"><span class="tag">Ontario Probate</span><span class="tag">Terminal T1</span><span class="tag">RRSP Inclusion</span><span class="tag">Estate Plan</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-estate-probate-tax-simulator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 8 #6: LM Studio Actuarial Experience Study Analyst -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Actuarial Science · A/E Credibility &amp; LM Studio" data-cn="精算经验研究 · A/E 死亡退保分析 + LM Studio" data-fr="Étude d'Expérience · Ratio A/E &amp; LM Studio">Actuarial Science · A/E Credibility &amp; LM Studio</span>
+            <h3 data-en="LM Studio Actuarial Mortality &amp; Lapse Experience Study Analyst" data-cn="LM Studio 精算死亡率与退保率 A/E 经验研究与信度分析师" data-fr="Analyste d'Étude d'Expérience Actuarielle (A/E &amp; LM Studio)">LM Studio Actuarial Mortality &amp; Lapse Experience Study Analyst</h3>
+            <p data-en="Computes Actual-to-Expected (A/E) mortality/lapse ratios by age-sex-smoker cohort, exact Poisson 95% confidence intervals, Limited-Fluctuation credibility blends, and local LM Studio assumption-setting memos."
+               data-cn="按年龄/性别/吸烟分组计算实际与预期比（A/E）、泊松 95% 置信区间、有限波动信度加权假设，并接入本地 LM Studio 生成精算假设调整备忘录。"
+               data-fr="Calcule les ratios Réel/Attendu (A/E) mortalité/rachat, intervalles de Poisson 95%, crédibilité à fluctuation limitée et mémo LM Studio.">
+               Computes Actual-to-Expected (A/E) mortality/lapse ratios by age-sex-smoker cohort, exact Poisson 95% confidence intervals, Limited-Fluctuation credibility blends, and local LM Studio assumption-setting memos.
+            </p>
+            <div class="tag-row"><span class="tag">A/E Study</span><span class="tag">Credibility Z</span><span class="tag">Poisson CI</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-actuarial-experience-study-analyst" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 7 #1: Canadian Rent vs Buy Wealth Sim -->
         <div class="project-card featured" data-category="automation">
