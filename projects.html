@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (79)" data-cn="全部项目 (79)" data-fr="Tous les Projets (79)">All Projects (79)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (85)" data-cn="全部项目 (85)" data-fr="Tous les Projets (85)">All Projects (85)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 5 #1: Canadian ACB & Superficial Loss Tracker -->
+        <div class="project-card featured" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Tax · CRA ACB &amp; LM Studio" data-cn="加拿大税务 · ACB 成本基数与表面亏损 + LM Studio" data-fr="Fiscalité Canadienne · PBR &amp; Perte Apparente">Canadian Tax · CRA ACB &amp; LM Studio</span>
+            <h3 data-en="Canadian CRA ACB &amp; Superficial Loss Tracker" data-cn="加拿大 CRA 调整成本基数（ACB）与 61 天表面亏损审计器" data-fr="Suivi PBR Canadien &amp; Perte Apparente (ARC)">Canadian CRA ACB &amp; Superficial Loss Tracker</h3>
+            <p data-en="Tracks Canadian non-registered ETF/stock Adjusted Cost Base (ACB), Return of Capital, phantom distributions, 61-day CRA superficial-loss denials, Schedule 3 capital gains, and local LM Studio tax memos."
+               data-cn="精准计算加拿大非注册账户股票/ETF 的调整成本基数（ACB）、资本返还（ROC）、虚拟分红与 61 天表面亏损禁抵规则，生成 Schedule 3 报税摘要并接入本地 LM Studio。"
+               data-fr="Calcule le prix de base rajusté (PBR), les retours de capital, la règle de perte apparente sur 61 jours (Annexe 3) et une note locale LM Studio.">
+               Tracks Canadian non-registered ETF/stock Adjusted Cost Base (ACB), Return of Capital, phantom distributions, 61-day CRA superficial-loss denials, Schedule 3 capital gains, and local LM Studio tax memos.
+            </p>
+            <div class="tag-row"><span class="tag">CRA ACB</span><span class="tag">Superficial Loss</span><span class="tag">Schedule 3</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-acb-superficial-loss-tracker" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #2: Pre-Trade Risk & Kill-Switch Engine -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Desk Infrastructure · SEC 15c3-5 &amp; LM Studio" data-cn="实盘风控 · 事前风控网关与一键熔断 + LM Studio" data-fr="Risque Pré-Négociation · Kill-Switch &amp; LM Studio">Desk Infrastructure · SEC 15c3-5 &amp; LM Studio</span>
+            <h3 data-en="Institutional Pre-Trade Risk &amp; Kill-Switch Engine" data-cn="机构级量化事前风控（SEC 15c3-5）与组合熔断引擎" data-fr="Moteur de Risque Pré-Négociation &amp; Coupe-Circuit">Institutional Pre-Trade Risk &amp; Kill-Switch Engine</h3>
+            <p data-en="Sub-millisecond pre-trade order firewall enforcing SEC Rule 15c3-5 fat-finger collars, single-order notional caps, symbol &amp; gross exposure limits, order-rate throttling, drawdown kill-switch, and local LM Studio incident briefs."
+               data-cn="纯 Python 实现机构交易台事前风控防火墙，校验乌龙指偏离、单笔名义限额、敞口上限、报单流速与回撤熔断，并调用本地 LM Studio 生成合规事故复盘。"
+               data-fr="Pare-feu d'ordres SEC 15c3-5 : contrôle fat-finger, plafonds d'exposition, débit d'ordres, coupe-circuit de perte et rapport local LM Studio.">
+               Sub-millisecond pre-trade order firewall enforcing SEC Rule 15c3-5 fat-finger collars, single-order notional caps, symbol &amp; gross exposure limits, order-rate throttling, drawdown kill-switch, and local LM Studio incident briefs.
+            </p>
+            <div class="tag-row"><span class="tag">SEC 15c3-5</span><span class="tag">Kill-Switch</span><span class="tag">Fat-Finger</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/pretrade-risk-killswitch-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #3: Canadian RRIF Meltdown & OAS Clawback Simulator -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Retirement · RRIF Meltdown &amp; LM Studio" data-cn="加拿大退休规划 · RRIF 提款融化与 OAS 回收优化" data-fr="Retraite Canadienne · FERR &amp; Récupération SV">Canadian Retirement · RRIF Meltdown &amp; LM Studio</span>
+            <h3 data-en="Canadian RRIF Meltdown &amp; OAS Clawback Simulator" data-cn="加拿大 RRIF 提前融化提款与 OAS 老人金回收税模拟器" data-fr="Simulateur de Décaissement FERR &amp; Récupération SV">Canadian RRIF Meltdown &amp; OAS Clawback Simulator</h3>
+            <p data-en="Compares early RRSP/RRIF bracket-filling meltdown (ages 60–71) against standard Age-71 CRA minimum withdrawals, quantifying OAS 15% recovery tax savings, terminal estate tax impact, and local LM Studio decumulation memos."
+               data-cn="对比 60–71 岁主动填档提款（RRIF Meltdown）与 71 岁强制最低提款路径，量化 OAS 15% 回收税节省、身后遗产税差额并输出本地 LM Studio 退休提款建议。"
+               data-fr="Compare le décaissement anticipé REER/FERR au minimum légal à 71 ans : impôt de récupération SV (15%), succession nette et note LM Studio.">
+               Compares early RRSP/RRIF bracket-filling meltdown (ages 60–71) against standard Age-71 CRA minimum withdrawals, quantifying OAS 15% recovery tax savings, terminal estate tax impact, and local LM Studio decumulation memos.
+            </p>
+            <div class="tag-row"><span class="tag">RRIF Meltdown</span><span class="tag">OAS Clawback</span><span class="tag">Estate Tax</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-rrif-meltdown-drawdown-sim" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #4: IFRS 17 P&C PAA & LIC Reserving Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="IFRS 17 Non-Life · PAA, LRC &amp; Discounted LIC" data-cn="IFRS 17 财险准则 · PAA 负债与折现已发生赔款" data-fr="IFRS 17 IARD · PAA, LRC &amp; LIC Actualisé">IFRS 17 Non-Life · PAA, LRC &amp; Discounted LIC</span>
+            <h3 data-en="IFRS 17 P&amp;C PAA, Onerous LRC &amp; LIC Reserving Lab" data-cn="IFRS 17 财险保费分配法（PAA）、亏损合同与折现 LIC 引擎" data-fr="Laboratoire IFRS 17 IARD : PAA, LRC &amp; LIC">IFRS 17 P&amp;C PAA, Onerous LRC &amp; LIC Reserving Lab</h3>
+            <p data-en="Models IFRS 17 Premium Allocation Approach (PAA) for non-life portfolios: unearned Liability for Remaining Coverage (LRC), onerous Loss Component, discounted Liability for Incurred Claims (LIC) with Risk Adjustment, and Insurance Service Result."
+               data-cn="零依赖实现财险 IFRS 17 保费分配法（PAA）：涵盖未到期责任负债（LRC）、亏损合同测试（Loss Component）、折现已发生赔款负债（LIC）含风险调整（RA）与保险服务业绩分解。"
+               data-fr="Modélise l'approche PAA IFRS 17 en assurance IARD : LRC, composante de perte onéreuse, LIC actualisé avec ajustement pour risque et résultat de service.">
+               Models IFRS 17 Premium Allocation Approach (PAA) for non-life portfolios: unearned Liability for Remaining Coverage (LRC), onerous Loss Component, discounted Liability for Incurred Claims (LIC) with Risk Adjustment, and Insurance Service Result.
+            </p>
+            <div class="tag-row"><span class="tag">IFRS 17 PAA</span><span class="tag">LRC / LIC</span><span class="tag">Risk Adjustment</span><span class="tag">Actuarial</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/ifrs17-pc-paa-lic-reserving-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #5: Canadian Payroll, CPP2 & EI Calculator -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Personal Finance · CPP2, EI &amp; 4 Provinces" data-cn="加拿大实发工资 · CPP2 二阶养老金与四省税率" data-fr="Paie Canadienne · RPC2, AE &amp; 4 Provinces">Canadian Personal Finance · CPP2, EI &amp; 4 Provinces</span>
+            <h3 data-en="Canadian Payroll, CPP2 (YAMPE) &amp; EI Paystub Calculator" data-cn="加拿大薪资实发计算器（CPP1 + CPP2 + EI + 四省对比）" data-fr="Calculateur de Paie Canadienne (RPC2, AE &amp; Impôts)">Canadian Payroll, CPP2 (YAMPE) &amp; EI Paystub Calculator</h3>
+            <p data-en="Computes exact Canadian biweekly/semi-monthly/monthly take-home pay with CPP Tier 1 (YMPE), CPP2 Tier 2 (YAMPE), EI premiums, Federal + Ontario/BC/Alberta/Quebec income taxes, and employer payroll burden."
+               data-cn="精准核算加拿大双周/半月/月薪到手工资，覆盖最新 CPP 第一阶（YMPE）与 CPP2 第二阶（YAMPE）、EI 失业保险及安省/BC/阿省/魁省联邦与省税对比。"
+               data-fr="Calcule le salaire net canadien par période avec RPC palier 1 &amp; 2 (MGAP/MSGAP), cotisations AE et comparaison ON/BC/AB/QC.">
+               Computes exact Canadian biweekly/semi-monthly/monthly take-home pay with CPP Tier 1 (YMPE), CPP2 Tier 2 (YAMPE), EI premiums, Federal + Ontario/BC/Alberta/Quebec income taxes, and employer payroll burden.
+            </p>
+            <div class="tag-row"><span class="tag">CPP2 / YAMPE</span><span class="tag">EI Premium</span><span class="tag">ON/BC/AB/QC</span><span class="tag">Zero-Dep</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-payroll-cpp2-ei-calculator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 5 #6: Local LM Studio Quant Alpha Factor Auditor -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Alpha Research · Rank IC, Decay &amp; LM Studio" data-cn="量化因子研究 · Rank IC 衰减与多空分层 + LM Studio" data-fr="Recherche Alpha · IC de Rang &amp; LM Studio">Alpha Research · Rank IC, Decay &amp; LM Studio</span>
+            <h3 data-en="Local LM Studio Quant Alpha Factor Auditor" data-cn="量化 Alpha 因子 Rank IC 衰减审计与本地 LM Studio 评审引擎" data-fr="Auditeur de Facteurs Alpha (IC, Décroissance &amp; LM Studio)">Local LM Studio Quant Alpha Factor Auditor</h3>
+            <p data-en="Evaluates cross-sectional equity alpha signals with Spearman Rank IC, Newey-West ICIR, 1/5/10/20-day decay curves, Q1–Q5 quintile monotonicity, long-short Q5–Q1 Sharpe after turnover costs, and local LM Studio IC verdicts."
+               data-cn="纯 Python 评估截面股票因子质量：计算 Spearman Rank IC、ICIR、1/5/10/20 日衰减曲线、五分位单调性、扣费后多空 Q5-Q1 夏普比率，并由本地 LM Studio 给出上实盘评审结论。"
+               data-fr="Évalue les signaux alpha en coupe transversale : IC de Spearman, ICIR, décroissance multi-horizons, quintiles Q5-Q1 et revue locale LM Studio.">
+               Evaluates cross-sectional equity alpha signals with Spearman Rank IC, Newey-West ICIR, 1/5/10/20-day decay curves, Q1–Q5 quintile monotonicity, long-short Q5–Q1 Sharpe after turnover costs, and local LM Studio IC verdicts.
+            </p>
+            <div class="tag-row"><span class="tag">Rank IC / ICIR</span><span class="tag">Alpha Decay</span><span class="tag">Q5-Q1 Sharpe</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-quant-alpha-factor-auditor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 4 #1: Backtest Overfitting & PBO Auditor -->
         <div class="project-card featured" data-category="quant">
