@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (103)" data-cn="全部项目 (103)" data-fr="Tous les Projets (103)">All Projects (103)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (109)" data-cn="全部项目 (109)" data-fr="Tous les Projets (109)">All Projects (109)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 9 #1: Treasury Futures CTD & Basis Engine -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Rates Desk · Bond Futures CTD &amp; LM Studio" data-cn="利率交易台 · 国债期货 CTD 基差 + LM Studio" data-fr="Taux d'Intérêt · Contrats à Terme CTD &amp; LM Studio">Rates Desk · Bond Futures CTD &amp; LM Studio</span>
+            <h3 data-en="Treasury Futures Conversion Factor, CTD &amp; Implied Repo Engine" data-cn="国债期货转换因子、最便宜可交割券（CTD）与隐含回购基差引擎" data-fr="Moteur de Base &amp; Obligation la Moins Chère à Livrer (CTD)">Treasury Futures Conversion Factor, CTD &amp; Implied Repo Engine</h3>
+            <p data-en="Computes CME 6% Conversion Factors, ranks deliverable baskets by Implied Repo Rate (CTD), quantifies Gross/Net Basis (BNOC), Futures DV01 &amp; hedge ratios, with warm SVG and local LM Studio desk memos."
+               data-cn="实现 CME 6% 名义票息转换因子、按隐含回购利率筛选 CTD、测算总基差/净基差（BNOC）与期货 DV01 对冲比率，内置暖色调 SVG 图表与本地 LM Studio 利率简报。"
+               data-fr="Calcule les facteurs de conversion CME 6%, classe le panier CTD par taux repo implicite, base nette (BNOC) et DV01 avec mémo LM Studio.">
+               Computes CME 6% Conversion Factors, ranks deliverable baskets by Implied Repo Rate (CTD), quantifies Gross/Net Basis (BNOC), Futures DV01 &amp; hedge ratios, with warm SVG and local LM Studio desk memos.
+            </p>
+            <div class="tag-row"><span class="tag">CTD Basis</span><span class="tag">Implied Repo</span><span class="tag">DV01 Hedge</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/treasury-futures-ctd-basis-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 9 #2: Interest Rate Cap, Floor & Swaption Pricer -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Rates Volatility · Caps, Floors &amp; Swaptions" data-cn="利率波动率 · 利率上下限与互换期权 + LM Studio" data-fr="Volatilité Taux · Caps, Floors &amp; Swaptions">Rates Volatility · Caps, Floors &amp; Swaptions</span>
+            <h3 data-en="Interest Rate Cap, Floor &amp; European Swaption Pricer (Black-76 &amp; Bachelier)" data-cn="利率上限/下限（Cap/Floor）与欧式互换期权（Swaption）双模型引擎" data-fr="Valorisation Caps, Floors &amp; Swaptions (Black-76 &amp; Bachelier)">Interest Rate Cap, Floor &amp; European Swaption Pricer (Black-76 &amp; Bachelier)</h3>
+            <p data-en="Prices Caps, Floors, and European Payer/Receiver Swaptions under both Black-76 lognormal and negative-rate-safe Bachelier normal models with parity verification, caplet strips, and local LM Studio briefs."
+               data-cn="同时支持 Black-76 对数正态与负利率安全 Bachelier 正态模型，精准定价利率 Cap/Floor 与欧式互换期权、校验平价关系并生成本地 LM Studio 对冲简报。"
+               data-fr="Valorise Caps, Floors et Swaptions européens en modèles Black-76 et Bachelier normal (taux négatifs) avec parités et note LM Studio.">
+               Prices Caps, Floors, and European Payer/Receiver Swaptions under both Black-76 lognormal and negative-rate-safe Bachelier normal models with parity verification, caplet strips, and local LM Studio briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Black-76</span><span class="tag">Bachelier</span><span class="tag">Swaptions</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/interest-rate-cap-floor-swaption-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 9 #3: P&C Actuarial Rate-Level Indication Engine -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="CAS Exam 5 · P&amp;C Rate Filing &amp; LM Studio" data-cn="北美非寿险精算 · 费率指示与监管报备 + LM Studio" data-fr="Actuariat IARD · Indication Tarifaire &amp; LM Studio">CAS Exam 5 · P&amp;C Rate Filing &amp; LM Studio</span>
+            <h3 data-en="P&amp;C Actuarial Rate-Level Indication Engine (Parallelogram &amp; PLR)" data-cn="非寿险精算费率水平指示引擎（平行四边形现行费率法与信度加权）" data-fr="Moteur d'Indication Tarifaire IARD (Méthode du Parallélogramme)">P&amp;C Actuarial Rate-Level Indication Engine (Parallelogram &amp; PLR)</h3>
+            <p data-en="Implements CAS Exam 5 Parallelogram on-leveling, LDF/ULAE development, loss &amp; premium trending, Permissible Loss Ratio (PLR), square-root credibility weighting, and local LM Studio filing memos."
+               data-cn="完整实现 CAS Exam 5 平行四边形法现行费率调整、赔款进展与趋势预测、允许赔付率（PLR）、平方根信度加权展板与本地 LM Studio 监管报备备忘录。"
+               data-fr="Implémente le parallélogramme de mise à niveau, facteurs de développement, tendance, PLR et crédibilité avec mémo réglementaire LM Studio.">
+               Implements CAS Exam 5 Parallelogram on-leveling, LDF/ULAE development, loss &amp; premium trending, Permissible Loss Ratio (PLR), square-root credibility weighting, and local LM Studio filing memos.
+            </p>
+            <div class="tag-row"><span class="tag">CAS Exam 5</span><span class="tag">Parallelogram</span><span class="tag">Credibility</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-pc-rate-indication-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 9 #4: Canadian Couples Pension Splitting Optimizer -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Retirement · Form T1032 &amp; LM Studio" data-cn="加拿大退休税务 · 夫妻养老金拆分优化 + LM Studio" data-fr="Retraite Canada · Fractionnement T1032 &amp; LM Studio">Canadian Retirement · Form T1032 &amp; LM Studio</span>
+            <h3 data-en="Canadian Couples Pension Splitting Optimizer (CRA Form T1032)" data-cn="加拿大夫妻养老金收入拆分与 OAS 回收税优化器（CRA Form T1032）" data-fr="Optimiseur de Fractionnement de Pension (ARC T1032)">Canadian Couples Pension Splitting Optimizer (CRA Form T1032)</h3>
+            <p data-en="Sweeps 0%–50% CRA Form T1032 pension splitting across Ontario progressive brackets, surtax, OAS 15% recovery tax, and dual $2,000 pension credits to maximize net household retirement income with LM Studio."
+               data-cn="全局搜索 0%–50% 养老金拆分比例，统筹联邦/安省税阶、安省附加税、双份 2,000 加元抵税额与 OAS 15% 回收税，最大化家庭税后净收入并接入本地 LM Studio。"
+               data-fr="Optimise le fractionnement de pension (0–50%) pour minimiser l'impôt fédéral/Ontario et la récupération SV de 15% avec note LM Studio.">
+               Sweeps 0%–50% CRA Form T1032 pension splitting across Ontario progressive brackets, surtax, OAS 15% recovery tax, and dual $2,000 pension credits to maximize net household retirement income with LM Studio.
+            </p>
+            <div class="tag-row"><span class="tag">Form T1032</span><span class="tag">OAS Clawback</span><span class="tag">Ontario Tax</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-couples-pension-splitting-optimizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 9 #5: Canadian Mortgage Renewal & IRD Penalty Lab -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Housing · Renewal Shock &amp; Big-6 IRD" data-cn="加拿大房贷 · 续约月供冲击与六大行 IRD 罚金" data-fr="Hypothèque Canada · Renouvellement &amp; Pénalité DTE">Canadian Housing · Renewal Shock &amp; Big-6 IRD</span>
+            <h3 data-en="Canadian Mortgage Renewal Payment-Shock &amp; IRD Penalty Lab" data-cn="加拿大房贷续约月供冲击与六大行挂牌利率 IRD 违约罚金实验室" data-fr="Laboratoire de Renouvellement Hypothécaire &amp; Pénalité DTE">Canadian Mortgage Renewal Payment-Shock &amp; IRD Penalty Lab</h3>
+            <p data-en="Models Canada's statutory semi-annual mortgage compounding, exposing Big-6 bank Posted-Rate IRD penalties vs. monoline Fair IRD and 3-month interest while quantifying 2026 renewal payment shock."
+               data-cn="采用加拿大法定半年复利公式，拆解六大行挂牌利率 IRD 陷阱、中小机构公平 IRD 与 3 个月利息罚金差异，量化转贷净省息与 2026 续约月供增幅。"
+               data-fr="Modélise la capitalisation semi-annuelle canadienne, compare les pénalités DTE affichées vs équitables et mesure le choc de renouvellement.">
+               Models Canada's statutory semi-annual mortgage compounding, exposing Big-6 bank Posted-Rate IRD penalties vs. monoline Fair IRD and 3-month interest while quantifying 2026 renewal payment shock.
+            </p>
+            <div class="tag-row"><span class="tag">Big-6 IRD</span><span class="tag">Semi-Annual</span><span class="tag">Renewal Shock</span><span class="tag">Canada</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-mortgage-renewal-ird-penalty-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 9 #6: Property Catastrophe OEP & AEP Exceedance Engine -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Catastrophe Modeling · OEP / AEP &amp; Cat-XoL" data-cn="巨灾精算建模 · OEP/AEP 超越曲线与超赔再保" data-fr="Modélisation Catastrophe · Courbes OEP / AEP">Catastrophe Modeling · OEP / AEP &amp; Cat-XoL</span>
+            <h3 data-en="Property Catastrophe OEP &amp; AEP Exceedance Curve Engine" data-cn="财产巨灾精算 OEP/AEP 超越概率曲线与巨灾超赔再保险引擎" data-fr="Moteur de Courbes de Dépassement Catastrophe (OEP / AEP)">Property Catastrophe OEP &amp; AEP Exceedance Curve Engine</h3>
+            <p data-en="Simulates multi-peril Poisson-Lomax Year Loss Tables (YLT) to compute Gross vs. Net OEP/AEP return-period PMLs (1-in-5 to 1-in-250Y), AAL, 100Y TVaR, and Cat-XoL reinsurance relief."
+               data-cn="通过多灾种泊松-帕累托年度损失表（YLT）模拟，输出 5 年至 250 年一遇单次/年度超越概率曲线（OEP/AEP）、年均期望损失 AAL、TVaR 与超赔再保缓释率。"
+               data-fr="Simule des tables de pertes annuelles (YLT) multi-périls pour calculer courbes OEP/AEP (1-en-5 à 1-en-250 ans), AAL, TVaR et Cat-XoL.">
+               Simulates multi-peril Poisson-Lomax Year Loss Tables (YLT) to compute Gross vs. Net OEP/AEP return-period PMLs (1-in-5 to 1-in-250Y), AAL, 100Y TVaR, and Cat-XoL reinsurance relief.
+            </p>
+            <div class="tag-row"><span class="tag">OEP / AEP</span><span class="tag">YLT Cat Model</span><span class="tag">Cat-XoL</span><span class="tag">Actuarial</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-catastrophe-loss-curve-ep-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 8 #1: Autocallable Phoenix Note Pricer -->
         <div class="project-card featured" data-category="quant">
