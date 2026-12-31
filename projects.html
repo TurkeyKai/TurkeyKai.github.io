@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (109)" data-cn="全部项目 (109)" data-fr="Tous les Projets (109)">All Projects (109)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (115)" data-cn="全部项目 (115)" data-fr="Tous les Projets (115)">All Projects (115)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 10 #1: FX Options Vanna-Volga Smile Engine -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="FX Derivatives · Vanna-Volga &amp; LM Studio" data-cn="外汇衍生品 · Vanna-Volga 波动率微笑 + LM Studio" data-fr="Dérivés FX · Sourire Vanna-Volga &amp; LM Studio">FX Derivatives · Vanna-Volga &amp; LM Studio</span>
+            <h3 data-en="FX Options Garman-Kohlhagen &amp; Vanna-Volga Smile Engine" data-cn="外汇期权 Garman-Kohlhagen 与 Vanna-Volga 波动率微笑引擎" data-fr="Moteur d'Options FX Garman-Kohlhagen &amp; Vanna-Volga">FX Options Garman-Kohlhagen &amp; Vanna-Volga Smile Engine</h3>
+            <p data-en="Converts interbank ATM, 25D Risk Reversal, and 25D Butterfly quotes into exact strike-space Vanna-Volga FX smiles with Garman-Kohlhagen Vanna/Volga Greeks, warm SVG charts, and local LM Studio desk briefs."
+               data-cn="将银行间标准 ATM、25D 风险逆转与蝶式价差报价转化为精确 Vanna-Volga 外汇波动率微笑，计算 Vanna/Volga 希腊字母并接入本地 LM Studio 外汇交易台简报。"
+               data-fr="Convertit les cotations ATM, Risk Reversal 25D et Butterfly 25D en sourire Vanna-Volga avec grecques Garman-Kohlhagen et mémo LM Studio.">
+               Converts interbank ATM, 25D Risk Reversal, and 25D Butterfly quotes into exact strike-space Vanna-Volga FX smiles with Garman-Kohlhagen Vanna/Volga Greeks, warm SVG charts, and local LM Studio desk briefs.
+            </p>
+            <div class="tag-row"><span class="tag">FX Options</span><span class="tag">Vanna-Volga</span><span class="tag">25D RR / BF</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/fx-options-vanna-volga-smile-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 10 #2: OSFI LICAT Life Capital Ratio Engine -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Canadian Solvency · OSFI LICAT &amp; LM Studio" data-cn="加拿大寿险监管 · OSFI LICAT 资本充足率 + LM Studio" data-fr="Solvabilité Canada · TSAV / LICAT OSFI &amp; LM Studio">Canadian Solvency · OSFI LICAT &amp; LM Studio</span>
+            <h3 data-en="Canadian OSFI LICAT Life Insurance Capital Adequacy Engine" data-cn="加拿大 OSFI LICAT 寿险偿付能力充足率与资本缓冲引擎" data-fr="Moteur de Ratio de Capital LICAT (OSFI Canada)">Canadian OSFI LICAT Life Insurance Capital Adequacy Engine</h3>
+            <p data-en="Models Canada's OSFI LICAT Base Solvency Buffer across Credit, Market, Insurance (mortality-longevity natural hedge) &amp; Operational risks, computing Core/Total Ratios and local LM Studio FCIA board memos."
+               data-cn="完整构建加拿大 OSFI LICAT 基础偿付能力缓冲（含死亡率与长寿风险负相关对冲），输出核心充足率与综合充足率，并支持本地 LM Studio 总精算师董事会简报。"
+               data-fr="Modélise le coussin de solvabilité OSFI LICAT (crédit, marché, assurance, opérationnel), ratios de base/total et note actuarielle LM Studio.">
+               Models Canada's OSFI LICAT Base Solvency Buffer across Credit, Market, Insurance (mortality-longevity natural hedge) &amp; Operational risks, computing Core/Total Ratios and local LM Studio FCIA board memos.
+            </p>
+            <div class="tag-row"><span class="tag">OSFI LICAT</span><span class="tag">Core / Total Ratio</span><span class="tag">Diversification</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/osfi-licat-life-capital-ratio-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 10 #3: Canadian Rental Property & CCA Cashflow Lab -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Real Estate · Form T776 &amp; LM Studio" data-cn="加拿大房产税务 · Form T776 现金流与 CCA 折旧回补" data-fr="Immobilier Canada · Formulaire T776 &amp; DPA">Canadian Real Estate · Form T776 &amp; LM Studio</span>
+            <h3 data-en="Canadian Rental Property Cash Flow &amp; Class 1 CCA Recapture Lab" data-cn="加拿大出租房现金流、CRA Form T776 与 4% CCA 折旧回补模拟器" data-fr="Simulateur Immobilier Locatif Canada (T776 &amp; Récupération DPA)">Canadian Rental Property Cash Flow &amp; Class 1 CCA Recapture Lab</h3>
+            <p data-en="Simulates Canadian rental cash flow, deductible mortgage interest vs. principal, CRA Class 1 (4%) CCA Half-Year Rule, and 100% CCA recapture tax at sale with warm SVG charts and local LM Studio CPA memos."
+               data-cn="精准区分可抵税房贷利息与不可抵税本金，模拟 Class 1（4%）房屋折旧半年规则与售房 100% 折旧回补税陷阱，并接入本地 LM Studio 加拿大税务顾问。"
+               data-fr="Simule flux locatifs, intérêts déductibles T776, DPA catégorie 1 (4%) et récupération fiscale à la vente avec conseiller LM Studio.">
+               Simulates Canadian rental cash flow, deductible mortgage interest vs. principal, CRA Class 1 (4%) CCA Half-Year Rule, and 100% CCA recapture tax at sale with warm SVG charts and local LM Studio CPA memos.
+            </p>
+            <div class="tag-row"><span class="tag">CRA T776</span><span class="tag">Class 1 CCA</span><span class="tag">Recapture Tax</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-rental-property-cca-cashflow-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 10 #4: Inflation Swap (ZCIIS) & Breakeven Curve Pricer -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Macro Rates · ZCIIS Inflation &amp; LM Studio" data-cn="宏观利率 · 零息通胀互换与实际收益率 + LM Studio" data-fr="Taux Macro · Swaps d'Inflation ZCIIS &amp; LM Studio">Macro Rates · ZCIIS Inflation &amp; LM Studio</span>
+            <h3 data-en="Zero-Coupon Inflation Swap (ZCIIS) &amp; TIPS Real Yield Engine" data-cn="零息通胀互换（ZCIIS）、TIPS 实际利率曲线与 IE01 引擎" data-fr="Moteur de Swap d'Inflation Zéro-Coupon (ZCIIS) &amp; Taux Réels">Zero-Coupon Inflation Swap (ZCIIS) &amp; TIPS Real Yield Engine</h3>
+            <p data-en="Prices Zero-Coupon Inflation Swaps (NPV &amp; IE01), decomposes nominal sovereign yields into exact Fisher real yields and breakeven CPI curves, and generates local LM Studio macro inflation desk briefs."
+               data-cn="通过精确费雪方程将名义国债曲线拆解为隐含实际利率与盈亏平衡通胀曲线，定价 10Y 零息通胀互换及 IE01 敏感度，并支持本地 LM Studio 宏观简报。"
+               data-fr="Valorise les swaps d'inflation ZCIIS (VAN, IE01), extrait les taux réels de Fisher et la courbe CPI avec note macro LM Studio.">
+               Prices Zero-Coupon Inflation Swaps (NPV &amp; IE01), decomposes nominal sovereign yields into exact Fisher real yields and breakeven CPI curves, and generates local LM Studio macro inflation desk briefs.
+            </p>
+            <div class="tag-row"><span class="tag">ZCIIS</span><span class="tag">TIPS Real Yield</span><span class="tag">IE01</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/inflation-swap-breakeven-zciis-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 10 #5: Actuarial Disability Multi-State Markov Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="SOA ALTAM / ACT348 · 3-State Markov Model" data-cn="北美精算 ALTAM · 三状态失能马尔可夫模型" data-fr="Actuariat Vie · Chaîne de Markov Invalidité">SOA ALTAM / ACT348 · 3-State Markov Model</span>
+            <h3 data-en="3-State Illness-Death Disability &amp; LTC Markov Actuarial Lab" data-cn="健康-失能-死亡三状态马尔可夫失能险与长期护理精算实验室" data-fr="Laboratoire Actuariel Markov à 3 États (Invalidité &amp; Dépendance)">3-State Illness-Death Disability &amp; LTC Markov Actuarial Lab</h3>
+            <p data-en="Implements the SOA ALTAM Healthy ↔ Disabled → Dead Markov chain with recovery transitions, built-in Waiver-of-Premium net level pricing, backward state-dependent prospective reserves, and warm SVG curves."
+               data-cn="实现 SOA ALTAM / ACT348 健康-失能-死亡三状态马尔可夫链（含康复转移），精确求解失能保费豁免净保费、状态依赖前瞻准备金并绘制概率轨迹图。"
+               data-fr="Implémente la chaîne de Markov Sain ↔ Invalide → Décédé (SOA ALTAM) avec exonération de primes et réserves prospectives.">
+               Implements the SOA ALTAM Healthy ↔ Disabled → Dead Markov chain with recovery transitions, built-in Waiver-of-Premium net level pricing, backward state-dependent prospective reserves, and warm SVG curves.
+            </p>
+            <div class="tag-row"><span class="tag">SOA ALTAM</span><span class="tag">Markov Chain</span><span class="tag">Disability / LTC</span><span class="tag">Reserves</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-disability-multistate-markov-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 10 #6: Structured Credit CDO Tranche Copula Pricer -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Structured Credit · Synthetic CDO Copula" data-cn="结构化信用 · 合成 CDO 高斯 Copula 分层定价" data-fr="Crédit Structuré · Tranches CDO &amp; Copule Gaussienne">Structured Credit · Synthetic CDO Copula</span>
+            <h3 data-en="One-Factor Gaussian Copula Synthetic CDO Tranche Pricer" data-cn="单因子高斯 Copula 合成 CDO 分层定价与相关性敏感度引擎" data-fr="Valorisation de Tranches CDO Synthétiques (Copule Gaussienne)">One-Factor Gaussian Copula Synthetic CDO Tranche Pricer</h3>
+            <p data-en="Values CDX IG synthetic CDO tranches (0–3% Equity through 15–100% Super-Senior) using exact binomial integration over the systematic factor, demonstrating opposite Equity vs. Senior correlation sensitivity."
+               data-cn="基于单因子高斯 Copula 与精确二项分布为股本层（0–3%）至超优先层（15–100%）定价，直观验证组合预期损失守恒与股本层/优先层截然相反的相关性风险。"
+               data-fr="Valorise les tranches CDO (Equity 0–3% à Super-Senior 15–100%) par copule gaussienne exacte et sensibilité à la corrélation.">
+               Values CDX IG synthetic CDO tranches (0–3% Equity through 15–100% Super-Senior) using exact binomial integration over the systematic factor, demonstrating opposite Equity vs. Senior correlation sensitivity.
+            </p>
+            <div class="tag-row"><span class="tag">Synthetic CDO</span><span class="tag">Gaussian Copula</span><span class="tag">Base Correlation</span><span class="tag">Credit</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/structured-credit-cdo-tranche-copula-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 9 #1: Treasury Futures CTD & Basis Engine -->
         <div class="project-card featured" data-category="quant">
