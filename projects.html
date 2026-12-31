@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (115)" data-cn="全部项目 (115)" data-fr="Tous les Projets (115)">All Projects (115)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (121)" data-cn="全部项目 (121)" data-fr="Tous les Projets (121)">All Projects (121)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 11 #1: Variance Swap & CBOE VIX Replication Engine -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Volatility Derivatives · Carr-Madan &amp; LM Studio" data-cn="波动率衍生品 · 方差互换与 VIX 复制 + LM Studio" data-fr="Volatilité · Swap de Variance &amp; VIX">Volatility Derivatives · Carr-Madan &amp; LM Studio</span>
+            <h3 data-en="Carr-Madan Variance Swap &amp; CBOE VIX Static Replication Engine" data-cn="Carr-Madan 无模型方差互换与 CBOE VIX 期权链静态复制引擎" data-fr="Réplication Statique de Swap de Variance &amp; VIX (Carr-Madan)">Carr-Madan Variance Swap &amp; CBOE VIX Static Replication Engine</h3>
+            <p data-en="Integrates 1/K²-weighted OTM put and call strips to replicate model-free VIX fair volatility strikes, skew-convexity spreads, and convex variance swap payoffs with warm SVG and local LM Studio desk briefs."
+               data-cn="按 1/K² 权重对虚值看跌/看涨期权链积分，精确计算无模型 VIX 公允波动率、偏度凸性溢价与非线性方差互换损益，并接入本地 LM Studio 交易台简报。"
+               data-fr="Intègre les options OTM pondérées en 1/K² pour répliquer le VIX sans modèle, l'écart de convexité et le payoff convexe avec LM Studio.">
+               Integrates 1/K²-weighted OTM put and call strips to replicate model-free VIX fair volatility strikes, skew-convexity spreads, and convex variance swap payoffs with warm SVG and local LM Studio desk briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Variance Swap</span><span class="tag">CBOE VIX</span><span class="tag">1/K² Strip</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/variance-swap-vix-replication-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 11 #2: Commodity Futures Roll Yield & Convenience Yield Lab -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Commodities CTA · Roll Yield &amp; LM Studio" data-cn="大宗商品 CTA · 期限结构展期收益 + LM Studio" data-fr="Matières Premières · Courbe &amp; Roll Yield">Commodities CTA · Roll Yield &amp; LM Studio</span>
+            <h3 data-en="Commodity Futures Term Structure, Roll Yield &amp; Carry Lab" data-cn="大宗商品期货期限结构、展期收益（贴水/升水）与便利收益率实验室" data-fr="Structure à Terme Matières Premières &amp; Rendement de Roulement">Commodity Futures Term Structure, Roll Yield &amp; Carry Lab</h3>
+            <p data-en="Computes annualized contango/backwardation log roll yield, Theory-of-Storage implied convenience yield, and cross-commodity long/short carry rankings across WTI, Copper, Gold &amp; NatGas with LM Studio."
+               data-cn="测算原油、铜、黄金与天然气的近远月贴水/升水展期收益、仓储理论隐含便利收益率与跨品种多空 Carry 排序，并生成本地 LM Studio CTA 简报。"
+               data-fr="Calcule roll yield (déport/report), rendement de convenance implicite et classement carry multi-matières premières avec LM Studio.">
+               Computes annualized contango/backwardation log roll yield, Theory-of-Storage implied convenience yield, and cross-commodity long/short carry rankings across WTI, Copper, Gold &amp; NatGas with LM Studio.
+            </p>
+            <div class="tag-row"><span class="tag">Roll Yield</span><span class="tag">Convenience Yield</span><span class="tag">CTA Carry</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/commodity-futures-roll-yield-curve-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 11 #3: Canadian ETF Foreign Withholding Tax Optimizer -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian ETFs · Treaty FWT &amp; LM Studio" data-cn="加拿大跨境 ETF · 15% 预扣税与资产摆放优化" data-fr="FNB Canada · Retenue Étrangère &amp; Emplacement">Canadian ETFs · Treaty FWT &amp; LM Studio</span>
+            <h3 data-en="Canadian Cross-Border ETF Foreign Withholding Tax Optimizer" data-cn="加拿大跨境 ETF 股息预扣税（RRSP vs TFSA）与资产摆放优化器" data-fr="Optimiseur de Retenue d'Impôt Étranger FNB (Canada-US)">Canadian Cross-Border ETF Foreign Withholding Tax Optimizer</h3>
+            <p data-en="Quantifies Level-1 (15% IRS) and Level-2 wrapper withholding tax drag across RRSP, TFSA, FHSA &amp; Non-Registered accounts, Norbert's Gambit FX savings, 25Y wealth recovery, and local LM Studio advice."
+               data-cn="基于加美税收协定第 18 条精确测算一级/二级不可退回股息预扣税损耗、Norbert's Gambit 换汇省费与 25 年复利节税收益，并支持本地 LM Studio 顾问。"
+               data-fr="Chiffre la retenue fiscale de niveau 1/2 (REER, CELI, CELIAPP, non enregistré), l'économie Norbert's Gambit et le gain sur 25 ans avec LM Studio.">
+               Quantifies Level-1 (15% IRS) and Level-2 wrapper withholding tax drag across RRSP, TFSA, FHSA &amp; Non-Registered accounts, Norbert's Gambit FX savings, 25Y wealth recovery, and local LM Studio advice.
+            </p>
+            <div class="tag-row"><span class="tag">Article XVIII</span><span class="tag">RRSP vs TFSA</span><span class="tag">Norbert's Gambit</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-etf-foreign-withholding-tax-optimizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 11 #4: Cyber Insurance Systemic Risk Pricing Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="InsurTech Actuarial · Cyber PML &amp; LM Studio" data-cn="保险科技精算 · 网络险系统性累积与核保 + LM Studio" data-fr="Actuariat Cyber · Accumulation Cloud &amp; LM Studio">InsurTech Actuarial · Cyber PML &amp; LM Studio</span>
+            <h3 data-en="Cyber Insurance Actuarial Pricing &amp; Systemic Cloud Accumulation Lab" data-cn="网络安全保险精算定价与云服务系统性累积 PML 实验室" data-fr="Tarification Actuarielle Cyber &amp; Risque Systémique Cloud">Cyber Insurance Actuarial Pricing &amp; Systemic Cloud Accumulation Lab</h3>
+            <p data-en="Separates attritional ransomware claims from correlated cloud/EDR outage contagion, computing 1-in-100Y/250Y cyber PML, Cost-of-Capital technical premiums, cloud sublimit relief, and LM Studio UW memos."
+               data-cn="拆分常规勒索赔款与共享云/EDR 供应链系统性宕机传染事件，量化 250 年一遇 PML、资本成本技术费率与分项限额缓释效果，并接入本地 LM Studio。"
+               data-fr="Sépare sinistres ransomwares attritionnels et contagion cloud systémique : PML 1-en-250 ans, prime technique et sous-limites avec LM Studio.">
+               Separates attritional ransomware claims from correlated cloud/EDR outage contagion, computing 1-in-100Y/250Y cyber PML, Cost-of-Capital technical premiums, cloud sublimit relief, and LM Studio UW memos.
+            </p>
+            <div class="tag-row"><span class="tag">Cyber Risk</span><span class="tag">Systemic PML</span><span class="tag">Sublimits</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/cyber-insurance-systemic-risk-pricing-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 11 #5: Pension Longevity Swap Hedge Pricer -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Pension Risk Transfer · Longevity Swap" data-cn="养老金风险转移 · 长寿互换定价与对冲" data-fr="Transfert de Risque · Swap de Longévité">Pension Risk Transfer · Longevity Swap</span>
+            <h3 data-en="Defined Benefit Pension Longevity Swap Pricer" data-cn="固定收益养老金（DB）长寿互换定价与长寿冲击对冲引擎" data-fr="Valorisation de Swap de Longévité pour Régimes de Retraite">Defined Benefit Pension Longevity Swap Pricer</h3>
+            <p data-en="Prices DB pension Fixed vs. Floating survivor cash-flow legs under baseline vs. accelerated mortality-improvement shocks, quantifying longevity swap MTM gains and hedge effectiveness with warm SVG."
+               data-cn="对比约定固定端与实际存活浮动端现金流，量化死亡率改善加速冲击下的长寿互换盯市盈亏（MTM）与对冲有效性，并输出暖色调 SVG 现金流曲线。"
+               data-fr="Valorise les jambes fixe et variable d'un swap de longévité face aux chocs d'amélioration de mortalité et mesure l'efficacité de couverture.">
+               Prices DB pension Fixed vs. Floating survivor cash-flow legs under baseline vs. accelerated mortality-improvement shocks, quantifying longevity swap MTM gains and hedge effectiveness with warm SVG.
+            </p>
+            <div class="tag-row"><span class="tag">Longevity Swap</span><span class="tag">DB Pension</span><span class="tag">PRT Hedge</span><span class="tag">Actuarial</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/pension-longevity-swap-hedge-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 11 #6: Canadian OSAP Student Loan Repayment Lab -->
+        <div class="project-card" data-category="uoft">
+            <span class="project-cat-tag" data-en="UofT / Ontario Students · OSAP &amp; 0% Federal" data-cn="安省 / UofT 学生理财 · OSAP 拆分还款与抵税" data-fr="Étudiants Ontario · Prêt RAFEO / OSAP 0%">UofT / Ontario Students · OSAP &amp; 0% Federal</span>
+            <h3 data-en="Ontario OSAP &amp; Federal 0% Student Loan Repayment Optimizer" data-cn="安省 OSAP 与联邦永久 0% 助学贷款定向还款及 TFSA 套利实验室" data-fr="Optimiseur de Remboursement Prêt Étudiant OSAP &amp; Fédéral 0%">Ontario OSAP &amp; Federal 0% Student Loan Repayment Optimizer</h3>
+            <p data-en="Splits Canada's permanently 0% Federal student loan from Ontario's Prime+1% portion, models the 20.05% student loan interest tax credit, and compares targeted Ontario-only lump sums vs. TFSA investing."
+               data-cn="拆分永久 0% 利率的联邦部分与 Prime+1% 安省部分，精准计入 20.05% 利息抵税额，量化 NSLSC 定向清偿安省部分 vs TFSA 投资套利收益。"
+               data-fr="Sépare la part fédérale à 0% et provinciale Ontario (Préf.+1%), intègre le crédit d'impôt de 20,05% et compare remboursement ciblé vs CELI.">
+               Splits Canada's permanently 0% Federal student loan from Ontario's Prime+1% portion, models the 20.05% student loan interest tax credit, and compares targeted Ontario-only lump sums vs. TFSA investing.
+            </p>
+            <div class="tag-row"><span class="tag">OSAP / NSLSC</span><span class="tag">0% Federal</span><span class="tag">Tax Credit</span><span class="tag">UofT</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-osap-student-loan-repayment-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 10 #1: FX Options Vanna-Volga Smile Engine -->
         <div class="project-card featured" data-category="quant">
