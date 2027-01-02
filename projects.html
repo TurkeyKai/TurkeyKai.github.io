@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (152)" data-cn="全部项目 (152)" data-fr="Tous les Projets (152)">All Projects (152)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (157)" data-cn="全部项目 (157)" data-fr="Tous les Projets (157)">All Projects (157)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,81 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 18 #1: Equal Risk Contribution Budgeter -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Portfolio Optimization · ERC Risk Budgeting + LM Studio" data-cn="组合优化 · 等风险贡献（ERC）+ LM Studio" data-fr="Portefeuille · Parité de Risque ERC + LM Studio">Portfolio Optimization · ERC Risk Budgeting + LM Studio</span>
+            <h3 data-en="Equal Risk Contribution (ERC) &amp; Risk-Budgeting Optimizer" data-cn="纯 Python 等风险贡献（ERC）与自定义风险预算组合优化器" data-fr="Optimiseur Parité de Risque (ERC) &amp; Budget de Risque">Equal Risk Contribution (ERC) &amp; Risk-Budgeting Optimizer</h3>
+            <p data-en="Converges marginal asset risk contributions to equal or custom target budgets across SPY/TLT/GLD/HYG in pure Python with local LM Studio IC memos."
+               data-cn="零依赖纯 Python 求解各资产边际风险贡献相等或自定义风险预算的最优权重，并接入本地 LM Studio 投委会简报。"
+               data-fr="Aligne les contributions marginales au risque sur les budgets cibles en pur Python avec mémo CI LM Studio.">
+               Converges marginal asset risk contributions to equal or custom target budgets across SPY/TLT/GLD/HYG in pure Python with local LM Studio IC memos.
+            </p>
+            <div class="tag-row"><span class="tag">Risk Parity</span><span class="tag">ERC</span><span class="tag">Allocation</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-equal-risk-contribution-budgeter" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 18 #2: Lapse-Supported Term-to-100 Life Pricing Lab -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Life Actuarial · Lapse-Supported Pricing + LM Studio" data-cn="寿险精算 · 退保支撑型定价敏感度 + LM Studio" data-fr="Actuariat Vie · Tarification &amp; Rachats + LM Studio">Life Actuarial · Lapse-Supported Pricing + LM Studio</span>
+            <h3 data-en="Lapse-Supported Level Term-to-100 Life Pricing Sensitivity Lab" data-cn="退保支撑型（Lapse-Supported）Term-to-100 寿险定价敏感度实验室" data-fr="Sensibilité aux Rachats Assurance Vie (Term-to-100)">Lapse-Supported Level Term-to-100 Life Pricing Sensitivity Lab</h3>
+            <p data-en="Quantifies how voluntary lapse assumptions discount level Term-to-100 life premiums and exposes persistency-shock reserve strain, with local LM Studio memos."
+               data-cn="量化退保率假设对平准定期/终身寿险费率的折扣影响及低退保情景下的准备金压力，支持本地 LM Studio 简报。"
+               data-fr="Quantifie l'impact des rachats sur la prime nivelée Term-to-100 et le risque de persistance avec mémo LM Studio.">
+               Quantifies how voluntary lapse assumptions discount level Term-to-100 life premiums and exposes persistency-shock reserve strain, with local LM Studio memos.
+            </p>
+            <div class="tag-row"><span class="tag">Term-to-100</span><span class="tag">Lapse Risk</span><span class="tag">Life Pricing</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-term-life-lapse-supported-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 18 #3: Canadian CCB Clawback & RRSP EMTR Optimizer -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Tax · CCB Clawback &amp; RRSP EMTR + LM Studio" data-cn="加拿大税务 · CCB 牛奶金退坡与 EMTR + LM Studio" data-fr="Fiscalité CA · ACE &amp; TEMI REER + LM Studio">Canadian Tax · CCB Clawback &amp; RRSP EMTR + LM Studio</span>
+            <h3 data-en="Canadian CCB Clawback &amp; RRSP True EMTR Optimizer" data-cn="加拿大牛奶金（CCB）退坡恢复与 RRSP 真实边际税率（EMTR）优化器" data-fr="Optimiseur Allocation Canadienne pour Enfants (ACE) &amp; REER">Canadian CCB Clawback &amp; RRSP True EMTR Optimizer</h3>
+            <p data-en="Calculates how RRSP deductions reduce Adjusted Family Net Income (AFNI) to recover tax-free Canada Child Benefit (CCB) and elevate true EMTR + LM Studio."
+               data-cn="精确计算 RRSP 抵扣降低家庭净收入后额外恢复的免税牛奶金（CCB）收益及真实有效边际税率，接入本地 LM Studio。"
+               data-fr="Calcule la récupération d'ACE libre d'impôt via cotisation REER et le TEMI réel avec mémo CFP LM Studio.">
+               Calculates how RRSP deductions reduce Adjusted Family Net Income (AFNI) to recover tax-free Canada Child Benefit (CCB) and elevate true EMTR + LM Studio.
+            </p>
+            <div class="tag-row"><span class="tag">CCB Clawback</span><span class="tag">RRSP EMTR</span><span class="tag">Family Tax</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-ccb-childcare-metr-optimizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 18 #4: Combinatorial Purged Cross-Validation (CPCV) Auditor -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Backtest Integrity · CPCV &amp; Embargo Gaps" data-cn="回测审计 · 组合清洗交叉验证（CPCV）" data-fr="Audit Backtest · Validation Croisée Purgée CPCV">Backtest Integrity · CPCV &amp; Embargo Gaps</span>
+            <h3 data-en="Combinatorial Purged Cross-Validation (CPCV) Backtest Auditor" data-cn="组合清洗交叉验证（CPCV）与隔离窗口防过拟合审计器" data-fr="Auditeur de Surapprentissage CPCV">Combinatorial Purged Cross-Validation (CPCV) Backtest Auditor</h3>
+            <p data-en="Runs combinatorial purged cross-validation with embargo gaps to measure out-of-sample Sharpe distributions and overfitting probability with warm SVG histograms."
+               data-cn="执行带隔离窗口（Embargo）的组合清洗交叉验证，评估样本外夏普比率分布与过拟合概率并输出暖色调 SVG 直方图。"
+               data-fr="Exécute une validation croisée purgée combinatoire avec embargo pour mesurer la distribution de Sharpe hors échantillon.">
+               Runs combinatorial purged cross-validation with embargo gaps to measure out-of-sample Sharpe distributions and overfitting probability with warm SVG histograms.
+            </p>
+            <div class="tag-row"><span class="tag">CPCV</span><span class="tag">Anti-Overfit</span><span class="tag">Backtesting</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-cpcv-purged-walkforward-auditor" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 18 #5: Universal Life (UL) YRT vs Level COI Projection Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Life Product · Universal Life YRT vs Level COI" data-cn="寿险产品 · 万能寿险 YRT vs 平准 COI" data-fr="Vie · Assurance Vie Universelle YRT vs Nivelé">Life Product · Universal Life YRT vs Level COI</span>
+            <h3 data-en="Universal Life (UL) YRT vs. Level COI Account-Value Lab" data-cn="万能寿险（Universal Life）YRT 与平准死亡成本（COI）现金价值推演" data-fr="Projection Vie Universelle : COI YRT vs Nivelé">Universal Life (UL) YRT vs. Level COI Account-Value Lab</h3>
+            <p data-en="Projects Universal Life account values comparing Yearly Renewable Term (YRT) vs. Level COI structures and detects late-age policy lapse risk."
+               data-cn="逐年推演万能寿险保单账户价值，对比年度递增（YRT）与平准死亡成本（Level COI）结构并预警高龄保单失效风险。"
+               data-fr="Projette la valeur de compte d'assurance vie universelle en comparant COI YRT vs nivelé et le risque de déchéance.">
+               Projects Universal Life account values comparing Yearly Renewable Term (YRT) vs. Level COI structures and detects late-age policy lapse risk.
+            </p>
+            <div class="tag-row"><span class="tag">Universal Life</span><span class="tag">COI</span><span class="tag">Cash Value</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-universal-life-coi-projection-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 17 #1: Intraday VWAP vs TWAP Execution Lab -->
         <div class="project-card featured" data-category="quant">
