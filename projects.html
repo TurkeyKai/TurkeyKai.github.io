@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (147)" data-cn="全部项目 (147)" data-fr="Tous les Projets (147)">All Projects (147)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (152)" data-cn="全部项目 (152)" data-fr="Tous les Projets (152)">All Projects (152)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,81 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 17 #1: Intraday VWAP vs TWAP Execution Lab -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Microstructure · VWAP / TWAP / IS + LM Studio" data-cn="市场微结构 · VWAP / TWAP / IS + LM Studio" data-fr="Microstructure · VWAP / TWAP / IS + LM Studio">Microstructure · VWAP / TWAP / IS + LM Studio</span>
+            <h3 data-en="Intraday VWAP vs. TWAP vs. Implementation Shortfall Lab" data-cn="日内 U 型成交量 VWAP、TWAP 与执行缺口（IS）交易成本实验室" data-fr="Laboratoire d'Exécution VWAP vs TWAP &amp; IS">Intraday VWAP vs. TWAP vs. Implementation Shortfall Lab</h3>
+            <p data-en="Simulates TWAP, U-shaped VWAP, and Front-Loaded IS execution schedules against empirical market volume, quantifying arrival slippage and local LM Studio TCA memos."
+               data-cn="对比均匀 TWAP、U 型 VWAP 与前置冲击（IS）算法在日内成交量分布下的到达价滑点与 VWAP 偏离度，并接入本地 LM Studio 简报。"
+               data-fr="Compare TWAP, VWAP en U et IS face au volume intrajournalier, mesurant le glissement et générant un mémo TCA LM Studio.">
+               Simulates TWAP, U-shaped VWAP, and Front-Loaded IS execution schedules against empirical market volume, quantifying arrival slippage and local LM Studio TCA memos.
+            </p>
+            <div class="tag-row"><span class="tag">VWAP / TWAP</span><span class="tag">Execution TCA</span><span class="tag">Microstructure</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-intraday-vwap-twap-slippage-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 17 #2: DB Pension Redington LDI Duration Immunizer -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Pension ALM · Redington LDI &amp; Convexity + LM Studio" data-cn="养老金 ALM · Redington 久期免疫 + LM Studio" data-fr="Actuariat · Immunisation LDI Redington + LM Studio">Pension ALM · Redington LDI &amp; Convexity + LM Studio</span>
+            <h3 data-en="DB Pension Redington LDI Duration &amp; Convexity Immunizer" data-cn="养老金固定收益计划（DB）Redington LDI 久期免疫与凸性盈余引擎" data-fr="Immunisation LDI Redington &amp; Convexité Retraite">DB Pension Redington LDI Duration &amp; Convexity Immunizer</h3>
+            <p data-en="Solves Redington duration matching between pension liabilities and barbell Treasury portfolios, locking positive convexity surplus across ±150 bps shocks + LM Studio."
+               data-cn="求解养老金负债与哑铃型国债组合的 Redington 久期匹配权重，在 ±150 bps 利率冲击下锁定正凸性盈余并支持本地 LM Studio 简报。"
+               data-fr="Résout l'appariement de duration Redington, maximise le surplus de convexité sous chocs de ±150 pb avec mémo LM Studio.">
+               Solves Redington duration matching between pension liabilities and barbell Treasury portfolios, locking positive convexity surplus across ±150 bps shocks + LM Studio.
+            </p>
+            <div class="tag-row"><span class="tag">Pension LDI</span><span class="tag">Redington</span><span class="tag">Convexity</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-pension-ldi-duration-immunizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 17 #3: Canadian Prescribed-Rate Spousal Loan Splitter -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Tax · Spousal Loan Splitting + LM Studio" data-cn="加拿大税务 · 夫妻规定利率借款分流 + LM Studio" data-fr="Fiscalité CA · Prêt au Conjoint + LM Studio">Canadian Tax · Spousal Loan Splitting + LM Studio</span>
+            <h3 data-en="Canadian Prescribed-Rate Spousal Loan Tax Splitter" data-cn="加拿大 CRA 规定利率夫妻借款收入分流省税优化器" data-fr="Optimiseur de Fractionnement par Prêt au Conjoint">Canadian Prescribed-Rate Spousal Loan Tax Splitter</h3>
+            <p data-en="Evaluates CRA prescribed-rate spousal loan income splitting across household marginal tax brackets, net of loan interest drag, with local LM Studio CPA memos."
+               data-cn="测算加拿大 CRA 规定利率夫妻借款的跨税档投资收益分流节税额，扣除贷款利息成本并接入本地 LM Studio CPA 简报。"
+               data-fr="Évalue le fractionnement du revenu par prêt au taux prescrit de l'ARC net des intérêts avec mémo CPA LM Studio.">
+               Evaluates CRA prescribed-rate spousal loan income splitting across household marginal tax brackets, net of loan interest drag, with local LM Studio CPA memos.
+            </p>
+            <div class="tag-row"><span class="tag">Spousal Loan</span><span class="tag">Income Splitting</span><span class="tag">CRA</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-rrsp-spousal-loan-splitter" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 17 #4: Gatheral-Jacquier SSVI Arbitrage-Free Surface Lab -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Volatility Surface · SSVI Arbitrage-Free" data-cn="波动率曲面 · SSVI 无套利校验" data-fr="Volatilité · Surface SSVI Sans Arbitrage">Volatility Surface · SSVI Arbitrage-Free</span>
+            <h3 data-en="Gatheral-Jacquier SSVI Arbitrage-Free Vol Surface Lab" data-cn="Gatheral-Jacquier SSVI 无套利隐含波动率曲面实验室" data-fr="Laboratoire Surface de Volatilité SSVI">Gatheral-Jacquier SSVI Arbitrage-Free Vol Surface Lab</h3>
+            <p data-en="Parameterizes multi-maturity SSVI implied volatility surfaces and verifies calendar-spread monotonicity and Gatheral-Jacquier butterfly no-arbitrage bounds."
+               data-cn="构建多期限 SSVI 隐含波动率曲面并自动校验跨期日历单调性与蝶式无套利充分条件，输出暖色调 SVG 期限结构图。"
+               data-fr="Paramètre les surfaces SSVI multi-échéances et vérifie l'absence d'arbitrage calendaire et papillon avec graphiques SVG.">
+               Parameterizes multi-maturity SSVI implied volatility surfaces and verifies calendar-spread monotonicity and Gatheral-Jacquier butterfly no-arbitrage bounds.
+            </p>
+            <div class="tag-row"><span class="tag">SSVI</span><span class="tag">Vol Surface</span><span class="tag">No-Arbitrage</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/options-ssvi-arbitrage-free-surface-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 17 #5: Actuarial Experience Credibility + GLM Tariff Blender -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="CAS Ratemaking · Credibility + GLM Blending" data-cn="精算费率 · 经验可信度与 GLM 混合" data-fr="Actuariat · Crédibilité &amp; GLM">CAS Ratemaking · Credibility + GLM Blending</span>
+            <h3 data-en="Actuarial Experience Credibility + GLM Tariff Blender" data-cn="精算 Bühlmann-Straub 经验可信度与 GLM 先验费率混合器" data-fr="Mélangeur Crédibilité Expérience &amp; GLM">Actuarial Experience Credibility + GLM Tariff Blender</h3>
+            <p data-en="Blends segment-level observed loss costs with prior GLM tariff predictions via empirical credibility weights Z = w / (w + k) and renders warm SVG shrinkage charts."
+               data-cn="通过可信度权重 Z = w / (w + k) 将细分业务实际赔付成本与 GLM 先验费率平滑混合，并输出暖色调 SVG 可信度诊断图。"
+               data-fr="Combine les coûts observés par segment avec les tarifs GLM a priori via la crédibilité Z = w / (w + k).">
+               Blends segment-level observed loss costs with prior GLM tariff predictions via empirical credibility weights Z = w / (w + k) and renders warm SVG shrinkage charts.
+            </p>
+            <div class="tag-row"><span class="tag">Credibility</span><span class="tag">GLM</span><span class="tag">Ratemaking</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-experience-credibility-glm-blender" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 16 #1: Fixed Income FRA & OIS Multi-Curve Basis Pricer -->
         <div class="project-card featured" data-category="quant">
