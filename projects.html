@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (132)" data-cn="全部项目 (132)" data-fr="Tous les Projets (132)">All Projects (132)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (137)" data-cn="全部项目 (137)" data-fr="Tous les Projets (137)">All Projects (137)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,81 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 14 #1: Monte Carlo Barrier Autocallable Hedger -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Exotics Desk · Autocallable Hedger + LM Studio" data-cn="奇异期权 · 雪球/自动赎回对冲 + LM Studio" data-fr="Exotiques · Couverture Autocall + LM Studio">Exotics Desk · Autocallable Hedger + LM Studio</span>
+            <h3 data-en="Monte Carlo Barrier Autocallable Dynamic Delta Hedger" data-cn="蒙特卡洛雪球/自动赎回障碍票据动态 Delta 对冲模拟器" data-fr="Couverture Delta Dynamique Autocallable (Monte Carlo)">Monte Carlo Barrier Autocallable Dynamic Delta Hedger</h3>
+            <p data-en="Simulates discrete autocall and knock-in barrier paths with daily delta re-hedging, transaction-cost slippage, pin-risk dispersion, and local LM Studio desk memos."
+               data-cn="模拟离散敲出与敲入障碍路径下的每日动态 Delta 对冲、交易滑点损耗、障碍附近 Pin Risk 及本地 LM Studio 奇异期权简报。"
+               data-fr="Simule les trajectoires autocall et knock-in avec rebalancement delta quotidien, coûts de transaction et mémo LM Studio.">
+               Simulates discrete autocall and knock-in barrier paths with daily delta re-hedging, transaction-cost slippage, pin-risk dispersion, and local LM Studio desk memos.
+            </p>
+            <div class="tag-row"><span class="tag">Autocallable</span><span class="tag">Delta Hedging</span><span class="tag">Pin Risk</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/monte-carlo-barrier-autocall-hedger" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 14 #2: Actuarial Frequency-Severity Deductible, LEV & LER Engine -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="CAS / SOA STAM · Deductible LEV &amp; LER + LM Studio" data-cn="精算费率 · 免赔额 LEV 与 LER + LM Studio" data-fr="Actuariat · Franchise LEV, LER &amp; ILF + LM Studio">CAS / SOA STAM · Deductible LEV &amp; LER + LM Studio</span>
+            <h3 data-en="Actuarial Frequency-Severity Deductible, LEV &amp; LER Engine" data-cn="精算免赔额、限额期望损失（LEV）与损失消除率（LER）定价引擎" data-fr="Moteur Actuariel de Franchise, LEV, LER &amp; ILF">Actuarial Frequency-Severity Deductible, LEV &amp; LER Engine</h3>
+            <p data-en="Computes exact closed-form Pareto Limited Expected Value E[min(X, d)], Loss Elimination Ratio (LER), policy-limit relativities, and local LM Studio pricing memos."
+               data-cn="精确计算帕累托限额期望损失 LEV、损失消除率（LER）及保单限额相对费率系数，并接入本地 LM Studio 精算定价备忘录。"
+               data-fr="Calcule exactement l'espérance limitée Pareto (LEV), le ratio d'élimination des pertes (LER) et un mémo LM Studio.">
+               Computes exact closed-form Pareto Limited Expected Value E[min(X, d)], Loss Elimination Ratio (LER), policy-limit relativities, and local LM Studio pricing memos.
+            </p>
+            <div class="tag-row"><span class="tag">LEV / LER</span><span class="tag">Deductible</span><span class="tag">SOA STAM</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-frequency-severity-deductible-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 14 #3: Canadian TFSA vs FHSA vs RRSP Allocator -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Tax · TFSA vs FHSA vs RRSP + LM Studio" data-cn="加拿大税务 · TFSA vs FHSA vs RRSP + LM Studio" data-fr="Fiscalité CA · CELI vs CELIAPP vs REER + LM Studio">Canadian Tax · TFSA vs FHSA vs RRSP + LM Studio</span>
+            <h3 data-en="Canadian TFSA vs. FHSA vs. RRSP After-Tax Wealth Optimizer" data-cn="加拿大 TFSA、FHSA 与 RRSP 税后复利与边际税率套利优化器" data-fr="Optimiseur CELI vs CELIAPP vs REER Après Impôt">Canadian TFSA vs. FHSA vs. RRSP After-Tax Wealth Optimizer</h3>
+            <p data-en="Ranks FHSA, RRSP, and TFSA terminal after-tax wealth across current vs. retirement marginal tax rates, tax-refund reinvestment, and local LM Studio CFP memos."
+               data-cn="对比当前与退休边际税率、退税再投资及 FHSA 首套房双重免税优势，输出三账户税后终值排名与本地 LM Studio 规划简报。"
+               data-fr="Classe CELIAPP, REER et CELI selon les taux marginaux actuels et à la retraite avec mémo CFP LM Studio.">
+               Ranks FHSA, RRSP, and TFSA terminal after-tax wealth across current vs. retirement marginal tax rates, tax-refund reinvestment, and local LM Studio CFP memos.
+            </p>
+            <div class="tag-row"><span class="tag">FHSA</span><span class="tag">RRSP vs TFSA</span><span class="tag">METR</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-tfsa-vs-fhsa-vs-rrsp-allocator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 14 #4: Dollar-Neutral Residual Stat-Arb Backtester -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Stat-Arb · Dollar-Neutral Residual Mean Reversion" data-cn="统计套利 · 美元中性横截面残差均值回归" data-fr="Arbitrage Statistique · Retour à la Moyenne Neutre">Stat-Arb · Dollar-Neutral Residual Mean Reversion</span>
+            <h3 data-en="Dollar-Neutral Residual Stat-Arb Portfolio Backtester" data-cn="美元中性横截面残差统计套利回测引擎" data-fr="Backtesteur d'Arbitrage Statistique Neutre en Dollar">Dollar-Neutral Residual Stat-Arb Portfolio Backtester</h3>
+            <p data-en="Backtests cross-sectional demeaned residual reversal with strict zero-lookahead execution, daily turnover tracking, transaction-cost drag, Sharpe &amp; warm SVG equity curves."
+               data-cn="基于横截面去均值残差构建零净敞口多空组合，严格无未来函数执行，计入换手率与双边滑点并输出暖色调 SVG 净值曲线。"
+               data-fr="Backteste le retour à la moyenne des résidus sans biais anticipatif, avec coûts de transaction, Sharpe et courbe SVG.">
+               Backtests cross-sectional demeaned residual reversal with strict zero-lookahead execution, daily turnover tracking, transaction-cost drag, Sharpe &amp; warm SVG equity curves.
+            </p>
+            <div class="tag-row"><span class="tag">Stat-Arb</span><span class="tag">Dollar Neutral</span><span class="tag">Backtest</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-factor-neutral-stat-arb-backtester" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 14 #5: Workers' Comp Retrospective Rating & Table M Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="CAS Exam 5/8 · Workers' Comp Retro Rating &amp; Table M" data-cn="工伤精算 · 追溯费率与 Table M 平衡实验室" data-fr="Actuariat IARD · Tarification Rétrospective &amp; Table M">CAS Exam 5/8 · Workers' Comp Retro Rating &amp; Table M</span>
+            <h3 data-en="Workers' Comp Retrospective Rating &amp; Table M Balance Lab" data-cn="工伤保险追溯费率（Retrospective Rating）与 Table M 净附加费实验室" data-fr="Tarification Rétrospective &amp; Équilibre Table M">Workers' Comp Retrospective Rating &amp; Table M Balance Lab</h3>
+            <p data-en="Prices NCCI retrospective rating plans bounded by Min/Max premiums G and H, verifies Table M charge/savings identity ψ(r) - φ(r) = r - 1, and renders warm SVG curves."
+               data-cn="实现上下限封顶的 NCCI 追溯保费定价，校验 Table M 保险净附加费恒等式 ψ(r) - φ(r) = r - 1 并绘制暖色调 SVG 保费曲线。"
+               data-fr="Tarife les plans rétrospectifs NCCI bornés par G et H, vérifie l'identité Table M et génère des graphiques SVG.">
+               Prices NCCI retrospective rating plans bounded by Min/Max premiums G and H, verifies Table M charge/savings identity ψ(r) - φ(r) = r - 1, and renders warm SVG curves.
+            </p>
+            <div class="tag-row"><span class="tag">Retro Rating</span><span class="tag">Table M</span><span class="tag">CAS Exam 8</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-workers-comp-retro-rating-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 13 #1: Equity Dispersion & Correlation Arbitrage Engine -->
         <div class="project-card featured" data-category="quant">
