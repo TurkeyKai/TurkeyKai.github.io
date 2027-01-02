@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (121)" data-cn="全部项目 (121)" data-fr="Tous les Projets (121)">All Projects (121)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (127)" data-cn="全部项目 (127)" data-fr="Tous les Projets (127)">All Projects (127)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,96 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 12 #1: Callable Bond BDT OAS Lattice Pricer -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Fixed Income · BDT Lattice &amp; OAS + LM Studio" data-cn="固定收益 · 可赎回债二项树 OAS + LM Studio" data-fr="Revenu Fixe · Arbre BDT &amp; OAS">Fixed Income · BDT Lattice &amp; OAS + LM Studio</span>
+            <h3 data-en="Callable Bond BDT Lattice &amp; Option-Adjusted Spread (OAS) Engine" data-cn="可赎回债券 BDT 利率树、期权调整利差（OAS）与负凸性引擎" data-fr="Moteur d'Obligations Rachetables (Arbre BDT &amp; OAS)">Callable Bond BDT Lattice &amp; Option-Adjusted Spread (OAS) Engine</h3>
+            <p data-en="Prices 10NC3 callable corporate bonds on a lognormal BDT short-rate tree, solves exact OAS, isolates embedded issuer call value &amp; negative convexity, and generates local LM Studio desk memos."
+               data-cn="基于对数正态 BDT 二项利率树定价可赎回公司债，反解精确 OAS、拆解内嵌赎回权与负凸性压缩，并接入本地 LM Studio 固收交易台简报。"
+               data-fr="Valorise obligations rachetables sur arbre BDT, résout l'OAS exact, mesure la convexité négative avec synthèse LM Studio.">
+               Prices 10NC3 callable corporate bonds on a lognormal BDT short-rate tree, solves exact OAS, isolates embedded issuer call value &amp; negative convexity, and generates local LM Studio desk memos.
+            </p>
+            <div class="tag-row"><span class="tag">Callable Bond</span><span class="tag">BDT Lattice</span><span class="tag">OAS</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/callable-bond-bdt-oas-lattice-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 12 #2: Climate Physical Flood Risk & Climate VaR Engine -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Climate Actuarial · OSFI B-15 &amp; LM Studio" data-cn="气候精算 · 洪水 Climate VaR + LM Studio" data-fr="Actuariat Climat · VaR Inondation &amp; BSIF B-15">Climate Actuarial · OSFI B-15 &amp; LM Studio</span>
+            <h3 data-en="Climate Physical Flood Risk, IPCC Climate VaR &amp; Adaptation Engine" data-cn="气候物理洪水风险、IPCC SSP 情景 Climate VaR 与防洪改造 ROI 引擎" data-fr="Risque Physique Climatique (Inondation &amp; Scénarios GIEC)">Climate Physical Flood Risk, IPCC Climate VaR &amp; Adaptation Engine</h3>
+            <p data-en="Combines depth-damage vulnerability curves with IPCC SSP2-4.5 &amp; SSP5-8.5 stress scenarios, computing 100Y/250Y Climate VaR, flood-barrier adaptation BCR, and local LM Studio OSFI B-15 briefs."
+               data-cn="结合淹没深度-损失曲线与 IPCC SSP2-4.5/SSP5-8.5 气候压力情景，计算百年一遇 Climate VaR、防洪改造效益成本比与本地 LM Studio OSFI B-15 简报。"
+               data-fr="Combine courbes hauteur-dommages et scénarios GIEC SSP2-4.5/SSP5-8.5 : Climate VaR, ratio avantages-coûts et note BSIF B-15 LM Studio.">
+               Combines depth-damage vulnerability curves with IPCC SSP2-4.5 &amp; SSP5-8.5 stress scenarios, computing 100Y/250Y Climate VaR, flood-barrier adaptation BCR, and local LM Studio OSFI B-15 briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Climate VaR</span><span class="tag">IPCC SSP5-8.5</span><span class="tag">OSFI B-15</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/climate-physical-flood-risk-var-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 12 #3: Canadian CCPC CDA & NERDTOH Tax Ledger -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Corporate Tax · CDA &amp; LM Studio" data-cn="加拿大公司税务 · CCPC 免税 CDA 与 NERDTOH 账本" data-fr="Fiscalité SPCC · CDC (T2054) &amp; IMRTD">Canadian Corporate Tax · CDA &amp; LM Studio</span>
+            <h3 data-en="Canadian CCPC Capital Dividend Account (CDA) &amp; NERDTOH Ledger" data-cn="加拿大私营公司（CCPC）免税资本股息账户（CDA）与 NERDTOH 退税账本" data-fr="Registre Compte de Dividendes en Capital (CDC) &amp; IMRTD">Canadian CCPC Capital Dividend Account (CDA) &amp; NERDTOH Ledger</h3>
+            <p data-en="Tracks CRA Form T2054 tax-free CDA balances (50% capital gains + corporate life insurance), guards against 75% Part III penalties, models 38.33% NERDTOH refunds, and drafts local LM Studio CPA memos."
+               data-cn="精准追踪 CRA Form T2054 免税 CDA 余额（50% 资本利得 + 公司寿险理赔），严防 75% Part III 超额罚税、测算 38.33% 退税并接入本地 LM Studio CPA。"
+               data-fr="Suit le solde CDC exonéré (T2054), protège contre la pénalité Partie III (75%), calcule le remboursement IMRTD et génère un mémo LM Studio.">
+               Tracks CRA Form T2054 tax-free CDA balances (50% capital gains + corporate life insurance), guards against 75% Part III penalties, models 38.33% NERDTOH refunds, and drafts local LM Studio CPA memos.
+            </p>
+            <div class="tag-row"><span class="tag">CCPC CDA</span><span class="tag">Form T2054</span><span class="tag">NERDTOH</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-ccpc-cda-rdtoh-tax-ledger" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 12 #4: LM Studio Auto Claims Fraud SIU Scorer -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="InsurTech SIU · Fraud &amp; Benford + LM Studio" data-cn="保险科技反欺诈 · SIU 评分与本福特审计 + LM Studio" data-fr="AssurTech SIU · Fraude &amp; Benford + LM Studio">InsurTech SIU · Fraud &amp; Benford + LM Studio</span>
+            <h3 data-en="Local LM Studio Auto Claims Fraud SIU Scorer &amp; Benford Auditor" data-cn="本地 LM Studio 车险理赔反欺诈（SIU）评分与本福特定律审计器" data-fr="Détecteur de Fraude Sinistres Auto (SIU &amp; Loi de Benford)">Local LM Studio Auto Claims Fraud SIU Scorer &amp; Benford Auditor</h3>
+            <p data-en="Scores auto claims via explainable actuarial red flags, audits batch repair invoices with Benford's Law chi-squared tests, prioritizes SIU queues in warm SVG, and generates on-device LM Studio memos."
+               data-cn="通过可解释精算欺诈信号为车险理赔打分，结合本福特定律卡方检验审计批量维修账单，并接入本地 LM Studio 生成隐私零出境 SIU 调查转交简报。"
+               data-fr="Évalue la fraude automobile par signaux actuariels explicables, audite les factures par la loi de Benford et rédige un rapport SIU local LM Studio.">
+               Scores auto claims via explainable actuarial red flags, audits batch repair invoices with Benford's Law chi-squared tests, prioritizes SIU queues in warm SVG, and generates on-device LM Studio memos.
+            </p>
+            <div class="tag-row"><span class="tag">SIU Fraud</span><span class="tag">Benford's Law</span><span class="tag">Auto Claims</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/lm-studio-auto-claims-fraud-siu-scorer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 12 #5: Sovereign Bond Liquidity Stress VaR Lab -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Market Risk · Basel III / FRTB LVaR" data-cn="市场流动性风险 · 巴塞尔 III / FRTB LVaR" data-fr="Risque de Liquidité · Bâle III / FRTB LVaR">Market Risk · Basel III / FRTB LVaR</span>
+            <h3 data-en="Basel III / FRTB Liquidity-Adjusted VaR (BDSS LVaR) Lab" data-cn="巴塞尔 III / FRTB 流动性调整风险价值（BDSS LVaR）压力测试实验室" data-fr="Laboratoire VaR Ajustée de la Liquidité (FRTB / BDSS)">Basel III / FRTB Liquidity-Adjusted VaR (BDSS LVaR) Lab</h3>
+            <p data-en="Extends 99% Market VaR with BDSS exogenous bid-ask spread tails and endogenous square-root liquidation impact across Sovereign (10d), IG (20d), HY (40d), and EM (60d) FRTB horizons."
+               data-cn="在 99% 市场 VaR 基础上叠加外生买卖价差尾部与内生平仓市场冲击成本，跨 10–60 天 FRTB 流动性期限对比国债、投资级、高收益与新兴市场债风险。"
+               data-fr="Complète la VaR 99% par l'écart acheteur-vendeur exogène BDSS et l'impact de liquidation endogène sur horizons FRTB (10j à 60j).">
+               Extends 99% Market VaR with BDSS exogenous bid-ask spread tails and endogenous square-root liquidation impact across Sovereign (10d), IG (20d), HY (40d), and EM (60d) FRTB horizons.
+            </p>
+            <div class="tag-row"><span class="tag">FRTB LVaR</span><span class="tag">Bid-Ask Tail</span><span class="tag">Market Impact</span><span class="tag">Basel III</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/sovereign-bond-liquidity-stress-var-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 12 #6: Canadian Eligible Dividend Tax Bracket Lab -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Ontario Tax · Eligible Dividends &amp; OAS Trap" data-cn="安省股息税 · 38% 加计负税率与 OAS 回收陷阱" data-fr="Fiscalité Ontario · Dividendes Déterminés &amp; SV">Ontario Tax · Eligible Dividends &amp; OAS Trap</span>
+            <h3 data-en="Ontario Eligible Dividend Tax Credit &amp; OAS Gross-Up Trap Lab" data-cn="安省合格股息税收抵免（负边际税率）与 1.38 倍 OAS 回收陷阱实验室" data-fr="Crédit d'Impôt pour Dividendes (Ontario) &amp; Piège SV">Ontario Eligible Dividend Tax Credit &amp; OAS Gross-Up Trap Lab</h3>
+            <p data-en="Compares exact Ontario marginal rates across Salary, Capital Gains, Eligible Dividends (38% gross-up, -6.86% below C$52k), and Non-Eligible Dividends—exposing the 1.38× OAS clawback distortion."
+               data-cn="精确对比安省各级收入下工资、资本利得、合格股息与非合格股息边际税率，直观揭示 5.2 万加元以下 -6.86% 负税率与退休期 1.38 倍 OAS 回收失真。"
+               data-fr="Compare les taux marginaux en Ontario (salaire, gains en capital, dividendes déterminés à -6,86% sous 52k$) et la distorsion SV (1,38×).">
+               Compares exact Ontario marginal rates across Salary, Capital Gains, Eligible Dividends (38% gross-up, -6.86% below C$52k), and Non-Eligible Dividends—exposing the 1.38× OAS clawback distortion.
+            </p>
+            <div class="tag-row"><span class="tag">Eligible Dividend</span><span class="tag">Ontario Surtax</span><span class="tag">OAS Gross-Up</span><span class="tag">Canada</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-eligible-dividend-tax-bracket-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 11 #1: Variance Swap & CBOE VIX Replication Engine -->
         <div class="project-card featured" data-category="quant">
