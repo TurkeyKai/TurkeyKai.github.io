@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (137)" data-cn="全部项目 (137)" data-fr="Tous les Projets (137)">All Projects (137)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (142)" data-cn="全部项目 (142)" data-fr="Tous les Projets (142)">All Projects (142)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,81 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 15 #1: IFRS 17 GMM vs VFA & Onerous Contract Tester -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="IFRS 17 · VFA vs GMM &amp; Onerous + LM Studio" data-cn="IFRS 17 · VFA vs GMM 与亏损合同 + LM Studio" data-fr="IFRS 17 · VFA vs GMM &amp; Contrats déficitaires">IFRS 17 · VFA vs GMM &amp; Onerous + LM Studio</span>
+            <h3 data-en="IFRS 17 GMM vs. VFA &amp; Onerous Contract Grouping Tester" data-cn="IFRS 17 一般模型（GMM）与变动收费法（VFA）亏损合同测试引擎" data-fr="Testeur IFRS 17 GMM vs VFA &amp; Contrats Déficitaires">IFRS 17 GMM vs. VFA &amp; Onerous Contract Grouping Tester</h3>
+            <p data-en="Simulates IFRS 17 Contractual Service Margin (CSM) roll-forwards under GMM and VFA, detects onerous contract loss components, and drafts local LM Studio valuation memos."
+               data-cn="模拟 IFRS 17 GMM 与 VFA 合同服务边际（CSM）滚动摊销、自动识别亏损合同并确认亏损成分，支持本地 LM Studio 精算简报。"
+               data-fr="Simule la CSM IFRS 17 sous GMM et VFA, détecte les contrats déficitaires et rédige un mémo LM Studio.">
+               Simulates IFRS 17 Contractual Service Margin (CSM) roll-forwards under GMM and VFA, detects onerous contract loss components, and drafts local LM Studio valuation memos.
+            </p>
+            <div class="tag-row"><span class="tag">IFRS 17</span><span class="tag">VFA / GMM</span><span class="tag">CSM</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/ifrs17-gmm-vfa-onerous-tester" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 15 #2: Options Calendar & Diagonal Spread Lab -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Vol Term Structure · Calendar &amp; Diagonal + LM Studio" data-cn="波动率期限结构 · 日历与对角价差 + LM Studio" data-fr="Volatilité · Spread Calendaire &amp; Diagonal + LM Studio">Vol Term Structure · Calendar &amp; Diagonal + LM Studio</span>
+            <h3 data-en="Options Term-Structure Calendar &amp; Diagonal Spread Lab" data-cn="期权期限结构日历与对角价差策略实验室" data-fr="Laboratoire Spreads Calendaires &amp; Diagonaux">Options Term-Structure Calendar &amp; Diagonal Spread Lab</h3>
+            <p data-en="Prices front-vs-back calendar and diagonal call spreads across inverted IV term structures, tracking net Vega, daily Theta, tent PnL &amp; local LM Studio vol memos."
+               data-cn="定量测算近远月隐含波动率倒挂下的日历与对角看涨价差，追踪净 Vega、日度 Theta、到期帐篷曲线及本地 LM Studio 交易简报。"
+               data-fr="Valorise les spreads calendaires et diagonaux, mesure Vega/Theta nets et génère un mémo LM Studio.">
+               Prices front-vs-back calendar and diagonal call spreads across inverted IV term structures, tracking net Vega, daily Theta, tent PnL &amp; local LM Studio vol memos.
+            </p>
+            <div class="tag-row"><span class="tag">Calendar Spread</span><span class="tag">Term Structure</span><span class="tag">Net Vega</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/options-calendar-diagonal-spread-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 15 #3: Canadian RESP vs TFSA Grant Optimizer -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Finance · RESP (20% CESG) vs TFSA + LM Studio" data-cn="加拿大理财 · RESP 20% 补贴 vs TFSA + LM Studio" data-fr="Finances CA · REEE (SCEE 20%) vs CELI + LM Studio">Canadian Finance · RESP (20% CESG) vs TFSA + LM Studio</span>
+            <h3 data-en="Canadian RESP (20% CESG) vs. TFSA Education Optimizer" data-cn="加拿大 RESP 教育基金（20% CESG 补贴）vs TFSA 储蓄优化器" data-fr="Optimiseur Éducatif REEE (SCEE 20%) vs CELI">Canadian RESP (20% CESG) vs. TFSA Education Optimizer</h3>
+            <p data-en="Models CRA 20% CESG matching (C$7,200 lifetime cap) and C$50k RESP contribution limit against TFSA compounding with student EAP taxation and local LM Studio CFP memos."
+               data-cn="测算加拿大 RESP 每年 20% 政府补贴（终身 C$7,200 上限）与学生低税率提取 vs TFSA 的教育财富差距，并接入本地 LM Studio。"
+               data-fr="Modélise la subvention SCEE de 20% (plafond 7 200 $) du REEE face au CELI avec mémo CFP LM Studio.">
+               Models CRA 20% CESG matching (C$7,200 lifetime cap) and C$50k RESP contribution limit against TFSA compounding with student EAP taxation and local LM Studio CFP memos.
+            </p>
+            <div class="tag-row"><span class="tag">RESP</span><span class="tag">20% CESG</span><span class="tag">TFSA</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-resp-vs-tfsa-grant-optimizer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 15 #4: Liquidity-Adjusted CVaR Portfolio Allocator -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Portfolio Risk · Liquidity-Adjusted CVaR" data-cn="组合风控 · 流动性调整条件风险价值（LVaR-CVaR）" data-fr="Risque · CVaR Ajustée à la Liquidité">Portfolio Risk · Liquidity-Adjusted CVaR</span>
+            <h3 data-en="Multi-Asset Liquidity-Adjusted CVaR (LVaR) Allocator" data-cn="多资产流动性调整 CVaR（LVaR-CVaR）组合配置优化器" data-fr="Allocateur Multi-Actifs CVaR Ajustée à la Liquidité">Multi-Asset Liquidity-Adjusted CVaR (LVaR) Allocator</h3>
+            <p data-en="Jointly optimizes 10-day 99% Expected Shortfall (CVaR) and bid-ask spread liquidation costs across multi-asset ETFs with warm SVG allocation charts."
+               data-cn="联合度量 10 日 99% 尾部条件风险价值（CVaR）与买卖价差变现成本，输出多资产风险预算权重与暖色调 SVG 图表。"
+               data-fr="Optimise conjointement la CVaR à 99% sur 10 jours et les coûts de liquidité avec graphiques SVG.">
+               Jointly optimizes 10-day 99% Expected Shortfall (CVaR) and bid-ask spread liquidation costs across multi-asset ETFs with warm SVG allocation charts.
+            </p>
+            <div class="tag-row"><span class="tag">CVaR / ES</span><span class="tag">LVaR</span><span class="tag">Portfolio Risk</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-liquidity-adjusted-cvar-allocator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 15 #5: Life Annuity Mortality-Adjusted Duration & Convexity Lab -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Life ALM · Mortality Duration &amp; Longevity Shock" data-cn="寿险资产负债 · 年金死亡率久期与长寿冲击" data-fr="Actuariat Vie · Duration &amp; Choc de Longévité">Life ALM · Mortality Duration &amp; Longevity Shock</span>
+            <h3 data-en="Life Annuity Mortality-Adjusted Duration &amp; Convexity Lab" data-cn="生命年金死亡率调整久期、凸性与长寿冲击实验室" data-fr="Duration &amp; Convexité de Rente Viagère">Life Annuity Mortality-Adjusted Duration &amp; Convexity Lab</h3>
+            <p data-en="Computes Gompertz-Makeham life annuity EPV, mortality-adjusted Macaulay/Modified Duration, Convexity, and -15% qx longevity shock sensitivity."
+               data-cn="基于 Gompertz-Makeham 死亡律测算终身年金精算现值（EPV）、死亡率调整久期/凸性及 -15% qx 长寿冲击负债增幅。"
+               data-fr="Calcule la valeur actuelle probable (Gompertz-Makeham), la duration ajustée, la convexité et le choc de longévité.">
+               Computes Gompertz-Makeham life annuity EPV, mortality-adjusted Macaulay/Modified Duration, Convexity, and -15% qx longevity shock sensitivity.
+            </p>
+            <div class="tag-row"><span class="tag">Life Annuity</span><span class="tag">Duration</span><span class="tag">Longevity Shock</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-annuity-mortality-duration-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 14 #1: Monte Carlo Barrier Autocallable Hedger -->
         <div class="project-card featured" data-category="quant">
