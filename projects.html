@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (142)" data-cn="全部项目 (142)" data-fr="Tous les Projets (142)">All Projects (142)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (147)" data-cn="全部项目 (147)" data-fr="Tous les Projets (147)">All Projects (147)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,81 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 16 #1: Fixed Income FRA & OIS Multi-Curve Basis Pricer -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Rates Desk · FRA &amp; OIS Basis + LM Studio" data-cn="利率衍生品 · FRA 与 OIS 双曲线基差 + LM Studio" data-fr="Taux · FRA &amp; Base OIS + LM Studio">Rates Desk · FRA &amp; OIS Basis + LM Studio</span>
+            <h3 data-en="Fixed Income FRA &amp; OIS Multi-Curve Basis Pricer" data-cn="固定收益远期利率协议（FRA）与 OIS 双曲线基差定价器" data-fr="Valorisation FRA &amp; Base Multi-Courbes OIS">Fixed Income FRA &amp; OIS Multi-Curve Basis Pricer</h3>
+            <p data-en="Separates OIS discounting from projected IBOR/SOFR basis spreads to price FRAs, compute DV01 rate sensitivity, and generate local LM Studio rates-desk memos."
+               data-cn="分离 OIS 无风险折现与 IBOR/SOFR 远期基差利差，精确计算 FRA 净现值与 DV01 利率敏感度，并接入本地 LM Studio 简报。"
+               data-fr="Sépare l'actualisation OIS des spreads de base projetés pour valoriser les FRA, calculer la DV01 et générer un mémo LM Studio.">
+               Separates OIS discounting from projected IBOR/SOFR basis spreads to price FRAs, compute DV01 rate sensitivity, and generate local LM Studio rates-desk memos.
+            </p>
+            <div class="tag-row"><span class="tag">FRA</span><span class="tag">OIS Discounting</span><span class="tag">DV01</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/fixed-income-fra-ois-basis-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 16 #2: Tweedie Pure-Premium GLM Lab -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="CAS Exam 8 · Tweedie GLM &amp; Telematics + LM Studio" data-cn="精算定价 · Tweedie 车联网 GLM + LM Studio" data-fr="Actuariat · GLM Tweedie &amp; Télématique + LM Studio">CAS Exam 8 · Tweedie GLM &amp; Telematics + LM Studio</span>
+            <h3 data-en="Motor Telematics Tweedie Compound Poisson-Gamma GLM Lab" data-cn="车险车联网 Tweedie 复合泊松-伽马广义线性模型（GLM）纯保费实验室" data-fr="Laboratoire GLM Tweedie Poisson-Gamma Télématique">Motor Telematics Tweedie Compound Poisson-Gamma GLM Lab</h3>
+            <p data-en="Pure-Python IRLS solver for Tweedie (1 &lt; p &lt; 2) zero-inflated pure premiums, estimating harsh-braking relativities, Gini lift, and local LM Studio ratemaking memos."
+               data-cn="纯 Python IRLS 求解零膨胀 Tweedie 纯保费模型，输出急刹车行为相对风险系数、Gini 区分度与本地 LM Studio 精算定价简报。"
+               data-fr="Solveur IRLS pur Python pour primes pures Tweedie, relativités télématiques, indice de Gini et mémo LM Studio.">
+               Pure-Python IRLS solver for Tweedie (1 &lt; p &lt; 2) zero-inflated pure premiums, estimating harsh-braking relativities, Gini lift, and local LM Studio ratemaking memos.
+            </p>
+            <div class="tag-row"><span class="tag">Tweedie GLM</span><span class="tag">Telematics</span><span class="tag">Gini Lift</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-motor-telematics-glm-tweedie-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 16 #3: Canadian Capital Gains Inclusion & CCPC CDA Lab -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Tax · Capital Gains &amp; CDA + LM Studio" data-cn="加拿大税务 · 资本利得纳入率与 CDA + LM Studio" data-fr="Fiscalité CA · Gains en Capital &amp; CDC + LM Studio">Canadian Tax · Capital Gains &amp; CDA + LM Studio</span>
+            <h3 data-en="Canadian Capital Gains Inclusion (50% vs. 66.7%) &amp; CCPC CDA Lab" data-cn="加拿大资本利得纳入率（50% vs 66.7%）与 CCPC 免税 CDA 测算器" data-fr="Gains en Capital (50% vs 66,7%) &amp; CDC SPCC">Canadian Capital Gains Inclusion (50% vs. 66.7%) &amp; CCPC CDA Lab</h3>
+            <p data-en="Models the 50% vs. 66.67% above-C$250k inclusion rate surtax delta, computes non-taxable CCPC Capital Dividend Account credits, and drafts local LM Studio CPA memos."
+               data-cn="对比 25 万加元以上 50% 与 66.67% 纳入率税负差额，测算私营公司免税资本股息账户（CDA）额度并接入本地 LM Studio CPA。"
+               data-fr="Compare l'inclusion à 50% vs 66,67% au-delà de 250 k$, calcule le crédit CDC des SPCC et génère un mémo CPA LM Studio.">
+               Models the 50% vs. 66.67% above-C$250k inclusion rate surtax delta, computes non-taxable CCPC Capital Dividend Account credits, and drafts local LM Studio CPA memos.
+            </p>
+            <div class="tag-row"><span class="tag">Capital Gains</span><span class="tag">CCPC CDA</span><span class="tag">Ontario Tax</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-capital-gains-inclusion-tax-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 16 #4: Cross-Asset Momentum & Carry Risk-Parity Lab -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Macro Quant · Cross-Asset Momentum &amp; Carry" data-cn="宏观量化 · 跨资产动量与套息风险平价" data-fr="Quant Macro · Momentum &amp; Portage Multi-Actifs">Macro Quant · Cross-Asset Momentum &amp; Carry</span>
+            <h3 data-en="Cross-Asset Time-Series Momentum &amp; Carry Risk-Parity Lab" data-cn="跨资产时间序列动量与套息风险平价回测实验室" data-fr="Momentum Temporel &amp; Portage Parité de Risque">Cross-Asset Time-Series Momentum &amp; Carry Risk-Parity Lab</h3>
+            <p data-en="Backtests 6-asset time-series momentum combined with carry signals and inverse-volatility risk parity sizing, reporting Sharpe, MaxDD &amp; warm SVG equity curves."
+               data-cn="回测六资产时间序列动量与套息双因子策略，采用逆波动率风险平价定仓并输出夏普比率、最大回撤及暖色调 SVG 净值曲线。"
+               data-fr="Backteste le momentum et portage multi-actifs avec pondération par volatilité inverse, Sharpe, MaxDD et SVG.">
+               Backtests 6-asset time-series momentum combined with carry signals and inverse-volatility risk parity sizing, reporting Sharpe, MaxDD &amp; warm SVG equity curves.
+            </p>
+            <div class="tag-row"><span class="tag">Momentum</span><span class="tag">Carry</span><span class="tag">Risk Parity</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/quant-cross-asset-momentum-carry-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 16 #5: Aggregate Stop-Loss & Panjer Recursion Pricer -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="Reinsurance · Aggregate Stop-Loss &amp; Panjer" data-cn="再保险精算 · 总赔款止损与 Panjer 递推" data-fr="Réassurance · Stop-Loss Agrégé &amp; Panjer">Reinsurance · Aggregate Stop-Loss &amp; Panjer</span>
+            <h3 data-en="Aggregate Stop-Loss &amp; Panjer Recursion Reinsurance Pricer" data-cn="基于 Panjer 递推的总赔款止损再保险（Aggregate Stop-Loss）定价器" data-fr="Tarification Stop-Loss Agrégé (Récursion de Panjer)">Aggregate Stop-Loss &amp; Panjer Recursion Reinsurance Pricer</h3>
+            <p data-en="Uses exact Panjer recursion on compound Poisson losses to price aggregate stop-loss treaties E[(S - d)+] with Wang risk loading and warm SVG retention curves."
+               data-cn="利用 Panjer 递推算法精确求解复合泊松分布下的总赔款止损净成本与 Wang 风险附加保费，并绘制止损自留曲线。"
+               data-fr="Utilise la récursion de Panjer pour tarifer les traités stop-loss agrégés avec chargement de Wang et courbes SVG.">
+               Uses exact Panjer recursion on compound Poisson losses to price aggregate stop-loss treaties E[(S - d)+] with Wang risk loading and warm SVG retention curves.
+            </p>
+            <div class="tag-row"><span class="tag">Stop-Loss</span><span class="tag">Panjer Recursion</span><span class="tag">Reinsurance</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-aggregate-stop-loss-wang-pricer" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 15 #1: IFRS 17 GMM vs VFA & Onerous Contract Tester -->
         <div class="project-card featured" data-category="actuarial">
