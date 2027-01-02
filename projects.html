@@ -68,7 +68,7 @@
 =========================== -->
 <section class="reveal active" style="padding-top: 24px;">
     <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects (127)" data-cn="全部项目 (127)" data-fr="Tous les Projets (127)">All Projects (127)</button>
+        <button class="filter-btn active" data-filter="all" data-en="All Projects (132)" data-cn="全部项目 (132)" data-fr="Tous les Projets (132)">All Projects (132)</button>
         <button class="filter-btn" data-filter="automation" data-en="Automation & AI (MCP)" data-cn="自动化与 AI 工作流" data-fr="Automatisation & IA">Automation & AI (MCP)</button>
         <button class="filter-btn" data-filter="quant" data-en="Quant & Desk Tools" data-cn="实战量化工具" data-fr="Finance Quantitative">Quant & Desk Tools</button>
         <button class="filter-btn" data-filter="actuarial" data-en="Actuarial & Derivatives" data-cn="精算与衍生品引擎" data-fr="Actuariat & Dérivés">Actuarial & Derivatives</button>
@@ -77,6 +77,81 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Cycle 13 #1: Equity Dispersion & Correlation Arbitrage Engine -->
+        <div class="project-card featured" data-category="quant">
+            <span class="project-cat-tag" data-en="Vol Trading · Dispersion &amp; Correlation + LM Studio" data-cn="波动率交易 · 离散度与相关性套利 + LM Studio" data-fr="Volatilité · Dispersion &amp; Corrélation + LM Studio">Vol Trading · Dispersion &amp; Correlation + LM Studio</span>
+            <h3 data-en="Equity Dispersion &amp; Correlation Arbitrage Engine" data-cn="股票指数离散度交易与隐含-实际相关性风险溢价（CRP）引擎" data-fr="Moteur d'Arbitrage de Dispersion &amp; Corrélation">Equity Dispersion &amp; Correlation Arbitrage Engine</h3>
+            <p data-en="Computes index vs. weighted constituent variance, implied vs. realized correlation risk premium (CRP), Vega-neutral basket PnL, and local LM Studio vol-desk briefs."
+               data-cn="测算指数与成分股加权方差、隐含与实际相关性风险溢价（CRP）、Vega 中性一篮子损益并接入本地 LM Studio 波动率交易台简报。"
+               data-fr="Calcule la variance indice vs composants, la prime de risque de corrélation (CRP), le PnL neutre en Vega et un mémo LM Studio.">
+               Computes index vs. weighted constituent variance, implied vs. realized correlation risk premium (CRP), Vega-neutral basket PnL, and local LM Studio vol-desk briefs.
+            </p>
+            <div class="tag-row"><span class="tag">Dispersion Arb</span><span class="tag">Implied Corr</span><span class="tag">Vega Neutral</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/equity-dispersion-correlation-arb-engine" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 13 #2: Actuarial Claim Inflation & Calendar-Year IBNR Separator -->
+        <div class="project-card featured" data-category="actuarial">
+            <span class="project-cat-tag" data-en="P&amp;C Reserving · Claim Inflation &amp; IBNR + LM Studio" data-cn="财险准备金 · 赔付通胀剥离与 IBNR + LM Studio" data-fr="Réserves IARD · Inflation Sinistres &amp; IBNR">P&amp;C Reserving · Claim Inflation &amp; IBNR + LM Studio</span>
+            <h3 data-en="Actuarial Claim Inflation &amp; Calendar-Year IBNR Separator" data-cn="精算赔付通胀剥离与日历年叠加通胀 IBNR 准备金修正引擎" data-fr="Séparateur Inflation Sinistres &amp; Réserves IBNR">Actuarial Claim Inflation &amp; Calendar-Year IBNR Separator</h3>
+            <p data-en="Decomposes P&amp;C triangles into pure development LDFs and calendar-year superimposed inflation, quantifying naive vs. inflation-adjusted IBNR reserve gaps with local LM Studio memos."
+               data-cn="将财险赔付三角形拆解为纯进展因子（LDF）与日历年叠加通胀，量化传统链梯法与通胀修正后 IBNR 准备金缺口并接入本地 LM Studio。"
+               data-fr="Décompose les triangles IARD en facteurs LDF et inflation calendaire, quantifiant l'écart IBNR naïf vs ajusté avec mémo LM Studio.">
+               Decomposes P&amp;C triangles into pure development LDFs and calendar-year superimposed inflation, quantifying naive vs. inflation-adjusted IBNR reserve gaps with local LM Studio memos.
+            </p>
+            <div class="tag-row"><span class="tag">Claim Inflation</span><span class="tag">IBNR</span><span class="tag">P&amp;C Triangle</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-claim-inflation-ibnr-separator" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 13 #3: Canadian Sole Prop vs CCPC & EI Benefits Planner -->
+        <div class="project-card" data-category="automation">
+            <span class="project-cat-tag" data-en="Canadian Tax · Sole Prop vs CCPC &amp; EI + LM Studio" data-cn="加拿大税务 · 个体户 vs 公司化及 EI + LM Studio" data-fr="Fiscalité CA · Entreprise Indép. vs SPCC &amp; AE">Canadian Tax · Sole Prop vs CCPC &amp; EI + LM Studio</span>
+            <h3 data-en="Canadian Sole Proprietorship vs. CCPC &amp; EI Benefits Planner" data-cn="加拿大个体户 vs 有限公司（CCPC）税负留存与自雇 EI 决策引擎" data-fr="Planificateur Travailleur Autonome vs SPCC &amp; AE">Canadian Sole Proprietorship vs. CCPC &amp; EI Benefits Planner</h3>
+            <p data-en="Compares Ontario sole proprietor marginal tax + CPP1/CPP2 against 12.2% CCPC SBD corporate deferral, evaluates self-employed EI special benefits ROI, and drafts local LM Studio CPA memos."
+               data-cn="对比安省个体户边际税+双边 CPP 与 12.2% CCPC 小企业税后留存财富，测算自雇 EI 特殊津贴回本周期并接入本地 LM Studio CPA。"
+               data-fr="Compare l'impôt ontarien + RPC1/RPC2 au report SPCC à 12,2%, évalue le seuil AE et génère un mémo CPA LM Studio.">
+               Compares Ontario sole proprietor marginal tax + CPP1/CPP2 against 12.2% CCPC SBD corporate deferral, evaluates self-employed EI special benefits ROI, and drafts local LM Studio CPA memos.
+            </p>
+            <div class="tag-row"><span class="tag">CCPC vs SoleProp</span><span class="tag">CPP2</span><span class="tag">Self-Employed EI</span><span class="tag">LM Studio</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/canadian-sole-prop-vs-corp-ei-planner" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 13 #4: Actuarial Cape Cod, BF & Benktander Reserving Bench -->
+        <div class="project-card" data-category="actuarial">
+            <span class="project-cat-tag" data-en="CAS Exam 5 · Cape Cod &amp; Benktander Reserving" data-cn="精算准备金 · Cape Cod 与 Benktander 基准对比" data-fr="Actuariat IARD · Cape Cod &amp; Benktander">CAS Exam 5 · Cape Cod &amp; Benktander Reserving</span>
+            <h3 data-en="Actuarial Cape Cod, Bornhuetter-Ferguson &amp; Benktander Reserving Bench" data-cn="精算 Cape Cod、Bornhuetter-Ferguson 与 Benktander 迭代准备金基准台" data-fr="Banc d'Essai Réserves Cape Cod, BF &amp; Benktander">Actuarial Cape Cod, Bornhuetter-Ferguson &amp; Benktander Reserving Bench</h3>
+            <p data-en="Benchmarks Chain-Ladder, Bornhuetter-Ferguson, iterative Cape Cod (Stanard-Bühlmann) ELR, and Benktander credibility reserving side-by-side with warm SVG diagnostics."
+               data-cn="同台对比链梯法（CL）、BF 法、Cape Cod 迭代期望赔付率（ELR）与 Benktander 可信度准备金模型，并输出暖色调 SVG 诊断报告。"
+               data-fr="Compare Chain-Ladder, Bornhuetter-Ferguson, Cape Cod itératif (ELR) et Benktander avec graphiques SVG.">
+               Benchmarks Chain-Ladder, Bornhuetter-Ferguson, iterative Cape Cod (Stanard-Bühlmann) ELR, and Benktander credibility reserving side-by-side with warm SVG diagnostics.
+            </p>
+            <div class="tag-row"><span class="tag">Cape Cod ELR</span><span class="tag">Benktander</span><span class="tag">CAS Exam 5</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/actuarial-cape-cod-bf-reserving-bench" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
+
+        <!-- Cycle 13 #5: Volatility Risk Premium & VIX Term Structure Lab -->
+        <div class="project-card" data-category="quant">
+            <span class="project-cat-tag" data-en="Volatility Carry · VRP &amp; VIX Term Structure" data-cn="波动率套利 · VRP 与 VIX 期限结构实验室" data-fr="Volatilité · Prime VRP &amp; Structure à Terme VIX">Volatility Carry · VRP &amp; VIX Term Structure</span>
+            <h3 data-en="Volatility Risk Premium (VRP) &amp; VIX Term Structure Lab" data-cn="波动率风险溢价（VRP）与 VIX 期限结构（升水/贴水）回测实验室" data-fr="Laboratoire Prime de Risque de Volatilité (VRP) &amp; VIX">Volatility Risk Premium (VRP) &amp; VIX Term Structure Lab</h3>
+            <p data-en="Tracks 1M/3M VIX contango-backwardation roll yield and VRP spread over realized volatility, backtesting regime-gated short-vol carry with Sharpe, MaxDD &amp; warm SVG."
+               data-cn="追踪 1M/3M VIX 升贴水展期收益与隐含-实际波动率溢价（VRP），回测状态门控卖空波动率策略的夏普比率与最大回撤。"
+               data-fr="Suit le contango/backwardation VIX 1M/3M et la prime VRP, avec backtest conditionnel, Sharpe, MaxDD et SVG.">
+               Tracks 1M/3M VIX contango-backwardation roll yield and VRP spread over realized volatility, backtesting regime-gated short-vol carry with Sharpe, MaxDD &amp; warm SVG.
+            </p>
+            <div class="tag-row"><span class="tag">VRP</span><span class="tag">VIX Contango</span><span class="tag">Vol Carry</span></div>
+            <div class="card-actions">
+                <a href="https://github.com/TurkeyKai/volatility-risk-premium-term-structure-lab" target="_blank" class="btn btn-sm" data-en="GitHub Repo ↗" data-cn="GitHub 仓库 ↗" data-fr="Dépôt GitHub ↗">GitHub Repo ↗</a>
+            </div>
+        </div>
 
         <!-- Cycle 12 #1: Callable Bond BDT OAS Lattice Pricer -->
         <div class="project-card featured" data-category="quant">
